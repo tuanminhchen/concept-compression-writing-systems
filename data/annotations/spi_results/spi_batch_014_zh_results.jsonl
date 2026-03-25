@@ -1,0 +1,50 @@
+{"concept_id": "Q47770", "language": "zh", "spi": 1, "reason": "藍光和光碟分别指代一种技术，但藍光光碟作为一个整体，其含义需要结合背景知识推断，并非完全透明。", "confidence": 0.85}
+{"concept_id": "Q29435", "language": "zh", "spi": 0, "reason": "杜比真高清为品牌或技术名称，整体为任意命名，无法从字面合理推出概念内容。", "confidence": 0.85}
+{"concept_id": "Q200483", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示软件的内部结构或功能。", "confidence": 0.85}
+{"concept_id": "Q935809", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示“文文格式”的内部结构。", "confidence": 0.85}
+{"concept_id": "Q726218", "language": "zh", "spi": 1, "reason": "Label is a compound of '可擴展' and '使用者介面語言', where '可擴展' is transparent, but '使用者介面語言' is a technical term that might not be immediately understandable without context.", "confidence": 0.75}
+{"concept_id": "Q184473", "language": "zh", "spi": 1, "reason": "开放文档格式为较新的术语，虽然包含'开放'和'文档'两个可识别的语素，但整体概念需要一定的背景知识才能理解。", "confidence": 0.75}
+{"concept_id": "Q736623", "language": "zh", "spi": 0, "reason": "Beamer 是一个专有名词，且与 LaTeX 结合，没有从字面直接揭示其概念内容。", "confidence": 0.95}
+{"concept_id": "Q926165", "language": "zh", "spi": 0, "reason": "整体为复合结构，但地理和标记语言组合在字面上不直接揭示其概念内容，需要背景知识理解。", "confidence": 0.75}
+{"concept_id": "Q183169", "language": "zh", "spi": 1, "reason": "爪哇服务页面由两个部分组成，'爪哇'可能指代Java，但作为专有名词，其语义不透明；'服务页面'虽然可以分解，但整体上仍需要背景知识来理解其含义。", "confidence": 0.75}
+{"concept_id": "Q86920", "language": "zh", "spi": 2, "reason": "文本+文件 为常见复合，语素组合直接指向包含文本信息的文件类型。", "confidence": 0.95}
+{"concept_id": "Q231136", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示‘数字多媒体百科全书’的内部结构。", "confidence": 0.85}
+{"concept_id": "Q930281", "language": "zh", "spi": 0, "reason": "整体为任意命名，'Windows缩略图缓存'无法从字面合理推出其概念内容。", "confidence": 0.85}
+{"concept_id": "Q369089", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示“Google 艺术与文化”的内部结构。", "confidence": 0.85}
+{"concept_id": "Q731135", "language": "zh", "spi": 0, "reason": "整体为专名化表达，'Microsoft' 和 '管理控制台' 分别为专有名词和复合结构，但组合在一起不直接揭示其概念内容。", "confidence": 0.85}
+{"concept_id": "Q368253", "language": "zh", "spi": 0, "reason": "Uniform Server 是一个专有名词，没有从字面揭示其概念内容。", "confidence": 0.95}
+{"concept_id": "Q114409", "language": "zh", "spi": 1, "reason": "Turtle 是一种缩写，但根据描述，它代表的是 RDF 数据模型的一种格式，这表明它有一定的语义关联，但不是完全透明，需要一定的背景知识来理解。", "confidence": 0.85}
+{"concept_id": "Q158836", "language": "zh", "spi": 0, "reason": "整体为人名加软件名称的组合，没有明显的语素或复合结构可以揭示其概念内容，属于专名化标签。", "confidence": 0.85}
+{"concept_id": "Q122381", "language": "zh", "spi": 0, "reason": "整体为复合结构，但每个部分如'黑莓'、'行动电话'、'应用程式'、'世界'均为专有名词或特定术语，无法从字面推断整体概念。", "confidence": 0.85}
+{"concept_id": "Q1970847", "language": "zh", "spi": 0, "reason": "整体为专业术语，缺乏语素透明度，无法从字面推断概念内容。", "confidence": 0.85}
+{"concept_id": "Q986448", "language": "zh", "spi": 0, "reason": "HE-AAC 是一个缩写，没有直接从字面揭示其概念内容，需要专业知识才能理解其含义。", "confidence": 0.85}
+{"concept_id": "Q1376385", "language": "zh", "spi": 0, "reason": "EDID 是一个缩写，没有从字面意义上揭示其概念内容，需要专业知识才能理解其含义。", "confidence": 0.95}
+{"concept_id": "Q2025611", "language": "zh", "spi": 0, "reason": "OASIS 是一个缩写，没有从字面揭示其概念内容，需要背景知识才能理解其含义。", "confidence": 0.95}
+{"concept_id": "Q977900", "language": "zh", "spi": 0, "reason": "整体为专有名词，且由多个词汇组合而成，字面不揭示其具体含义。", "confidence": 0.85}
+{"concept_id": "Q1983918", "language": "zh", "spi": 0, "reason": "Nexus 是音译词，字面汉字不揭示其概念内容。", "confidence": 0.95}
+{"concept_id": "Q8811", "language": "zh", "spi": 2, "reason": "超文本+标记语言 为常见复合，语素组合直接指向用于网页内容标记的语言。", "confidence": 0.9}
+{"concept_id": "Q974182", "language": "zh", "spi": 1, "reason": "通用和3D都是常见的词汇，但通用3D作为一个新造词，其语义不是完全自明的，需要一定的背景知识来理解其含义。", "confidence": 0.75}
+{"concept_id": "Q959950", "language": "zh", "spi": 0, "reason": "XBRL 是一个缩写，没有从字面直接揭示其概念内容，需要专业知识才能理解其含义。", "confidence": 0.95}
+{"concept_id": "Q176061", "language": "zh", "spi": 0, "reason": "VRML 是一个缩写，没有从字面直接揭示其概念内容，需要背景知识才能理解其含义。", "confidence": 0.85}
+{"concept_id": "Q361923", "language": "zh", "spi": 0, "reason": "LPAC 是一个缩写，没有从字面提供其概念内容，需要背景知识才能理解其含义。", "confidence": 0.85}
+{"concept_id": "Q283579", "language": "zh", "spi": 1, "reason": "虽然'tar'是英文缩写，但'格式'在中文中通常指文件格式，因此整体上部分线索可及，但需要一定的背景知识才能完全理解。", "confidence": 0.75}
+{"concept_id": "Q945923", "language": "zh", "spi": 0, "reason": "整体为缩写，字母组合不直接揭示概念内容。", "confidence": 0.85}
+{"concept_id": "Q959549", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示其作为shell编写的脚本或命令行解释器的内部结构。", "confidence": 0.85}
+{"concept_id": "Q420959", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示其内部结构或功能。", "confidence": 0.85}
+{"concept_id": "Q205748", "language": "zh", "spi": 1, "reason": "可移植式棋局记录法由两个部分组成，'可移植式'和'棋局记录法'，分别表示移动性和记录棋局的功能，但'可移植式'这个词组在普通语境中不常见，需要一定的背景知识才能理解其含义。", "confidence": 0.75}
+{"concept_id": "Q1023647", "language": "zh", "spi": 0, "reason": "整体为专名化表达，字面汉字不揭示“Microsoft已編譯的HTML Help”的内部结构。", "confidence": 0.85}
+{"concept_id": "Q164388", "language": "zh", "spi": 1, "reason": "通用標記語言由三个常见语素组成，但通用和標記在单独使用时具有多种含义，需要背景知识来理解其组合意义。", "confidence": 0.85}
+{"concept_id": "Q178990", "language": "zh", "spi": 1, "reason": "复合词“高质量”和“媒体存储光碟”分别具有可识别的语素，但整体概念需要结合背景知识理解，不是完全自明的。", "confidence": 0.85}
+{"concept_id": "Q378530", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示软件的内部结构或功能。", "confidence": 0.85}
+{"concept_id": "Q382944", "language": "zh", "spi": 1, "reason": "翱翔 由两个汉字组成，但翱和翔在单独使用时已有明确的含义，组合在一起并不直接揭示新的概念，需要一定的背景知识来理解其在新领域的具体含义。", "confidence": 0.75}
+{"concept_id": "Q268201", "language": "zh", "spi": 1, "reason": "無線和標記語言均为常见词汇，但组合在一起时，無線的语义较为抽象，需要一定的背景知识来理解其与標記語言的结合意义。", "confidence": 0.75}
+{"concept_id": "Q1050471", "language": "zh", "spi": 0, "reason": "Plist 是苹果系统特有的文件格式，整体为音译专名化表达，字面汉字不揭示其内部结构。", "confidence": 0.85}
+{"concept_id": "Q207819", "language": "zh", "spi": 0, "reason": "整体为专名化表达，字面汉字不揭示‘标准通用标记语言’的内部结构。", "confidence": 0.85}
+{"concept_id": "Q420557", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示其内部结构或功能。", "confidence": 0.85}
+{"concept_id": "Q196765", "language": "zh", "spi": 0, "reason": "整体为专名化表达，字面汉字不揭示“吊销列表”的内部结构，属于任意命名。", "confidence": 0.85}
+{"concept_id": "Q213602", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示“Google街景”的内部结构。", "confidence": 0.85}
+{"concept_id": "Q2017", "language": "zh", "spi": 1, "reason": "维客旅行由两个部分组成，'维客'可能指代维基百科，'旅行'是常见的中文词汇，但整体组合并不是一个常见的复合词，需要一定的背景知识才能理解其含义。", "confidence": 0.75}
+{"concept_id": "Q263", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示“維基文庫”的内部结构。", "confidence": 0.85}
+{"concept_id": "Q1886335", "language": "zh", "spi": 0, "reason": "整体为任意命名，字面汉字不揭示其内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q1890189", "language": "zh", "spi": 0, "reason": "整体为复合结构，但翻译记忆和交换作为专业术语，字面不揭示其具体含义。", "confidence": 0.75}
+{"concept_id": "Q1936828", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示其内部结构或概念内容。", "confidence": 0.85}

@@ -1,0 +1,50 @@
+{"concept_id": "Q47770", "language": "en", "label": "Blu-ray Disc", "desc": "digital optical disc data storage format", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q29435", "language": "en", "label": "Dolby TrueHD", "desc": "advanced lossless multi-channel audio codec", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q200483", "language": "en", "label": "eSobi", "desc": "type of information management tool", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q935809", "language": "en", "label": "comma-separated values", "desc": "file format used to store data", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q726218", "language": "en", "label": "XML User Interface Language", "desc": "user interface markup language implemented as an XML dialect", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q184473", "language": "en", "label": "OpenDocument", "desc": "family of file formats most known for use with LibreOffice and OpenOffice software", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q736623", "language": "en", "label": "Beamer", "desc": "LaTeX class to design slides", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q926165", "language": "en", "label": "Geography Markup Language", "desc": "used to describe geographical features", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q183169", "language": "en", "label": "Jakarta Server Pages", "desc": "Jakarta EE dynamic web pages technology", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q86920", "language": "en", "label": "text file", "desc": "kind of computer file containing plain text", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q231136", "language": "en", "label": "Encarta", "desc": "digital multimedia encyclopedia", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q930281", "language": "en", "label": "Windows thumbnail cache", "desc": "aspect of the Windows operating system", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q369089", "language": "en", "label": "Google Arts & Culture", "desc": "app and website exploring partner museums", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q731135", "language": "en", "label": "Microsoft Management Console", "desc": "component of Windows 2000", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q368253", "language": "en", "label": "The Uniform Server", "desc": "", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q114409", "language": "en", "label": "Turtle", "desc": "format for expressing data in the RDF data model", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q158836", "language": "en", "label": ".NET Reflector", "desc": "class browser, decompiler and static analyzer", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q122381", "language": "en", "label": "BlackBerry World", "desc": "application distribution service and application by BlackBerry Ltd", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q1970847", "language": "en", "label": "two-line element set", "desc": "astronomy file format", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q986448", "language": "en", "label": "High-Efficiency Advanced Audio Coding", "desc": "file format", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q1376385", "language": "en", "label": "Extended Display Identification Data", "desc": "VESA standard for metadata describing a computer monitor's capabilities", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q2025611", "language": "en", "label": "Open Artwork System Interchange Standard", "desc": "file format used for specification of data structures for photomask production", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q977900", "language": "en", "label": "Open XML Paper Specification", "desc": "file format", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q1983918", "language": "en", "label": "Nexus file", "desc": "file format", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q8811", "language": "en", "label": "HTML", "desc": "family of markup languages for displaying content in a web browser", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q974182", "language": "en", "label": "Universal 3D", "desc": "3D graphics file format", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q959950", "language": "en", "label": "eXtensible Business Reporting Language", "desc": "file format", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q176061", "language": "en", "label": "Virtual Reality Modeling Language", "desc": "file format for representing 3D interactive vector graphics", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q361923", "language": "en", "label": "Lossless predictive audio compression", "desc": "lossless audio coding format", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q283579", "language": "en", "label": "tar", "desc": "computer file format that can combine multiple files into a single file called \"tarball\"", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q945923", "language": "en", "label": "Web application ARchive", "desc": "file format", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q959549", "language": "en", "label": "shell script", "desc": "script written for the shell, or command line interpreter, of an operating system", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q420959", "language": "en", "label": "Bluetooth File Exchange", "desc": "", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q205748", "language": "en", "label": "Portable Game Notation", "desc": "computer data format for recording chess games", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q1023647", "language": "en", "label": "Microsoft Compiled HTML Help", "desc": "proprietary online help format, consisting of multiple HTML pages compressed into a binary file with the .chm extension", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q164388", "language": "en", "label": "IBM Generalized Markup Language", "desc": "markup language", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q178990", "language": "en", "label": "HD DVD", "desc": "discontinued optical disc format", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q378530", "language": "en", "label": "Praat", "desc": "computer software for the analysis of speech", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q382944", "language": "en", "label": "Soar", "desc": "symbolic cognitive architecture", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q268201", "language": "en", "label": "Wireless Markup Language", "desc": "markup language intended for devices that implement the Wireless Application Protocol specification", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q1050471", "language": "en", "label": "Property list", "desc": "file format", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q207819", "language": "en", "label": "Standard Generalized Markup Language", "desc": "markup language", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q420557", "language": "en", "label": "DVD Player", "desc": "macOS software by Apple", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q196765", "language": "en", "label": "revocation list", "desc": "in computing, a list of revoked certificates", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q213602", "language": "en", "label": "Google Street View", "desc": "technology featured in Google Maps and Google Earth that provides panoramic views from positions along many streets in the world", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q2017", "language": "en", "label": "Wikitravel", "desc": "collaborative wiki travel website", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q263", "language": "en", "label": "Wikisource", "desc": "online multilingual library that collects open-content source material", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q1886335", "language": "en", "label": "Maker Interchange Format", "desc": "file format", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q1890189", "language": "en", "label": "Translation Memory eXchange", "desc": "file format", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q1936828", "language": "en", "label": "WAD", "desc": "file format for Doom", "domain": "digital_neologism", "subdomain": "general"}

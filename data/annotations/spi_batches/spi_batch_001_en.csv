@@ -1,0 +1,51 @@
+concept_id,language,label,desc,domain,subdomain
+Q5074262,en,charge control,,science_tech,general
+Q1420475,en,laser Doppler velocimetry,optical method of measuring fluid flow,science_tech,general
+Q4476379,en,mobility management,one of the major functions of a GSM or a UMTS network that allows mobile phones to work,science_tech,general
+Q207971,en,token ring,technology developed by IBM for local area networks,science_tech,general
+Q1425307,en,Théâtrophone,technology,science_tech,general
+Q5157383,en,computer-aided mural,use of computer technology for designing mural art and wall decoration resulting in the frescography procedure,science_tech,general
+Q81945,en,Voice over IP,technology for transmitting voice and other data over IP networks,science_tech,general
+Q4135593,en,creative geography,film editing technique,science_tech,general
+Q5377214,en,Energy security and renewable technology,,science_tech,general
+Q2590038,en,AirPrint,technology in Apple Inc.'s macOS and iOS operating systems for printing via a wireless LAN,science_tech,general
+Q4400004,en,Roll-to-roll processing,countinous printing method that prints directly onto a roll of fabric or other materials,science_tech,general
+Q2429654,en,tape bias,technique that improve the fidelity of analogue tape recorders,science_tech,general
+Q1425813,en,nasal irrigation,personal hygiene practice for rinsing out nasal passages.,science_tech,general
+Q5437019,en,fast approximate anti-aliasing,anti-aliasing algorithm created by Timothy Lottes,science_tech,general
+Q1935611,en,millipede memory,"non-volatile computer memory stored on nanoscopic pits burned into the surface of a thin polymer layer, read and written by a MEMS-based probe",science_tech,general
+Q1958286,en,web indexing,methods for indexing the contents of a website or of the Internet as a whole.,science_tech,general
+Q4112083,en,virtual currency,currency in a virtual environment,science_tech,general
+Q4505965,en,frescography,"method for producing murals digitally on paper, canvas, glass or tiles",science_tech,general
+Q1788216,en,desktop virtualization,software technology that separates the desktop environment and associated application software from the physical client device that is used to access it,science_tech,general
+Q1479544,en,nanoelectronics,use of nanotechnology in electronic components,science_tech,general
+Q116007,en,anammox,"anaerobic ammonium oxidation, a microbial process of the nitrogen cycle",science_tech,general
+Q2022368,en,Teller-Ulam design,,science_tech,general
+Q4112081,en,network virtualization,combining hardware and software network resources and network functionality into a single administrative entity,science_tech,general
+Q185571,en,fluidics,use of a fluid to perform analog or digital computing operations,science_tech,general
+Q4817336,en,atomic layer epitaxy,,science_tech,general
+Q5403359,en,Ethernet flow control,technology for computer networking,science_tech,general
+Q2577671,en,bio-energy with carbon capture and storage,"removing carbon dioxide from the atmosphere by growing plants, and then putting it permanently underground",science_tech,general
+Q210816,en,launch control,electronic aid to assist drivers,science_tech,general
+Q872,en,radio,technology of signaling and communicating using radio waves,science_tech,general
+Q51817,en,Synchronous Digital Hierarchy,standardized protocol that transfers multiple digital bit streams synchronously over optical fiber,science_tech,general
+Q51832,en,Plesiochronous digital hierarchy,technology used in telecommunications networks,science_tech,general
+Q64809,en,High Frame Rate,frame rate technology with a higher frame rate than the former conventional frame rates,science_tech,general
+Q62270,en,RPC,mechanism to allow software to execute a remote procedure,science_tech,general
+Q270471,en,virtualization,computing technique for setting up virtual versions of operating systems or computer resources,science_tech,general
+Q5526366,en,membrane gas separation,technology for splitting specific gases out of mixtures,science_tech,general
+Q1592494,en,heat-assisted magnetic recording,magnetic storage technology,science_tech,general
+Q217270,en,echolocation,the general use of reflected sound waves to locate objects,science_tech,general
+Q5628952,en,HARMST,fabrication technology,science_tech,general
+Q5647631,en,handscroll,long narrow scroll for displaying painting and calligraphy,science_tech,general
+Q184199,en,automation,control systems using technology such that a process or procedure is performed with minimal human assistance,science_tech,general
+Q174858,en,molecular modelling,discovering chemical properties by physical simulations,science_tech,general
+Q5591934,en,grading on a curve,,science_tech,general
+Q1487512,en,tape-automated bonding,industrial process in electronics,science_tech,general
+Q184915,en,interlaced video,video displaying technique,science_tech,general
+Q5972003,en,IMETS,Military technology,science_tech,general
+Q5973191,en,IP forwarding,process used to determine which path a packet or datagram can be sent,science_tech,general
+Q1630384,en,Lorentz force velocimetry,electromagnetic flow measurement technique,science_tech,general
+Q264364,en,Common Gateway Interface,Interface which offers a standard protocol for web servers to execute programs install,science_tech,general
+Q1671136,en,Pound–Drever–Hall technique,light-stabilizing technique,science_tech,general
+Q1754803,en,register renaming,technique that eliminates the false data dependencies arising from the reuse of architectural registers by successive instructions that do not have any real data dependencies between them,science_tech,general

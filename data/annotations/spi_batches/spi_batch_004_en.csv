@@ -1,0 +1,51 @@
+concept_id,language,label,desc,domain,subdomain
+Q21272794,en,anamorphic widescreen,technique that compresses a widescreen image onto a 4:3 frame,science_tech,general
+Q103820061,en,in situ combustion,"in oil recovery, the injection of an oxidizing gas and the combustion of a part of the reservoir",science_tech,general
+Q4788873,en,Arena,discrete event simulation software simulation and automation software,science_tech,general
+Q6165044,en,Java optimized processor,processor which can execute Java bytecode,science_tech,general
+Q117091378,en,electronic imaging,"process of recording, storing, and management of graphic information or images for use in computer or video systems",science_tech,general
+Q10850880,en,IBM High Availability Cluster Multiprocessing,Clustering software from IBM,science_tech,general
+Q123529209,en,Wire recording,early magnetic recording technology,science_tech,general
+Q10853335,en,ARSwp,,science_tech,general
+Q6503178,en,trash,temporary storage for files that have been deleted,science_tech,general
+Q10852229,en,QQ Music,Tencent Music-operated Chinese music streaming service,science_tech,general
+Q10853069,en,fundamental risk,,science_tech,general
+Q10852697,en,SDC,,science_tech,general
+Q10846413,en,Pixel Game Maker MV,visual editor based game engine,science_tech,general
+Q10890330,en,NEO iMAGING,,science_tech,general
+Q10869057,en,The World Browser,,science_tech,general
+Q10904827,en,thousand tunes player,,science_tech,general
+Q10986558,en,scalability testing,"testing to measure an application's capability to scale up or out its non-functional capabilities, such as determining the limit of users or ensuring user experience during high loads",science_tech,general
+Q6269464,en,Joint Theater Level Simulation,military simulation system,science_tech,general
+Q6458761,en,LINPACK benchmarks,software,science_tech,general
+Q6423293,en,Knowledge Engineering Environment,Lisp development tool,science_tech,general
+Q11070114,en,PowerShadow,,science_tech,general
+Q11077272,en,SmartRename,,science_tech,general
+Q11072368,en,Qvod,media player software,science_tech,general
+Q11074806,en,Ulead Photo Express,software,science_tech,general
+Q11072391,en,fastboot,Android bootloader mode that allows flashing a system image to a device,science_tech,general
+Q11071469,en,Microsoft Pinyin IME,pinyin input method implementation developed by Microsoft and Harbin Institute of Technology,science_tech,general
+Q8042783,en,X keyboard extension,software,science_tech,general
+Q7075034,en,Object Description Language,,science_tech,general
+Q8042789,en,X session manager,session management program,science_tech,general
+Q8041714,en,XCOPY deployment,,science_tech,general
+Q8046834,en,Yahoo! Assistant,,science_tech,general
+Q7060684,en,Norton Safe Web,software service by Symantec Corporation,science_tech,general
+Q7063591,en,Nottingham Arabidopsis Stock Centre,Arabidopsis resource center at the University of Nottingham,science_tech,general
+Q9369219,en,MetaEdit+,,science_tech,general
+Q9368621,en,Windows Multimedia Extensions,,science_tech,general
+Q7118292,en,Phylogenetic Analysis Using Parsimony *and other methods,software,science_tech,general
+Q7095825,en,OpenMI Standard,,science_tech,general
+Q7246952,en,Problem Solving Environment,type of computer software,science_tech,general
+Q11242971,en,Miki,voice synthesizer software,science_tech,general
+Q7118736,en,PC²,,science_tech,general
+Q7254691,en,pseudoconversational transaction,,science_tech,general
+Q7119453,en,PIX,performance tuning and debugging tool,science_tech,general
+Q7635093,en,Suggested Upper Merged Ontology,type of upper ontology for computer systems,science_tech,general
+Q7312107,en,Remote Graphics Software,remote desktop software,science_tech,general
+Q7244299,en,Prince XML,"software product, XML + CSS formatter, from YesLogic, formerly Prince XML",science_tech,general
+Q7641969,en,SuperBBS,BBS software package written by Aki Antman and Risto Virkkala,science_tech,general
+Q23297255,en,Big Al (software),English language Vocaloid software,science_tech,general
+Q24833016,en,Mango TV,Chinese video streaming platform,science_tech,general
+Q15912288,en,QQ.com,Chinese portal website,science_tech,general
+Q15807046,en,ES File Explorer,File management software for the Android operating system,science_tech,general

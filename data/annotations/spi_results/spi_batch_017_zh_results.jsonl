@@ -1,0 +1,50 @@
+{"concept_id": "Q4501841", "language": "zh", "spi": 0, "reason": "柯羅諾斯为音译外来词，字面汉字不揭示其概念内容。", "confidence": 0.95}
+{"concept_id": "Q38840", "language": "zh", "spi": 0, "reason": "整体为专名化表达，字面汉字不揭示“生物学数据库”的内部结构。", "confidence": 0.85}
+{"concept_id": "Q1505816", "language": "zh", "spi": 0, "reason": "整体为专名化标签，字面汉字不揭示其内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q1276901", "language": "zh", "spi": 0, "reason": "整体为专有名词，且ELO为专有缩写，无法从字面推断其含义。", "confidence": 0.85}
+{"concept_id": "Q986608", "language": "zh", "spi": 1, "reason": "虽然“QQ空间”由两个常用汉字组成，但“QQ”本身是一个品牌名称，不是常见的语素，因此整体上需要背景知识来理解其含义。", "confidence": 0.75}
+{"concept_id": "Q986447", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示“相册”的内部结构。", "confidence": 0.85}
+{"concept_id": "Q1340177", "language": "zh", "spi": 0, "reason": "整体为专名化标签，字面汉字不揭示其概念内容，属于任意命名。", "confidence": 0.85}
+{"concept_id": "Q1376154", "language": "zh", "spi": 0, "reason": "整体为政治口号，非字面语义，无法从字面合理推出概念内容。", "confidence": 0.85}
+{"concept_id": "Q151135", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示‘影片分享网站’的内部结构。", "confidence": 0.82}
+{"concept_id": "Q1337542", "language": "zh", "spi": 1, "reason": "量化+生活 为可分析复合，但量化作为术语可能需要一定的背景知识，不是完全自明的。", "confidence": 0.75}
+{"concept_id": "Q1326160", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示其内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q1172192", "language": "zh", "spi": 0, "reason": "数据访问对象为专业术语，字面意思无法直接推断其概念内容，需要专业背景知识。", "confidence": 0.85}
+{"concept_id": "Q979593", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示“开放美工图库”的内部结构。", "confidence": 0.85}
+{"concept_id": "Q1373513", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示“名人数据库”的内部结构。", "confidence": 0.85}
+{"concept_id": "Q1051984", "language": "zh", "spi": 0, "reason": "整体为任意命名，字面汉字不揭示其内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q1045245", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示“Microsoft Office网站”的内部结构。", "confidence": 0.85}
+{"concept_id": "Q3273508", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示其内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q1377139", "language": "zh", "spi": 0, "reason": "整体为专名化标签，字面汉字不揭示网站的具体内容或性质。", "confidence": 0.85}
+{"concept_id": "Q1453503", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示其内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q1378127", "language": "zh", "spi": 1, "reason": "Google 是专有名词，搜索解析结合了专有名词和描述性词汇，但整体上不是完全透明的，需要一定的背景知识来理解其含义。", "confidence": 0.75}
+{"concept_id": "Q3244027", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示其概念内容。", "confidence": 0.85}
+{"concept_id": "Q3244666", "language": "zh", "spi": 0, "reason": "整体为复合结构，但遠和光燈在中文中不是常见语素，无法从字面推断具体概念，属于新造词或特定领域术语。", "confidence": 0.75}
+{"concept_id": "Q1563206", "language": "zh", "spi": 0, "reason": "整体为专名化表达，字面汉字不揭示其概念内容。", "confidence": 0.85}
+{"concept_id": "Q1475722", "language": "zh", "spi": 0, "reason": "整体为专名化标签，字面汉字不揭示其作为通讯社的内部结构。", "confidence": 0.85}
+{"concept_id": "Q1456845", "language": "zh", "spi": 1, "reason": "迅雷为音译词，虽然从字面无法直接推断其具体功能，但结合描述‘中國下載管理器’可以推测其与下载管理相关的功能，因此具有一定的透明度，但不是完全自明的。", "confidence": 0.75}
+{"concept_id": "Q3281156", "language": "zh", "spi": 0, "reason": "整体为专名化标签，字面汉字不揭示其作为小说投稿网站的概念内容。", "confidence": 0.85}
+{"concept_id": "Q1634671", "language": "zh", "spi": 1, "reason": "樂高和聖經都是常见的专有名词，组合在一起没有明显的语素或复合结构提示其具体含义，需要一定的背景知识才能理解。", "confidence": 0.75}
+{"concept_id": "Q1461441", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示“诺基亚以前的互联网服务”的内部结构。", "confidence": 0.85}
+{"concept_id": "Q1550542", "language": "zh", "spi": 1, "reason": "內拉式行銷由內拉和行銷两部分组成，行銷是常见词汇，但內拉部分不常见，需要一定的背景知识来理解其含义，因此具有一定的透明度但不是完全自明的。", "confidence": 0.75}
+{"concept_id": "Q1187310", "language": "zh", "spi": 0, "reason": "整体为专有名词，由多个单词组成，但字面意义不揭示其具体功能或概念。", "confidence": 0.85}
+{"concept_id": "Q1186962", "language": "zh", "spi": 1, "reason": "复合结构中的“網絡”和“訪問保護”分别指代网络和访问保护，但整体术语较为专业，需要一定的背景知识才能理解其含义。", "confidence": 0.75}
+{"concept_id": "Q1187627", "language": "zh", "spi": 0, "reason": "整体为任意命名，没有明显的语素或复合结构可以推断出具体含义。", "confidence": 0.85}
+{"concept_id": "Q233358", "language": "zh", "spi": 1, "reason": "公共+科學+圖書館 是一个复合结构，但其中的 '科學' 和 '圖書館' 在某些语境下可能具有多义性，需要一定的背景知识来理解其组合意义。", "confidence": 0.75}
+{"concept_id": "Q1074931", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示“家谱网站”的内部结构。", "confidence": 0.85}
+{"concept_id": "Q1016982", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示‘开心网络’的内部结构。", "confidence": 0.85}
+{"concept_id": "Q1056238", "language": "zh", "spi": 0, "reason": "整体为数字和汉字的组合，没有明显的语素或复合结构可以揭示其意义，属于任意命名或专名化标签。", "confidence": 0.85}
+{"concept_id": "Q1018480", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示具体概念内容。", "confidence": 0.85}
+{"concept_id": "Q1058152", "language": "zh", "spi": 0, "reason": "查查搜索为特定品牌或产品名称，属于任意命名，无法从字面合理推出概念内容。", "confidence": 0.95}
+{"concept_id": "Q1053553", "language": "zh", "spi": 0, "reason": "整体为专名化表达，字面汉字不揭示“日本DNA数据库”的内部结构。", "confidence": 0.85}
+{"concept_id": "Q1187803", "language": "zh", "spi": 1, "reason": "复合结构中的'Windows Server'和'更新服务'分别指代特定的产品和服务，但整体标签'Windows Server更新服务'没有直接从字面揭示其具体功能，需要一定的背景知识来理解。", "confidence": 0.75}
+{"concept_id": "Q1067752", "language": "zh", "spi": 0, "reason": "整体为数字和汉字的组合，没有明显的语素或复合结构提示其含义，属于任意命名或专名化标签。", "confidence": 0.85}
+{"concept_id": "Q1065154", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示“学术搜索”的内部结构。", "confidence": 0.85}
+{"concept_id": "Q183552", "language": "zh", "spi": 0, "reason": "整体为专有名词，且为音译，字面汉字不揭示其概念内容。", "confidence": 0.85}
+{"concept_id": "Q1074185", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示“东京都行政機關”的内部结构。", "confidence": 0.85}
+{"concept_id": "Q1087965", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示其概念内容。", "confidence": 0.85}
+{"concept_id": "Q1188053", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示其作为工具程式的内部结构。", "confidence": 0.85}
+{"concept_id": "Q4537973", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示其内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q1308139", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示“美国新闻网站”的内部结构。", "confidence": 0.82}
+{"concept_id": "Q3339343", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示其功能或内部结构。", "confidence": 0.85}
+{"concept_id": "Q1265403", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示其内部结构或概念内容。", "confidence": 0.85}

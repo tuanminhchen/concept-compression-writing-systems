@@ -1,0 +1,50 @@
+{"concept_id": "Q6987428", "language": "zh", "spi": 1, "reason": "电报由'电'和'报'两个语素组成，'电'与'电力'相关，'报'与'报道'相关，但整体概念需要结合背景知识理解，不是完全自明的。", "confidence": 0.85}
+{"concept_id": "Q7315737", "language": "zh", "spi": 1, "reason": "复合词共振和拉曼光谱学分别具有明确的含义，但整体作为一个专业术语，需要一定的背景知识才能理解其含义。", "confidence": 0.85}
+{"concept_id": "Q858325", "language": "zh", "spi": 1, "reason": "抗混叠滤波器由两个词组成，'抗混叠'和'滤波器'，分别表示功能和设备，但'抗混叠'作为一个专业术语，其含义需要一定的背景知识才能理解。", "confidence": 0.75}
+{"concept_id": "Q251212", "language": "zh", "spi": 1, "reason": "物联网由'物'和'联网'两个部分组成，'联网'表明网络连接，但'物'字本身不直接指向网络概念，需要一定的背景知识来理解其含义。", "confidence": 0.75}
+{"concept_id": "Q463026", "language": "zh", "spi": 1, "reason": "轮廓成型工艺和3D建筑打印都是专业术语，部分可识别，但整体需要背景知识理解其含义。", "confidence": 0.75}
+{"concept_id": "Q676252", "language": "zh", "spi": 1, "reason": "动作和捕捉都是常见词汇，但‘动作捕捉’作为一个复合词，其语义不是完全自明的，需要一定的背景知识来理解其含义。", "confidence": 0.75}
+{"concept_id": "Q221425", "language": "zh", "spi": 1, "reason": "化学和切割是两个可识别的成分，但‘化学’和‘銑切’在字面上不直接揭示其工艺或技术细节，需要一定的背景知识来理解。", "confidence": 0.75}
+{"concept_id": "Q303288", "language": "zh", "spi": 2, "reason": "太陽+熱能 为常见复合，语素组合直接指向利用太阳能量产生热能的设施或过程。", "confidence": 0.9}
+{"concept_id": "Q490249", "language": "zh", "spi": 1, "reason": "骨传导由‘骨’和‘传导’两个词组成，分别表示通过骨骼传递和传导，但‘骨’和‘传导’在字面上并不直接指向声波传导这一具体概念，需要一定的背景知识才能理解。", "confidence": 0.75}
+{"concept_id": "Q874342", "language": "zh", "spi": 1, "reason": "互动+电视 由两个常见词汇组成，但‘互动’在电视语境中可能有多重含义，需要一定的背景知识来理解其具体含义。", "confidence": 0.75}
+{"concept_id": "Q486936", "language": "zh", "spi": 0, "reason": "整体为专业术语，字面汉字不揭示具体概念内容，需要专业知识才能理解。", "confidence": 0.85}
+{"concept_id": "Q333717", "language": "zh", "spi": 1, "reason": "门线技术由两个部分组成，'门线'和'technology'，'门线'可能需要一定的背景知识来理解，而'technology'是透明词，但整体上这个词的语义不是完全自明的，需要一定的专业背景知识。", "confidence": 0.75}
+{"concept_id": "Q246103", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示‘过扫描’的内部结构。", "confidence": 0.85}
+{"concept_id": "Q254183", "language": "zh", "spi": 1, "reason": "擴增實境为音译词，虽然包含“擴增”和“實境”两个汉字，但它们并不直接揭示“增强现实”的概念，需要一定的背景知识才能理解。", "confidence": 0.85}
+{"concept_id": "Q211017", "language": "zh", "spi": 2, "reason": "电子+政务 为常见复合，语素组合直接指向利用电子技术进行政务管理的概念。", "confidence": 0.9}
+{"concept_id": "Q3537732", "language": "zh", "spi": 2, "reason": "无+线+电 为常见复合，语素组合直接指向通过无线电波传递信息的设备或技术。", "confidence": 0.9}
+{"concept_id": "Q3274317", "language": "zh", "spi": 0, "reason": "ThinkLight 是苹果公司产品的专有名称，整体为专名化标签，无法从字面合理推出概念内容。", "confidence": 0.95}
+{"concept_id": "Q2246483", "language": "zh", "spi": 1, "reason": "润滑方法由两个词组成，但润滑的具体方法需要专业知识才能理解，因此整体上具有一定的透明度但不是完全自明的。", "confidence": 0.75}
+{"concept_id": "Q3490039", "language": "zh", "spi": 1, "reason": "影和音为可识别的语素，但分离作为一个术语，其语义关系需要一定的背景知识来理解。", "confidence": 0.75}
+{"concept_id": "Q1755670", "language": "zh", "spi": 1, "reason": "复合结构中的'以可靠性為中心'和'維修'分别表示特定的概念，但整体词组不是常见的复合词，需要一定的背景知识来理解其含义。", "confidence": 0.75}
+{"concept_id": "Q2135146", "language": "zh", "spi": 1, "reason": "复合结构中的'接收机'和'完整性监测'分别具有明确含义，但整体概念较为专业，需要一定背景知识才能理解。", "confidence": 0.75}
+{"concept_id": "Q2697287", "language": "zh", "spi": 2, "reason": "无线电+通信 为常见复合，语素组合直接指向通过无线电波进行的通信方式。", "confidence": 0.9}
+{"concept_id": "Q878691", "language": "zh", "spi": 0, "reason": "位元片为专业术语，整体为音译，字面汉字不揭示其内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q1780765", "language": "zh", "spi": 1, "reason": "縮擴 由两个汉字组成，分别表示缩小和扩大的意思，但作为一个整体，其语义并非直接由两个部分推导而来，需要一定的背景知识才能理解其含义。", "confidence": 0.75}
+{"concept_id": "Q2188827", "language": "zh", "spi": 1, "reason": "立軸由两个语素组成，'立'和'軸'，分别表示竖立和轴，但组合在一起并不直接指向书画装裱的概念，需要一定的背景知识才能理解。", "confidence": 0.75}
+{"concept_id": "Q3634161", "language": "zh", "spi": 1, "reason": "器官培养由两个部分组成，'器官'和'培养'，分别指代生物体的一部分和培养过程，但整体概念不是直接从字面推断出来的，需要一定的背景知识。", "confidence": 0.85}
+{"concept_id": "Q3042540", "language": "zh", "spi": 1, "reason": "微电脑断层扫描由三个部分组成，'微电脑'和'断层扫描'分别可识别，但整体组合需要一定的专业知识背景来理解其含义。", "confidence": 0.75}
+{"concept_id": "Q3006273", "language": "zh", "spi": 1, "reason": "像素化由'像素'和'化'组成，'像素'是计算机术语，'化'表示某种过程或状态，但'像素'本身不直接指向具体概念，需要一定的背景知识。", "confidence": 0.75}
+{"concept_id": "Q2119938", "language": "zh", "spi": 1, "reason": "飽和与潛水均为常见词汇，但飽和潛水作为一个复合词，其含义需要一定的背景知识才能理解，因此具有一定的透明度但不是完全自明的。", "confidence": 0.75}
+{"concept_id": "Q2368605", "language": "zh", "spi": 1, "reason": "刻蚀由两个可识别的语素组成，但刻和蚀的具体含义需要一定的科技背景知识，不是完全自明的。", "confidence": 0.75}
+{"concept_id": "Q1756248", "language": "zh", "spi": 0, "reason": "整体为专有名词组合，字面汉字不揭示其内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q1756385", "language": "zh", "spi": 1, "reason": "緩釋技术由緩和釋放两个部分组成，但緩和釋放的具体含义需要一定的科技背景知识，因此不是完全透明。", "confidence": 0.75}
+{"concept_id": "Q841645", "language": "zh", "spi": 1, "reason": "网络和电视都是常见词汇，但组合在一起时，网络电视的意义需要一定的背景知识来理解，因为网络和电视的关联不是直观的。", "confidence": 0.85}
+{"concept_id": "Q680016", "language": "zh", "spi": 1, "reason": "漫遊由两个汉字组成，但单独的汉字没有直接指向具体概念，需要结合上下文或背景知识理解其含义，因此具有一定的透明度但不是完全自明的。", "confidence": 0.75}
+{"concept_id": "Q844613", "language": "zh", "spi": 1, "reason": "燒結 由两个汉字组成，分别代表燃烧和结合，但整体作为一个专业术语，其语义关系需要背景知识才能理解。", "confidence": 0.85}
+{"concept_id": "Q1045587", "language": "zh", "spi": 1, "reason": "超级和采样都是常见词汇，但超级本身没有明确的语义指向，需要结合上下文理解其含义，因此有一定的透明度但不是完全自明的。", "confidence": 0.75}
+{"concept_id": "Q1155630", "language": "zh", "spi": 0, "reason": "整体为专名化表达，字面汉字不揭示系统的内部结构或功能。", "confidence": 0.85}
+{"concept_id": "Q352072", "language": "zh", "spi": 1, "reason": "链路和聚合为专业术语，链路可能指网络中的连接，聚合可能指合并，但整体概念需要背景知识支持，不是完全透明。", "confidence": 0.75}
+{"concept_id": "Q1142557", "language": "zh", "spi": 1, "reason": "雖然'9鍵文字輸入法'的組成部分可以提供一些線索，但'9鍵'和'文字輸入法'的組合對於非專業人士來說可能不太直觀。'9鍵'可能需要背景知識來理解它指的是九宮格鍵盤，而'文字輸入法'是一個相對常見的術語，但組合起來可能需要一些解釋。", "confidence": 0.75}
+{"concept_id": "Q1071882", "language": "zh", "spi": 0, "reason": "NVIDIA TurboCache 是一个专有名词，字面意思无法推断其具体功能或概念，需要专业知识才能理解。", "confidence": 0.85}
+{"concept_id": "Q904595", "language": "zh", "spi": 1, "reason": "令牌和总线均为常见词汇，但令牌总线作为一个术语，其组合意义需要一定的背景知识才能理解。", "confidence": 0.75}
+{"concept_id": "Q357554", "language": "zh", "spi": 1, "reason": "削峰由两个词组成，分别表示减少和山峰，但削峰作为一个专业术语，其具体含义需要背景知识支持，不是完全透明。", "confidence": 0.75}
+{"concept_id": "Q1063793", "language": "zh", "spi": 0, "reason": "綜合後勤保障为专有名词，字面汉字不揭示其内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q1122190", "language": "zh", "spi": 1, "reason": "電腦和整合製造均为常见词汇，但整合製造作为一个专业术语，其含义需要一定的背景知识才能理解。", "confidence": 0.75}
+{"concept_id": "Q682496", "language": "zh", "spi": 2, "reason": "系统+工程 为常见复合，提示研究系统设计和管理的领域，语素组合直接指向其概念内容。", "confidence": 0.9}
+{"concept_id": "Q1047300", "language": "zh", "spi": 2, "reason": "機械+工程+技術 为常见复合，语素组合直接指向机械工程领域的技术。", "confidence": 0.9}
+{"concept_id": "Q918306", "language": "zh", "spi": 1, "reason": "热+绝缘 为可分析复合，但热和绝缘的语义组合需要一定的背景知识来理解其具体含义，不是完全自明的。", "confidence": 0.75}
+{"concept_id": "Q1128138", "language": "zh", "spi": 1, "reason": "直接數位控制由两个部分组成，'直接'和'數位控制'，分别表示直接和数字控制，但整体概念需要一定的背景知识来理解。", "confidence": 0.75}
+{"concept_id": "Q370563", "language": "zh", "spi": 1, "reason": "雲端運算和安全性是两个独立的概念，雲端運算的词根雲端和運算可以理解，但與安全性結合時，需要背景知識來理解其意義。", "confidence": 0.75}
+{"concept_id": "Q10296912", "language": "zh", "spi": 1, "reason": "成和像都是常见的汉字，但单独看没有特别的意义，组合在一起可以联想到成像技术，但具体含义需要背景知识支持。", "confidence": 0.75}

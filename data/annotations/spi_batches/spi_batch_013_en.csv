@@ -1,0 +1,51 @@
+concept_id,language,label,desc,domain,subdomain
+Q307740,en,iDeaS Emulator,software,digital_neologism,general
+Q1269709,en,PHP Archive,file format,digital_neologism,general
+Q826165,en,Web Ontology Language,family of knowledge representation languages,digital_neologism,general
+Q1340077,en,Encoded Archival Description,XML standard for encoding archival finding aids,digital_neologism,general
+Q824708,en,Citation Style Language,open XML-based language,digital_neologism,general
+Q641388,en,Creole,lightweight markup language for wikis,digital_neologism,general
+Q684554,en,Autorun.inf,configuration file for AutoRun,digital_neologism,general
+Q1312725,en,local shared object,piece of data that websites using Adobe Flash may store on a user’s computer,digital_neologism,general
+Q1260547,en,LyRiCs,computer file format that synchronizes song lyrics with an audio file,digital_neologism,general
+Q116038,en,Security-Enhanced Linux,Linux kernel security module,digital_neologism,general
+Q1315657,en,Textile,lightweight markup language,digital_neologism,general
+Q634978,en,Enterprise Application aRchive,file format,digital_neologism,general
+Q831087,en,Geographic Data Files,file format,digital_neologism,general
+Q683670,en,WebP Lossless,lossless version of the WebP image file format,digital_neologism,general
+Q357569,en,Hashcash,system for dealing with email spam,digital_neologism,general
+Q294730,en,AMD 700 chipset series,set of chipsets designed by ATI,digital_neologism,general
+Q672985,en,Sun Microsystems audio file,audio file format,digital_neologism,general
+Q1485017,en,GDSII stream format,database file format for data exchange of integrated circuit layout artwork,digital_neologism,general
+Q1428303,en,Flexible Image Transport System,file format,digital_neologism,general
+Q1545782,en,Smart Game Format,"file format for storing go (weiqi, baduk) games and other related games",digital_neologism,general
+Q1566078,en,HTML Application,file format,digital_neologism,general
+Q2053,en,HTML5,fifth and current version of the hypertext markup language,digital_neologism,general
+Q1530640,en,Audio Lossless Coding,lossless audio coding format,digital_neologism,general
+Q1546911,en,Cross-Platform Installer Module,file format standing for Cross-Platform Install,digital_neologism,general
+Q2115,en,XML,markup language by the W3C for encoding of data,digital_neologism,general
+Q722609,en,MARC standards,digital formats for library cataloguing,digital_neologism,general
+Q921122,en,Java archive,archive file format based on the zip format,digital_neologism,general
+Q1690938,en,Job Definition Format,technical standard,digital_neologism,general
+Q719519,en,Forsyth–Edwards Notation,text file format that represents a board position in a game of chess,digital_neologism,general
+Q1570391,en,Uuencoding,format that encodes binary data as a sequence of printable ASCII characters,digital_neologism,general
+Q762694,en,PostScript Printer Description,file format,digital_neologism,general
+Q1662484,en,Information Presentation Facility,file format,digital_neologism,general
+Q391444,en,Office 2004 for Mac,,digital_neologism,general
+Q919226,en,MPEG-1 Audio Layer I,audio formats,digital_neologism,general
+Q918221,en,Web Open Font Format,file format for fonts in web pages,digital_neologism,general
+Q388612,en,SAP NetWeaver Application Server,component of SAP NetWeaver,digital_neologism,general
+Q1601835,en,Standard Test Data Format,file format,digital_neologism,general
+Q1593782,en,FASTA format,file format used to store nucleotide or amino acid sequences,digital_neologism,general
+Q900927,en,DOT language,file format for Graphviz graphs,digital_neologism,general
+Q901031,en,device independent file format,output file format of the TeX typesetting program,digital_neologism,general
+Q1587964,en,Harwell-Boeing file format,file format,digital_neologism,general
+Q1601331,en,Transport Neutral Encapsulation Format,proprietary email attachment format,digital_neologism,general
+Q784695,en,ZIM,open file format that stores Web content for offline usage,digital_neologism,general
+Q79587,en,Keyhole Markup Language,notation for expressing geographic annotation and visualization within Internet-based maps,digital_neologism,general
+Q904873,en,Cryptographic Message Syntax,cryptographic standard,digital_neologism,general
+Q751800,en,TrueType Font,file format,digital_neologism,general
+Q1840684,en,Privacy-enhanced Electronic Mail,family of file formats associated with RFC 1421,digital_neologism,general
+Q32061,en,XSL,XML stylesheet language family,digital_neologism,general
+Q42332,en,PDF,family of file formats used to present documents,digital_neologism,general
+Q46441,en,Cascading Style Sheets,declarative language for styling web pages,digital_neologism,general

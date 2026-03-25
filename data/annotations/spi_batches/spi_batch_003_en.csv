@@ -1,0 +1,51 @@
+concept_id,language,label,desc,domain,subdomain
+Q8075320,en,Zuora,American enterprise software company,science_tech,general
+Q11702361,en,food storage,type of storage that allows food to be eaten after time,science_tech,general
+Q718608,en,dosage form,completed form of a pharmaceutical preparation in which prescribed doses of medication are included,science_tech,general
+Q744862,en,Trusted Execution Technology,"computer hardware technology by Intel, verifies a launch environment and establishes the root of trust, which in turn allows software to build a chain of trust",science_tech,general
+Q12646543,en,Power to gas,process to convert electric power into hydrogen or methane,science_tech,general
+Q972851,en,surface-conduction electron-emitter display,technology,science_tech,general
+Q815830,en,Digital Audio Broadcasting,digital radio standard,science_tech,general
+Q971505,en,general-purpose computing on graphics processing units,use of a graphics processing unit to perform computation in applications traditionally handled by the central processing unit,science_tech,general
+Q6840171,en,Microsoft Music Central,CD-ROM music encyclopedia by Microsoft Home,science_tech,general
+Q756568,en,digital signage,computer screen or electronic light panel used as signage with dynamically changing content,science_tech,general
+Q1017228,en,bus sniffing,scheme by which a coherency controller (snooper) monitors or snoops,science_tech,general
+Q831858,en,power over Ethernet,system for delivering power along with data over an Ethernet cable,science_tech,general
+Q10847376,en,horizontal back porch,Display Technology,science_tech,general
+Q11122272,en,horizontal scroll,,science_tech,general
+Q821098,en,telephone newspaper,technology,science_tech,general
+Q12115009,en,cross-platform virtualization,type of computer virtualisation,science_tech,general
+Q13417140,en,wing warping,early system for lateral control of a fixed-wing aircraft,science_tech,general
+Q1013431,en,dynamic device mapping,technology,science_tech,general
+Q11105328,en,word analysis,rhetorical technique,science_tech,general
+Q6897378,en,Momo,software,science_tech,general
+Q1192553,en,facial recognition system,computer application capable of identifying or verifying an individual person from a digital image,science_tech,general
+Q1172408,en,remote data transmission,transmission of data between computers over a medium,science_tech,general
+Q4781169,en,Apple HD SC Setup,software,science_tech,general
+Q4781745,en,iOS app approvals,methods used by Apple for approving or rejecting apps from the app store.,science_tech,general
+Q5282296,en,Disk First Aid,deprecated Apple utility software,science_tech,general
+Q7935028,en,Virtual Radar Client,radar program used on VATSIM,science_tech,general
+Q5255023,en,My5,brand name of video-on-demand services offered by Channel 5 in the United Kingdom,science_tech,general
+Q4781275,en,Apple menu,drop-down menu,science_tech,general
+Q4781496,en,application release automation,process of automating packaging and deployment of an application,science_tech,general
+Q7936540,en,Visual Café,,science_tech,general
+Q7977910,en,We the People,United States government public opinion input website,science_tech,general
+Q134260478,en,infrastructure intelligence,"Integration of artificial intelligence with physical infrastructure to enable real-time optimization, automation, and self-learning across energy, mobility, and smart services.",science_tech,general
+Q134262851,en,self-optimizing systems,"Systems that automatically adjust and improve their performance over time without human intervention, based on real-time data and learning algorithms.",science_tech,general
+Q6883835,en,Mixcraft,multitrack recording application,science_tech,general
+Q4817929,en,Attack Surface Analyzer,,science_tech,general
+Q4822388,en,Postback,,science_tech,general
+Q4824324,en,Australian Integrated Forecast System,,science_tech,general
+Q6908766,en,Mop.com,Chinese bulletin board system,science_tech,general
+Q132774334,en,album of paintings,,science_tech,general
+Q4826241,en,Sketchbook,Sketchbook presentation software,science_tech,general
+Q56283264,en,refraction networking,internet censorship circumvention technique,science_tech,general
+Q110475758,en,screw propeller,,science_tech,general
+Q48967837,en,technological literacy,"ability to use, manage, understand, and assess technology",science_tech,general
+Q104569338,en,Independent Core Cooling System,security system for nuclear power plants ensuring continuous cooling even after a major disaster interrrupting ordinary suppy with water and electricity,science_tech,general
+Q48972079,en,variable refresh rate,display technology which varies the refresh rate of a display on the fly,science_tech,general
+Q107285264,en,Sorption enhanced water gas shift,technology combining a water-gas shift reaction with the adsorption of CO2 onto a solid material,science_tech,general
+Q28104579,en,album leaf,sheet of paper that is or was part of an album,science_tech,general
+Q7908420,en,Vagaa,,science_tech,general
+Q25143914,en,Genotyping by sequencing,,science_tech,general
+Q7939997,en,Volatility,computer memory forensics,science_tech,general

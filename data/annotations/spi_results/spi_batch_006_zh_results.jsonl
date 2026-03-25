@@ -1,0 +1,50 @@
+{"concept_id": "Q17164390", "language": "zh", "spi": 0, "reason": "整体为特定技术名词，字面汉字不揭示其内部结构和含义。", "confidence": 0.85}
+{"concept_id": "Q17164093", "language": "zh", "spi": 0, "reason": "整体为专名化标签，字面汉字不揭示其功能或内部结构。", "confidence": 0.85}
+{"concept_id": "Q16947973", "language": "zh", "spi": 0, "reason": "整体为专名化标签，字面汉字不揭示公司业务或性质。", "confidence": 0.85}
+{"concept_id": "Q28502244", "language": "zh", "spi": 0, "reason": "整体为专名化表达，字面汉字不揭示软件的内部结构或功能。", "confidence": 0.85}
+{"concept_id": "Q19854637", "language": "zh", "spi": 1, "reason": "WPS和文字处理系统为常见复合，但WPS作为一个品牌名称，其含义不完全从字面推断得出，需要一定的背景知识。", "confidence": 0.85}
+{"concept_id": "Q28453245", "language": "zh", "spi": 0, "reason": "整体为专有名词，且由多个部分组成，无法从字面直接推断其概念内容。", "confidence": 0.95}
+{"concept_id": "Q18651095", "language": "zh", "spi": 0, "reason": "整体为品牌名称，属于任意命名，无法从字面合理推出概念内容。", "confidence": 0.95}
+{"concept_id": "Q18651125", "language": "zh", "spi": 0, "reason": "整体为品牌名称的音译，字面汉字不揭示其具体功能或概念内容。", "confidence": 0.85}
+{"concept_id": "Q18651505", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示‘影视字幕组网站’的内部结构。", "confidence": 0.85}
+{"concept_id": "Q19773017", "language": "zh", "spi": 0, "reason": "整体为任意命名、专名化标签，无法从字面合理推出概念内容。", "confidence": 0.85}
+{"concept_id": "Q30929789", "language": "zh", "spi": 0, "reason": "整体为特定名称和描述的组合，字面汉字不揭示其概念内容，属于专名化标签。", "confidence": 0.85}
+{"concept_id": "Q7444867", "language": "zh", "spi": 1, "reason": "程式編寫安全由两个可识别的成分组成：程式編寫和安全性，但程式編寫本身不是一个常见的语素，需要一定的背景知识来理解其含义。", "confidence": 0.75}
+{"concept_id": "Q63017823", "language": "zh", "spi": 0, "reason": "整体为任意命名、专名化标签，无法从字面合理推出概念内容。", "confidence": 0.85}
+{"concept_id": "Q22682080", "language": "zh", "spi": 1, "reason": "复合结构中的'加强'和'超文本预处理器安全性'分别可识别，但整体概念较为专业，需要背景知识才能完全理解。", "confidence": 0.75}
+{"concept_id": "Q14623425", "language": "zh", "spi": 1, "reason": "Lumia 和 imaging apps 分别为专有名词和复合结构，但整体含义需要背景知识才能完全理解。", "confidence": 0.75}
+{"concept_id": "Q15952517", "language": "zh", "spi": 0, "reason": "Project Tango 是一个专有名词，没有从字面意义上揭示其概念内容。", "confidence": 0.95}
+{"concept_id": "Q18153273", "language": "zh", "spi": 0, "reason": "全域性、地址空間、程式設計、介面等词汇组合复杂，字面无法直接推断其概念内容，且为专有名词组合，缺乏透明度。", "confidence": 0.75}
+{"concept_id": "Q63065130", "language": "zh", "spi": 0, "reason": "整体为专名化表达，字面汉字不揭示内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q15981447", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示‘極光幣’的内部结构。", "confidence": 0.85}
+{"concept_id": "Q30943865", "language": "zh", "spi": 0, "reason": "整体为品牌名称和产品功能的组合，字面汉字不揭示具体的服务内容。", "confidence": 0.85}
+{"concept_id": "Q30945932", "language": "zh", "spi": 1, "reason": "夜神和安卓都是常见的词汇，但模拟器在这里作为一个专业术语，需要一定的背景知识才能理解其含义。", "confidence": 0.75}
+{"concept_id": "Q15989663", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示“全球分销系统”的内部结构。", "confidence": 0.82}
+{"concept_id": "Q65075414", "language": "zh", "spi": 0, "reason": "WinRM 是一个缩写，没有从字面揭示其概念内容，需要专业知识才能理解其含义。", "confidence": 0.95}
+{"concept_id": "Q15995081", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示其作为网络服务的内部结构。", "confidence": 0.85}
+{"concept_id": "Q17023100", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示“生活服务平台”的内部结构。", "confidence": 0.82}
+{"concept_id": "Q65953937", "language": "zh", "spi": 1, "reason": "‘彩云’和‘小译’均为普通词汇，但组合在一起没有明显的语义线索指向翻译软件这一概念，需要一定的背景知识才能理解。", "confidence": 0.75}
+{"concept_id": "Q7795897", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示其内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q17010810", "language": "zh", "spi": 1, "reason": "分布式+制造 为可分析复合，但分布式一词在非专业语境中可能不透明，需要一定的背景知识才能理解其与制造的关联。", "confidence": 0.75}
+{"concept_id": "Q62019997", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示其内部结构或功能。", "confidence": 0.85}
+{"concept_id": "Q7394873", "language": "zh", "spi": 0, "reason": "整体为品牌或产品名称，属于专名化标签，字面汉字不揭示其内部结构或功能。", "confidence": 0.85}
+{"concept_id": "Q28450700", "language": "zh", "spi": 0, "reason": "整体为专名化表达，字面汉字不揭示“闹钟和时钟”的内部结构，且为特定应用软件的名称，非通用词汇。", "confidence": 0.85}
+{"concept_id": "Q7860618", "language": "zh", "spi": 1, "reason": "詞組由兩個語素組成，但'輸入'和'源代碼'的組合在普通語境中不直接顯示其具體意義，需要一定的背景知識來理解。", "confidence": 0.75}
+{"concept_id": "Q20648354", "language": "zh", "spi": 1, "reason": "复合词'系統'和'完整性保護'分别指代系统和完整性保护，但整体概念较为专业，需要一定的背景知识才能理解其语义关系。", "confidence": 0.75}
+{"concept_id": "Q20644946", "language": "zh", "spi": 1, "reason": "Label is a borrowing from English and does not offer clear semantic transparency in Chinese; the meaning requires background knowledge of the software.", "confidence": 0.75}
+{"concept_id": "Q16247009", "language": "zh", "spi": 0, "reason": "整体为专有名词，字面汉字不揭示其内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q116756249", "language": "zh", "spi": 0, "reason": "CLAP 是一个缩写，没有从字面直接揭示其作为音频插件格式的概念内容。", "confidence": 0.95}
+{"concept_id": "Q29364603", "language": "zh", "spi": 0, "reason": "整体为任意命名，字面汉字不揭示其概念内容。", "confidence": 0.85}
+{"concept_id": "Q7805276", "language": "zh", "spi": 1, "reason": "定时炸弹为常见词汇，软件前缀表明其应用领域，但软件本身不是从字面直接推断的，需要一定的背景知识。", "confidence": 0.75}
+{"concept_id": "Q16251052", "language": "zh", "spi": 0, "reason": "整体为专有名词，无明显的语素或复合结构可以揭示其概念内容。", "confidence": 0.95}
+{"concept_id": "Q115917025", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示其概念内容。", "confidence": 0.85}
+{"concept_id": "Q7860903", "language": "zh", "spi": 0, "reason": "整体为任意命名，字面汉字不揭示概念内容，缺乏语素或复合结构的线索。", "confidence": 0.85}
+{"concept_id": "Q25345993", "language": "zh", "spi": 0, "reason": "HPCG基准为专有名词，字面不揭示其具体含义，需要专业知识才能理解。", "confidence": 0.85}
+{"concept_id": "Q56423180", "language": "zh", "spi": 0, "reason": "整体为专有名词，字面汉字不揭示其内部结构或概念内容。", "confidence": 0.95}
+{"concept_id": "Q14473766", "language": "zh", "spi": 0, "reason": "整体为品牌名称，字面汉字不揭示其作为词典软件的内部结构。", "confidence": 0.85}
+{"concept_id": "Q16000499", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示‘开放蠕虫’的内部结构。", "confidence": 0.85}
+{"concept_id": "Q110745757", "language": "zh", "spi": 1, "reason": "Android 和 原生开发套件 分别是专有名词和常见术语的组合，部分可识别，但整体含义需要背景知识支持。", "confidence": 0.75}
+{"concept_id": "Q20313081", "language": "zh", "spi": 0, "reason": "整体为专名化标签，字面汉字不揭示其具体含义或内部结构。", "confidence": 0.85}
+{"concept_id": "Q7898420", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示‘模型检查器’的内部结构。", "confidence": 0.85}
+{"concept_id": "Q36218339", "language": "zh", "spi": 0, "reason": "整体为任意命名，无法从字面合理推出概念内容。", "confidence": 0.85}
+{"concept_id": "Q7530427", "language": "zh", "spi": 0, "reason": "整体为专名化标签，字面汉字不揭示软件的功能或特性。", "confidence": 0.85}

@@ -1,0 +1,51 @@
+concept_id,language,label,desc,domain,subdomain
+Q47770,en,Blu-ray Disc,digital optical disc data storage format,digital_neologism,general
+Q29435,en,Dolby TrueHD,advanced lossless multi-channel audio codec,digital_neologism,general
+Q200483,en,eSobi,type of information management tool,digital_neologism,general
+Q935809,en,comma-separated values,file format used to store data,digital_neologism,general
+Q726218,en,XML User Interface Language,user interface markup language implemented as an XML dialect,digital_neologism,general
+Q184473,en,OpenDocument,family of file formats most known for use with LibreOffice and OpenOffice software,digital_neologism,general
+Q736623,en,Beamer,LaTeX class to design slides,digital_neologism,general
+Q926165,en,Geography Markup Language,used to describe geographical features,digital_neologism,general
+Q183169,en,Jakarta Server Pages,Jakarta EE dynamic web pages technology,digital_neologism,general
+Q86920,en,text file,kind of computer file containing plain text,digital_neologism,general
+Q231136,en,Encarta,digital multimedia encyclopedia,digital_neologism,general
+Q930281,en,Windows thumbnail cache,aspect of the Windows operating system,digital_neologism,general
+Q369089,en,Google Arts & Culture,app and website exploring partner museums,digital_neologism,general
+Q731135,en,Microsoft Management Console,component of Windows 2000,digital_neologism,general
+Q368253,en,The Uniform Server,,digital_neologism,general
+Q114409,en,Turtle,format for expressing data in the RDF data model,digital_neologism,general
+Q158836,en,.NET Reflector,"class browser, decompiler and static analyzer",digital_neologism,general
+Q122381,en,BlackBerry World,application distribution service and application by BlackBerry Ltd,digital_neologism,general
+Q1970847,en,two-line element set,astronomy file format,digital_neologism,general
+Q986448,en,High-Efficiency Advanced Audio Coding,file format,digital_neologism,general
+Q1376385,en,Extended Display Identification Data,VESA standard for metadata describing a computer monitor's capabilities,digital_neologism,general
+Q2025611,en,Open Artwork System Interchange Standard,file format used for specification of data structures for photomask production,digital_neologism,general
+Q977900,en,Open XML Paper Specification,file format,digital_neologism,general
+Q1983918,en,Nexus file,file format,digital_neologism,general
+Q8811,en,HTML,family of markup languages for displaying content in a web browser,digital_neologism,general
+Q974182,en,Universal 3D,3D graphics file format,digital_neologism,general
+Q959950,en,eXtensible Business Reporting Language,file format,digital_neologism,general
+Q176061,en,Virtual Reality Modeling Language,file format for representing 3D interactive vector graphics,digital_neologism,general
+Q361923,en,Lossless predictive audio compression,lossless audio coding format,digital_neologism,general
+Q283579,en,tar,"computer file format that can combine multiple files into a single file called ""tarball""",digital_neologism,general
+Q945923,en,Web application ARchive,file format,digital_neologism,general
+Q959549,en,shell script,"script written for the shell, or command line interpreter, of an operating system",digital_neologism,general
+Q420959,en,Bluetooth File Exchange,,digital_neologism,general
+Q205748,en,Portable Game Notation,computer data format for recording chess games,digital_neologism,general
+Q1023647,en,Microsoft Compiled HTML Help,"proprietary online help format, consisting of multiple HTML pages compressed into a binary file with the .chm extension",digital_neologism,general
+Q164388,en,IBM Generalized Markup Language,markup language,digital_neologism,general
+Q178990,en,HD DVD,discontinued optical disc format,digital_neologism,general
+Q378530,en,Praat,computer software for the analysis of speech,digital_neologism,general
+Q382944,en,Soar,symbolic cognitive architecture,digital_neologism,general
+Q268201,en,Wireless Markup Language,markup language intended for devices that implement the Wireless Application Protocol specification,digital_neologism,general
+Q1050471,en,Property list,file format,digital_neologism,general
+Q207819,en,Standard Generalized Markup Language,markup language,digital_neologism,general
+Q420557,en,DVD Player,macOS software by Apple,digital_neologism,general
+Q196765,en,revocation list,"in computing, a list of revoked certificates",digital_neologism,general
+Q213602,en,Google Street View,technology featured in Google Maps and Google Earth that provides panoramic views from positions along many streets in the world,digital_neologism,general
+Q2017,en,Wikitravel,collaborative wiki travel website,digital_neologism,general
+Q263,en,Wikisource,online multilingual library that collects open-content source material,digital_neologism,general
+Q1886335,en,Maker Interchange Format,file format,digital_neologism,general
+Q1890189,en,Translation Memory eXchange,file format,digital_neologism,general
+Q1936828,en,WAD,file format for Doom,digital_neologism,general

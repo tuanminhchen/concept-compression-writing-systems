@@ -1,0 +1,50 @@
+{"concept_id": "Q749168", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示其内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q674827", "language": "zh", "spi": 1, "reason": "德+国+刑法典 为可分析复合，但刑法典作为专有名词，其内部结构对普通母语者不透明。", "confidence": 0.85}
+{"concept_id": "Q7451795", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示其内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q331504", "language": "zh", "spi": 0, "reason": "整体为专名化表达，字面汉字不揭示公约的具体内容或目的。", "confidence": 0.85}
+{"concept_id": "Q4705345", "language": "zh", "spi": 0, "reason": "整体为专名化表达，字面汉字不揭示其内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q2910030", "language": "zh", "spi": 1, "reason": "基本法与人类尊严、自由组合，但基本法本身是一个法律概念，需要背景知识理解，部分线索可识别，但整体不透明。", "confidence": 0.75}
+{"concept_id": "Q869796", "language": "zh", "spi": 0, "reason": "整体为专名化表达，字面汉字不揭示其作为法律典籍的内部结构。", "confidence": 0.85}
+{"concept_id": "Q1029679", "language": "zh", "spi": 0, "reason": "整体为专名化表达，字面汉字不揭示其作为法律典籍的内部结构。", "confidence": 0.85}
+{"concept_id": "Q677681", "language": "zh", "spi": 2, "reason": "法+刑法典 为常见复合，语素组合直接指向法律体系中的刑法部分。", "confidence": 0.9}
+{"concept_id": "Q29441474", "language": "zh", "spi": 0, "reason": "整体为专名化标签，字面汉字不揭示其内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q210752", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示其内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q10883973", "language": "zh", "spi": 0, "reason": "整体为专有名词，字面汉字不揭示其内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q20687997", "language": "zh", "spi": 2, "reason": "中华人民共和国+合同法 为常见复合，语素组合直接指向中国的合同法律规范。", "confidence": 0.9}
+{"concept_id": "Q7351554", "language": "zh", "spi": 0, "reason": "整体为专名化标签，字面汉字不揭示法案的具体内容或控制武器的方式。", "confidence": 0.85}
+{"concept_id": "Q11414805", "language": "zh", "spi": 0, "reason": "整体为专名化标签，无法从字面合理推出概念内容。", "confidence": 0.95}
+{"concept_id": "Q1342448", "language": "zh", "spi": 0, "reason": "整体为专名化表达，字面汉字不揭示其内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q1454299", "language": "zh", "spi": 1, "reason": "自由、民主、宪政、秩序均为独立词汇，但组合在一起时，其具体含义需要一定的背景知识来理解，不是完全自明的。", "confidence": 0.85}
+{"concept_id": "Q2912186", "language": "zh", "spi": 0, "reason": "整体为任意命名，字面汉字不揭示其内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q97183183", "language": "zh", "spi": 0, "reason": "整体为专名化表达，字面汉字不揭示“反恐法”的内部结构及其与2020年的关联。", "confidence": 0.85}
+{"concept_id": "Q1455195", "language": "zh", "spi": 0, "reason": "整体为复合结构，但arm's length和bargaining对非专业人士不透明，无法从字面推断概念内容。", "confidence": 0.85}
+{"concept_id": "Q112903504", "language": "zh", "spi": 1, "reason": "政府組織法由三个语素组成，但組織和法这两个词单独看并不直接指向法律或组织法，需要一定的背景知识来理解其组合意义。", "confidence": 0.75}
+{"concept_id": "Q8081639", "language": "zh", "spi": 0, "reason": "整体为专名化表达，字面汉字不揭示事件的具体内容或性质。", "confidence": 0.85}
+{"concept_id": "Q11329795", "language": "zh", "spi": 0, "reason": "整体为专名化表达，'Park House多摩川'无法从字面合理推出其概念内容。", "confidence": 0.85}
+{"concept_id": "Q2880546", "language": "zh", "spi": 0, "reason": "整体为专有名词，字面汉字不揭示其内部结构和含义。", "confidence": 0.85}
+{"concept_id": "Q11354153", "language": "zh", "spi": 0, "reason": "整体为专有名词，字面汉字不揭示其内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q4866981", "language": "zh", "spi": 0, "reason": "整体为专名化表达，字面汉字不揭示其作为民族国家法的内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q7232630", "language": "zh", "spi": 0, "reason": "整体为专名化标签，字面汉字不揭示其内容或内部结构。", "confidence": 0.85}
+{"concept_id": "Q4469074", "language": "zh", "spi": 0, "reason": "整体为专名化标签，字面汉字不揭示内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q2904273", "language": "zh", "spi": 1, "reason": "‘基本法’和‘政府’均为常见词汇，但组合在一起时，‘基本法’的特定含义需要背景知识，整体语义不是完全自明的。", "confidence": 0.75}
+{"concept_id": "Q5796704", "language": "zh", "spi": 0, "reason": "整体为专名化标签，字面汉字不揭示其内容或内部结构。", "confidence": 0.85}
+{"concept_id": "Q874190", "language": "zh", "spi": 1, "reason": "保留政治立场由保留和立场两个词组成，但保留的具体含义在政治语境中可能需要背景知识，立场则相对透明，整体上需要一定的背景知识来理解其含义。", "confidence": 0.75}
+{"concept_id": "Q3045049", "language": "zh", "spi": 0, "reason": "整体为法律术语，字面汉字不揭示其内部结构和含义。", "confidence": 0.85}
+{"concept_id": "Q1414408", "language": "zh", "spi": 0, "reason": "整体为专名化表达，字面汉字不揭示其内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q2750187", "language": "zh", "spi": 1, "reason": "日本刑法由专有名词组成，虽然日本和刑法都是常见的语素，但作为一个整体，它需要背景知识来理解其含义，因此不是完全透明的。", "confidence": 0.85}
+{"concept_id": "Q5185534", "language": "zh", "spi": 1, "reason": "芬兰刑法由芬兰语音译而来，虽然芬兰语中的词根可以提供一些线索，但整体上需要背景知识才能理解其含义。", "confidence": 0.85}
+{"concept_id": "Q695790", "language": "zh", "spi": 0, "reason": "整体为专名化表达，字面汉字不揭示其作为刑法典的内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q7777754", "language": "zh", "spi": 0, "reason": "整体为专名化表达，字面汉字不揭示其具体内容或内部结构。", "confidence": 0.85}
+{"concept_id": "Q5197762", "language": "zh", "spi": 0, "reason": "整体为专名化标签，字面汉字不揭示法律的具体内容或结构。", "confidence": 0.85}
+{"concept_id": "Q302471", "language": "zh", "spi": 2, "reason": "刑+法 为常见复合，语素组合直接指向规定犯罪和刑罚的法律。", "confidence": 0.9}
+{"concept_id": "Q453914", "language": "zh", "spi": 1, "reason": "警备和状态为常见词汇，但组合在一起时，需要一定的背景知识来理解其具体含义，如军事或警察领域的特定状态。", "confidence": 0.75}
+{"concept_id": "Q3436245", "language": "zh", "spi": 1, "reason": "丹麦刑法由专有名词组成，虽然丹麦和刑法都是常见的语素，但整体作为一个法律体系名称，其语义并非完全由语素直接推断得出，需要一定的背景知识。", "confidence": 0.85}
+{"concept_id": "Q2981598", "language": "zh", "spi": 0, "reason": "整体为专名化表达，字面汉字不揭示其作为法国刑法典的内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q4819349", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示其内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q27617", "language": "zh", "spi": 1, "reason": "去纳粹化由两个可识别的语素组成，分别指代去除和纳粹化，但纳粹化本身是一个专有名词，需要背景知识才能理解其含义。", "confidence": 0.75}
+{"concept_id": "Q7810046", "language": "zh", "spi": 0, "reason": "整体为专名化标签，字面汉字不揭示具体内容，需要背景知识了解其含义。", "confidence": 0.85}
+{"concept_id": "Q1065972", "language": "zh", "spi": 0, "reason": "整体为专有名词，字面汉字不揭示其内部结构和含义。", "confidence": 0.85}
+{"concept_id": "Q916673", "language": "zh", "spi": 0, "reason": "整体为专名化标签，字面汉字不揭示具体概念内容。", "confidence": 0.85}
+{"concept_id": "Q2480675", "language": "zh", "spi": 1, "reason": "地方自治法由两个常见词汇组成，但自治法作为一个法律术语，其含义需要一定的背景知识才能理解。", "confidence": 0.75}
+{"concept_id": "Q2981449", "language": "zh", "spi": 2, "reason": "民法+典 为常见复合，语素组合直接指向民法典这一法律领域的典籍或法规集合。", "confidence": 0.9}
+{"concept_id": "Q427530", "language": "zh", "spi": 0, "reason": "蒂马尔制为音译专名，字面汉字不揭示其内部结构或概念内容。", "confidence": 0.85}

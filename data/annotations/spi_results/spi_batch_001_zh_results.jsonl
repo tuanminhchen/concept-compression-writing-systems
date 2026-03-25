@@ -1,0 +1,50 @@
+{"concept_id": "Q5074262", "language": "zh", "spi": 1, "reason": "充电+控制 为可分析复合，但控制一词在非专业语境下有多义性，需要背景知识支持。", "confidence": 0.75}
+{"concept_id": "Q1420475", "language": "zh", "spi": 1, "reason": "激光和测速都是常见词汇，但多普勒与测速结合构成复合词，对非专业者来说，整体含义需要一定的背景知识才能理解。", "confidence": 0.75}
+{"concept_id": "Q4476379", "language": "zh", "spi": 0, "reason": "整体为任意命名，字面汉字不揭示其概念内容，需要专业知识才能理解。", "confidence": 0.85}
+{"concept_id": "Q207971", "language": "zh", "spi": 1, "reason": "令牌和環都是常见的汉字，但令牌环作为一个专业术语，其组合意义需要一定的背景知识才能理解。", "confidence": 0.85}
+{"concept_id": "Q1425307", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示‘剧院电话’的内部结构。", "confidence": 0.85}
+{"concept_id": "Q5157383", "language": "zh", "spi": 1, "reason": "电脑和壁画分别指代计算机技术和壁画艺术，复合词中各成分有一定意义，但整体概念需要结合背景知识理解。", "confidence": 0.85}
+{"concept_id": "Q81945", "language": "zh", "spi": 1, "reason": "虽然‘網際協議’和‘通話技術’都是常见词汇，但组合在一起时，其含义需要一定的背景知识才能理解，因此具有一定的透明度但不是完全自明的。", "confidence": 0.75}
+{"concept_id": "Q4135593", "language": "zh", "spi": 1, "reason": "創造性+空間 是一个可分析的复合词，但創造性本身具有一定的多义性，需要一定的背景知识来理解其与空間结合后的具体含义。", "confidence": 0.75}
+{"concept_id": "Q5377214", "language": "zh", "spi": 1, "reason": "复合词由能源安全（能源领域与安全概念的组合）和可再生技術（可再生与技术的组合）构成，但部分成分如‘技術’在非专业语境中可能不够透明。", "confidence": 0.75}
+{"concept_id": "Q2590038", "language": "zh", "spi": 1, "reason": "隔空和打印分别表示空间和打印动作，但隔空作为一个词组，其语义组合不是直观的，需要一定的背景知识来理解其含义。", "confidence": 0.75}
+{"concept_id": "Q4400004", "language": "zh", "spi": 1, "reason": "卷对卷技术由两个可识别的语素组成，但卷和卷的具体含义需要一定的背景知识才能理解，因此不是完全透明的。", "confidence": 0.75}
+{"concept_id": "Q2429654", "language": "zh", "spi": 0, "reason": "磁帶偏向作为一个专业术语，其组成成分在普通语境中不具备直接的意义，需要专业知识才能理解。", "confidence": 0.85}
+{"concept_id": "Q1425813", "language": "zh", "spi": 1, "reason": "鼻沖洗由两个汉字组成，但这两个汉字在普通语境中并不常见，且没有明显的语素透明度，需要一定的背景知识才能理解其含义。", "confidence": 0.75}
+{"concept_id": "Q5437019", "language": "zh", "spi": 0, "reason": "该标签由多个汉字组成，没有明显的语素或复合结构可以揭示其具体含义，整体为任意命名，无法从字面合理推出概念内容。", "confidence": 0.85}
+{"concept_id": "Q1935611", "language": "zh", "spi": 0, "reason": "Millipede is a loanword from English, and the Chinese label does not reveal the internal structure of the concept.", "confidence": 0.85}
+{"concept_id": "Q1958286", "language": "zh", "spi": 1, "reason": "网络+索引 为可分析复合，但网络和索引的具体语义关系需要一定的背景知识才能理解。", "confidence": 0.75}
+{"concept_id": "Q4112083", "language": "zh", "spi": 1, "reason": "虚拟+货币 为可分析复合，但虚拟一词在中文中有多重含义，需要背景知识来明确其指代加密货币。", "confidence": 0.75}
+{"concept_id": "Q4505965", "language": "zh", "spi": 1, "reason": "壁画数码印刷由两个部分组成，'壁画' 和 '数码印刷'，分别指代艺术形式和印刷技术，但 '数码' 在这里没有直接指向具体技术，需要一定的背景知识来理解其含义。", "confidence": 0.75}
+{"concept_id": "Q1788216", "language": "zh", "spi": 1, "reason": "桌面即服务由两个部分组成，'桌面'和'即服务'，分别指代桌面和服务的概念，但'即服务'的用法在字面上并不直接揭示其含义，需要一定的背景知识才能理解。", "confidence": 0.75}
+{"concept_id": "Q1479544", "language": "zh", "spi": 1, "reason": "奈米和電子學是專業術語，奈米來自於英文nanometer的音譯，電子學則是專業領域名稱，雖然部分可從字面理解，但整體還需要專業知識背景。", "confidence": 0.85}
+{"concept_id": "Q116007", "language": "zh", "spi": 0, "reason": "整体为专业术语，字面汉字不揭示其内部结构和概念内容。", "confidence": 0.85}
+{"concept_id": "Q2022368", "language": "zh", "spi": 0, "reason": "整体为专有名词，字面汉字不揭示设计方案的具体内容。", "confidence": 0.85}
+{"concept_id": "Q4112081", "language": "zh", "spi": 1, "reason": "网络+虚拟化 是可分析复合，但虚拟化一词在非专业语境中可能不透明，需要一定背景知识理解其含义。", "confidence": 0.75}
+{"concept_id": "Q185571", "language": "zh", "spi": 1, "reason": "流体+元件 为可分析复合，但‘流体’一词的语义需要一定的科技背景知识，不完全自明。", "confidence": 0.75}
+{"concept_id": "Q4817336", "language": "zh", "spi": 0, "reason": "整体为专业术语，字面汉字不揭示其内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q5403359", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字母组合不揭示其内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q2577671", "language": "zh", "spi": 1, "reason": "生物能源与碳捕获和储存由两个部分组成，'生物能源'和'碳捕获和储存'，分别表示能源类型和一种技术，但整体概念较为复杂，需要一定的背景知识才能理解其内部结构。", "confidence": 0.75}
+{"concept_id": "Q210816", "language": "zh", "spi": 1, "reason": "发动和控制在字面上可以理解为驱动和控制，但这两个词单独或组合在一起并不直接指向具体的概念，需要一定的背景知识来理解其含义。", "confidence": 0.75}
+{"concept_id": "Q872", "language": "zh", "spi": 2, "reason": "无+线+电 为常见复合，语素组合直接指向利用电磁波传递信号的技术。", "confidence": 0.95}
+{"concept_id": "Q51817", "language": "zh", "spi": 1, "reason": "同步数字体系由两个词组成，'同步'和'数字体系'，分别表示同步和数字系统，但'数字体系'作为一个专业术语，其内部结构对非专业人士不透明。", "confidence": 0.75}
+{"concept_id": "Q51832", "language": "zh", "spi": 1, "reason": "准同步数字体系由三个词组成，但‘准同步’和‘数字体系’的语义不是直观的，需要一定的专业背景知识。", "confidence": 0.75}
+{"concept_id": "Q64809", "language": "zh", "spi": 1, "reason": "高畫面更新率由两个部分组成，'高' 和 '畫面更新率'，其中 '高' 表示程度，'畫面更新率' 是一个专业术语，但整体上这个词组不是完全透明的，需要一定的背景知识来理解其含义。", "confidence": 0.75}
+{"concept_id": "Q62270", "language": "zh", "spi": 1, "reason": "遠程和過程調用均为常见词汇，但‘遠程’和‘過程’组合在一起时，需要一定的背景知识才能理解其具体含义，因此具有一定的半透明度。", "confidence": 0.75}
+{"concept_id": "Q270471", "language": "zh", "spi": 1, "reason": "硬件虚拟化由两个部分组成，'硬件'和'虚拟化'，分别指代计算机的物理设备和虚拟化技术，但'虚拟化'本身是一个专业术语，需要一定的背景知识才能理解其含义。", "confidence": 0.75}
+{"concept_id": "Q5526366", "language": "zh", "spi": 1, "reason": "薄膜和气体分离是两个可识别的成分，但整体概念需要一定的科技背景知识来理解。", "confidence": 0.75}
+{"concept_id": "Q1592494", "language": "zh", "spi": 0, "reason": "整体为专业术语，字面汉字不揭示内部结构，需要专业知识才能理解。", "confidence": 0.85}
+{"concept_id": "Q217270", "language": "zh", "spi": 1, "reason": "动物回声定位由两个可识别的语素组成，但回声定位作为一个专业术语，其含义需要一定的背景知识才能理解。", "confidence": 0.85}
+{"concept_id": "Q5628952", "language": "zh", "spi": 0, "reason": "整体为复杂的专业术语，缺乏明显的语素透明度，难以从字面推断其概念内容。", "confidence": 0.85}
+{"concept_id": "Q5647631", "language": "zh", "spi": 2, "reason": "长+卷 为常见复合，语素组合直接指向一种较长的画卷形式。", "confidence": 0.9}
+{"concept_id": "Q184199", "language": "zh", "spi": 2, "reason": "自动+化+技术 为可分析复合，提示技术领域中的自动化操作，语素组合直接指向概念内容。", "confidence": 0.9}
+{"concept_id": "Q174858", "language": "zh", "spi": 1, "reason": "分子+建模 为可分析复合，但建模一词在非专业语境中含义广泛，需要背景知识才能准确理解其在分子领域的具体含义。", "confidence": 0.75}
+{"concept_id": "Q5591934", "language": "zh", "spi": 1, "reason": "评分曲线由两个词组成，分别指代评价和曲线，但评分的具体含义需要背景知识支持，因此不是完全透明。", "confidence": 0.75}
+{"concept_id": "Q1487512", "language": "zh", "spi": 1, "reason": "复合词'载带'和'自动键合'分别指代不同的概念，但整体词组没有明显的语素透明度，需要一定的背景知识来理解其含义。", "confidence": 0.75}
+{"concept_id": "Q184915", "language": "zh", "spi": 1, "reason": "隔行和扫描为可识别的成分，但整体概念需要一定的科技背景知识来理解其含义。", "confidence": 0.75}
+{"concept_id": "Q5972003", "language": "zh", "spi": 1, "reason": "綜合和氣象是常见的复合词，但綜合的语义较为抽象，需要一定的背景知识来理解其与氣象系统的关系。", "confidence": 0.75}
+{"concept_id": "Q5973191", "language": "zh", "spi": 1, "reason": "IP 和 转发 分别是网络协议和动作的简称，组合后有一定的语义线索，但需要一定的网络知识背景才能完全理解其含义。", "confidence": 0.75}
+{"concept_id": "Q1630384", "language": "zh", "spi": 0, "reason": "洛伦兹力测速仪为专业术语，字面含义无法直接推断其功能或用途，需要专业知识背景。", "confidence": 0.85}
+{"concept_id": "Q264364", "language": "zh", "spi": 1, "reason": "通用和网关是常见的中文复合词，但网关的语义可能需要一定的背景知识来理解，因此不是完全透明。", "confidence": 0.75}
+{"concept_id": "Q1671136", "language": "zh", "spi": 0, "reason": "该标签为专有名词，由多个词组合而成，但字面无法推断其具体含义，需要专业知识背景。", "confidence": 0.85}
+{"concept_id": "Q1754803", "language": "zh", "spi": 0, "reason": "整体为专业术语，字面汉字不揭示内部结构，需要专业知识才能理解。", "confidence": 0.85}

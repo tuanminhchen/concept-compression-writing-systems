@@ -1,0 +1,50 @@
+{"concept_id": "Q8075320", "language": "en", "label": "Zuora", "desc": "American enterprise software company", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q11702361", "language": "en", "label": "food storage", "desc": "type of storage that allows food to be eaten after time", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q718608", "language": "en", "label": "dosage form", "desc": "completed form of a pharmaceutical preparation in which prescribed doses of medication are included", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q744862", "language": "en", "label": "Trusted Execution Technology", "desc": "computer hardware technology by Intel, verifies a launch environment and establishes the root of trust, which in turn allows software to build a chain of trust", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q12646543", "language": "en", "label": "Power to gas", "desc": "process to convert electric power into hydrogen or methane", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q972851", "language": "en", "label": "surface-conduction electron-emitter display", "desc": "technology", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q815830", "language": "en", "label": "Digital Audio Broadcasting", "desc": "digital radio standard", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q971505", "language": "en", "label": "general-purpose computing on graphics processing units", "desc": "use of a graphics processing unit to perform computation in applications traditionally handled by the central processing unit", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q6840171", "language": "en", "label": "Microsoft Music Central", "desc": "CD-ROM music encyclopedia by Microsoft Home", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q756568", "language": "en", "label": "digital signage", "desc": "computer screen or electronic light panel used as signage with dynamically changing content", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q1017228", "language": "en", "label": "bus sniffing", "desc": "scheme by which a coherency controller (snooper) monitors or snoops", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q831858", "language": "en", "label": "power over Ethernet", "desc": "system for delivering power along with data over an Ethernet cable", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q10847376", "language": "en", "label": "horizontal back porch", "desc": "Display Technology", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q11122272", "language": "en", "label": "horizontal scroll", "desc": "", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q821098", "language": "en", "label": "telephone newspaper", "desc": "technology", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q12115009", "language": "en", "label": "cross-platform virtualization", "desc": "type of computer virtualisation", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q13417140", "language": "en", "label": "wing warping", "desc": "early system for lateral control of a fixed-wing aircraft", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q1013431", "language": "en", "label": "dynamic device mapping", "desc": "technology", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q11105328", "language": "en", "label": "word analysis", "desc": "rhetorical technique", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q6897378", "language": "en", "label": "Momo", "desc": "software", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q1192553", "language": "en", "label": "facial recognition system", "desc": "computer application capable of identifying or verifying an individual person from a digital image", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q1172408", "language": "en", "label": "remote data transmission", "desc": "transmission of data between computers over a medium", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q4781169", "language": "en", "label": "Apple HD SC Setup", "desc": "software", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q4781745", "language": "en", "label": "iOS app approvals", "desc": "methods used by Apple for approving or rejecting apps from the app store.", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q5282296", "language": "en", "label": "Disk First Aid", "desc": "deprecated Apple utility software", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q7935028", "language": "en", "label": "Virtual Radar Client", "desc": "radar program used on VATSIM", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q5255023", "language": "en", "label": "My5", "desc": "brand name of video-on-demand services offered by Channel 5 in the United Kingdom", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q4781275", "language": "en", "label": "Apple menu", "desc": "drop-down menu", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q4781496", "language": "en", "label": "application release automation", "desc": "process of automating packaging and deployment of an application", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q7936540", "language": "en", "label": "Visual Café", "desc": "", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q7977910", "language": "en", "label": "We the People", "desc": "United States government public opinion input website", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q134260478", "language": "en", "label": "infrastructure intelligence", "desc": "Integration of artificial intelligence with physical infrastructure to enable real-time optimization, automation, and self-learning across energy, mobility, and smart services.", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q134262851", "language": "en", "label": "self-optimizing systems", "desc": "Systems that automatically adjust and improve their performance over time without human intervention, based on real-time data and learning algorithms.", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q6883835", "language": "en", "label": "Mixcraft", "desc": "multitrack recording application", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q4817929", "language": "en", "label": "Attack Surface Analyzer", "desc": "", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q4822388", "language": "en", "label": "Postback", "desc": "", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q4824324", "language": "en", "label": "Australian Integrated Forecast System", "desc": "", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q6908766", "language": "en", "label": "Mop.com", "desc": "Chinese bulletin board system", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q132774334", "language": "en", "label": "album of paintings", "desc": "", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q4826241", "language": "en", "label": "Sketchbook", "desc": "Sketchbook presentation software", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q56283264", "language": "en", "label": "refraction networking", "desc": "internet censorship circumvention technique", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q110475758", "language": "en", "label": "screw propeller", "desc": "", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q48967837", "language": "en", "label": "technological literacy", "desc": "ability to use, manage, understand, and assess technology", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q104569338", "language": "en", "label": "Independent Core Cooling System", "desc": "security system for nuclear power plants ensuring continuous cooling even after a major disaster interrrupting ordinary suppy with water and electricity", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q48972079", "language": "en", "label": "variable refresh rate", "desc": "display technology which varies the refresh rate of a display on the fly", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q107285264", "language": "en", "label": "Sorption enhanced water gas shift", "desc": "technology combining a water-gas shift reaction with the adsorption of CO2 onto a solid material", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q28104579", "language": "en", "label": "album leaf", "desc": "sheet of paper that is or was part of an album", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q7908420", "language": "en", "label": "Vagaa", "desc": "", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q25143914", "language": "en", "label": "Genotyping by sequencing", "desc": "", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q7939997", "language": "en", "label": "Volatility", "desc": "computer memory forensics", "domain": "science_tech", "subdomain": "general"}

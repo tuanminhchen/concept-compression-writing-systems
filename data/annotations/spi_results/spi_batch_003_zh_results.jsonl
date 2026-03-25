@@ -1,0 +1,50 @@
+{"concept_id": "Q8075320", "language": "zh", "spi": 0, "reason": "祖睿为个人名字，属于任意命名，无法从字面合理推出概念内容。", "confidence": 0.95}
+{"concept_id": "Q11702361", "language": "zh", "spi": 2, "reason": "食品+储存 为常见复合，语素组合直接指向用于保存食品的方法或设施。", "confidence": 0.9}
+{"concept_id": "Q718608", "language": "zh", "spi": 1, "reason": "虽然“劑型”由两个汉字组成，但它们没有直接指向药物制剂的具体形式，需要一定的背景知识来理解。", "confidence": 0.75}
+{"concept_id": "Q744862", "language": "zh", "spi": 0, "reason": "整体为专有名词，且由多个汉字组成，无法从字面直接推断其概念内容。", "confidence": 0.85}
+{"concept_id": "Q12646543", "language": "zh", "spi": 2, "reason": "电+转+气 为常见复合，语素组合直接指向电力转换为气体的过程。", "confidence": 0.9}
+{"concept_id": "Q972851", "language": "zh", "spi": 0, "reason": "整体为复杂的专业术语，字面汉字不揭示其内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q815830", "language": "zh", "spi": 2, "reason": "數碼和聲音廣播均为常见复合词，语素组合直接指向数字化的声音广播方式，语义透明度高。", "confidence": 0.95}
+{"concept_id": "Q971505", "language": "zh", "spi": 1, "reason": "复合词'图形处理器'和'通用计算'分别具有明确的意义，但整体概念需要一定的背景知识来理解，不是完全自明的。", "confidence": 0.75}
+{"concept_id": "Q6840171", "language": "zh", "spi": 0, "reason": "整体为品牌名称，为专名化标签，字面汉字不揭示其具体功能或概念内容。", "confidence": 0.85}
+{"concept_id": "Q756568", "language": "zh", "spi": 1, "reason": "数字和标牌都是常见词汇，但组合在一起没有明显的语义关联，需要一定的背景知识来理解其含义。", "confidence": 0.75}
+{"concept_id": "Q1017228", "language": "zh", "spi": 0, "reason": "整体为专有名词，字面汉字不揭示其内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q831858", "language": "zh", "spi": 1, "reason": "以太网和供电都是常见词汇，但组合在一起时，'以太网供电'的语义不是完全自明的，需要一定的背景知识来理解其含义。", "confidence": 0.75}
+{"concept_id": "Q10847376", "language": "zh", "spi": 0, "reason": "HBP 是一个缩写，没有直接从字面揭示其概念内容，需要背景知识才能理解其含义。", "confidence": 0.85}
+{"concept_id": "Q11122272", "language": "zh", "spi": 1, "reason": "横披是一个专有名词，虽然从字面可以猜测其与装裱有关，但具体含义需要背景知识，不是完全透明。", "confidence": 0.75}
+{"concept_id": "Q821098", "language": "zh", "spi": 1, "reason": "电话和报纸都是可识别的成分，但组合在一起没有明显的语义关系，需要一定的背景知识来理解其含义。", "confidence": 0.75}
+{"concept_id": "Q12115009", "language": "zh", "spi": 1, "reason": "跨+平台+虚拟化 为复合结构，但平台和虚拟化在非专业语境中可能需要解释，因此不完全透明。", "confidence": 0.75}
+{"concept_id": "Q13417140", "language": "zh", "spi": 1, "reason": "翘曲和机翼都是常见词汇，但翘曲机翼作为一个组合词，其意义需要一定的背景知识来理解，不是完全自明的。", "confidence": 0.75}
+{"concept_id": "Q1013431", "language": "zh", "spi": 0, "reason": "整体为专业术语，字面汉字不揭示其具体技术内容，需要专业知识才能理解。", "confidence": 0.85}
+{"concept_id": "Q11105328", "language": "zh", "spi": 1, "reason": "析字是一个专业术语，虽然由两个常见的汉字组成，但它的具体含义需要一定的语言背景知识才能理解。", "confidence": 0.85}
+{"concept_id": "Q6897378", "language": "zh", "spi": 0, "reason": "陌陌是一个音译专名化标签，字面汉字不揭示其作为社交软件的内部结构。", "confidence": 0.85}
+{"concept_id": "Q1192553", "language": "zh", "spi": 1, "reason": "人臉+辨識+系統 为复合结构，但辨識在非专业语境中可能不透明，需要一定背景知识理解其含义。", "confidence": 0.85}
+{"concept_id": "Q1172408", "language": "zh", "spi": 1, "reason": "数据+远程传送 由两个可识别的成分组成，但‘远程传送’作为一个词组，其语义不是直接从字面推断出来的，需要一定的背景知识。", "confidence": 0.75}
+{"concept_id": "Q4781169", "language": "zh", "spi": 0, "reason": "整体为专有名词，字面汉字不揭示其内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q4781745", "language": "zh", "spi": 1, "reason": "复合结构中的'IOS'和'应用程序'分别指代苹果的操作系统和软件应用，但'审核'在此组合中不直接揭示其具体含义，需要背景知识理解。", "confidence": 0.75}
+{"concept_id": "Q5282296", "language": "zh", "spi": 1, "reason": "磁盤和急救分别具有明确含义，但组合在一起没有明显的语义关系，需要一定的背景知识来理解其含义。", "confidence": 0.75}
+{"concept_id": "Q7935028", "language": "zh", "spi": 1, "reason": "模擬和雷達軟體都是常见词汇，但模擬雷達軟體作为一个复合词，其语义需要一定的背景知识来理解，不是完全自明的。", "confidence": 0.75}
+{"concept_id": "Q5255023", "language": "zh", "spi": 0, "reason": "整体为任意命名，字面汉字不揭示具体概念内容，依赖于上下文理解。", "confidence": 0.85}
+{"concept_id": "Q4781275", "language": "zh", "spi": 1, "reason": "苹果菜单中的'苹果'可能指代苹果公司，也可能指代水果苹果，存在歧义，而'菜单'则表示一种列表，整体上部分线索可及，但需要背景知识来明确含义。", "confidence": 0.75}
+{"concept_id": "Q4781496", "language": "zh", "spi": 1, "reason": "应用程序和自动化发布都是常见词汇，但组合在一起时，自动化发布中的‘自动化’一词在单独使用时有多义性，需要背景知识来理解其与应用程序结合的具体含义。", "confidence": 0.75}
+{"concept_id": "Q7936540", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示‘视觉咖啡馆’的内部结构。", "confidence": 0.85}
+{"concept_id": "Q7977910", "language": "zh", "spi": 0, "reason": "整体为任意命名，'我们'和'人民'单独看没有揭示其作为专有名词的内部结构。", "confidence": 0.85}
+{"concept_id": "Q134260478", "language": "zh", "spi": 1, "reason": "复合词'基础设施'和'智能'分别指代物理设施和智能技术，但'智能'在此没有明确指向具体技术，需要背景知识理解整体概念。", "confidence": 0.75}
+{"concept_id": "Q134262851", "language": "zh", "spi": 1, "reason": "复合词'自我优化'和'系统'分别具有明确含义，但整体词组'自我优化系统'的语义需要结合描述才能完全理解，缺乏直观的语义线索。", "confidence": 0.75}
+{"concept_id": "Q6883835", "language": "zh", "spi": 0, "reason": "整体为任意命名，字面汉字不揭示概念内容，属于不透明标签。", "confidence": 0.85}
+{"concept_id": "Q4817929", "language": "zh", "spi": 0, "reason": "整体为复合结构，但各部分语素（攻击、表面、分析器）在字面上不直接指向具体概念，需要专业知识才能理解其含义。", "confidence": 0.7}
+{"concept_id": "Q4822388", "language": "zh", "spi": 0, "reason": "整体为任意命名，字面汉字不揭示概念内容。", "confidence": 0.85}
+{"concept_id": "Q4824324", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q6908766", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示其作为网上论坛和社交网站的功能和性质。", "confidence": 0.85}
+{"concept_id": "Q132774334", "language": "zh", "spi": 2, "reason": "画+册 为常见复合，语素组合直接指向包含画作的书本或集子。", "confidence": 0.9}
+{"concept_id": "Q4826241", "language": "zh", "spi": 1, "reason": "素描簿由两个词组成，素描和簿，素描表示绘画方式，簿表示册子，但素描本身不是一个常见的语素，需要一定的背景知识才能理解其含义。", "confidence": 0.75}
+{"concept_id": "Q56283264", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示“审查规避技术”的内部结构。", "confidence": 0.85}
+{"concept_id": "Q110475758", "language": "zh", "spi": 2, "reason": "船用+螺旋桨 为常见复合，语素组合直接指向用于船只的螺旋桨。", "confidence": 0.9}
+{"concept_id": "Q48967837", "language": "zh", "spi": 1, "reason": "技術+素養 是一个可分析的复合词，但素養的语义较为抽象，需要一定的背景知识来理解其与技术的关联。", "confidence": 0.75}
+{"concept_id": "Q104569338", "language": "zh", "spi": 0, "reason": "整体为非汉字的音译专名化表达，字面汉字不揭示其内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q48972079", "language": "zh", "spi": 0, "reason": "整体为专业术语，字面汉字不揭示具体概念内容，需要专业知识才能理解。", "confidence": 0.85}
+{"concept_id": "Q107285264", "language": "zh", "spi": 1, "reason": "吸附增强水煤气变换由多个专业术语组成，部分成分如‘吸附’和‘变换’可识别，但整体概念需要专业知识才能理解。", "confidence": 0.75}
+{"concept_id": "Q28104579", "language": "zh", "spi": 1, "reason": "相册叶由两个词组成，但相册和叶在普通语境中不直接关联，需要一定的背景知识来理解其指代一种传统艺术形式，因此具有一定的透明度但不是完全自明的。", "confidence": 0.75}
+{"concept_id": "Q7908420", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示“点对点软件”的内部结构。", "confidence": 0.85}
+{"concept_id": "Q25143914", "language": "zh", "spi": 1, "reason": "基因和分型测序是专业术语，虽然基因是常见词汇，但分型测序组合在一起需要专业知识才能理解其含义。", "confidence": 0.85}
+{"concept_id": "Q7939997", "language": "zh", "spi": 0, "reason": "Volatility 是音译，且作为专业术语，字面不揭示其概念内容。", "confidence": 0.85}

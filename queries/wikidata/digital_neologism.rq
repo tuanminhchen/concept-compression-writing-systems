@@ -1,0 +1,26 @@
+# 数字与网络相关：软件、文件格式、通信协议、网站等（可后续细化 subdomain）
+SELECT DISTINCT ?concept_id ?en_label ?zh_label ?en_desc ?zh_desc WHERE {
+  {
+    ?item wdt:P31 wd:Q7397 .
+  } UNION {
+    ?item wdt:P31 wd:Q235557 .
+  } UNION   {
+    ?item wdt:P31/wdt:P279* wd:Q186165 .
+  } UNION {
+    ?item wdt:P31 wd:Q35127 .
+  }
+  ?item rdfs:label ?en_label .
+  FILTER(LANG(?en_label) = "en")
+  ?item rdfs:label ?zh_label .
+  FILTER(LANG(?zh_label) IN ("zh", "zh-cn", "zh-hans", "zh-hant"))
+  OPTIONAL {
+    ?item schema:description ?en_desc .
+    FILTER(LANG(?en_desc) = "en")
+  }
+  OPTIONAL {
+    ?item schema:description ?zh_desc .
+    FILTER(LANG(?zh_desc) IN ("zh", "zh-cn", "zh-hans", "zh-hant"))
+  }
+  BIND(REPLACE(STR(?item), "http://www.wikidata.org/entity/", "") AS ?concept_id)
+}
+LIMIT 4000

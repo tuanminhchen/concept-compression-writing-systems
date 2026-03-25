@@ -1,0 +1,50 @@
+{"concept_id": "Q21272794", "language": "en", "label": "anamorphic widescreen", "desc": "technique that compresses a widescreen image onto a 4:3 frame", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q103820061", "language": "en", "label": "in situ combustion", "desc": "in oil recovery, the injection of an oxidizing gas and the combustion of a part of the reservoir", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q4788873", "language": "en", "label": "Arena", "desc": "discrete event simulation software simulation and automation software", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q6165044", "language": "en", "label": "Java optimized processor", "desc": "processor which can execute Java bytecode", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q117091378", "language": "en", "label": "electronic imaging", "desc": "process of recording, storing, and management of graphic information or images for use in computer or video systems", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q10850880", "language": "en", "label": "IBM High Availability Cluster Multiprocessing", "desc": "Clustering software from IBM", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q123529209", "language": "en", "label": "Wire recording", "desc": "early magnetic recording technology", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q10853335", "language": "en", "label": "ARSwp", "desc": "", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q6503178", "language": "en", "label": "trash", "desc": "temporary storage for files that have been deleted", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q10852229", "language": "en", "label": "QQ Music", "desc": "Tencent Music-operated Chinese music streaming service", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q10853069", "language": "en", "label": "fundamental risk", "desc": "", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q10852697", "language": "en", "label": "SDC", "desc": "", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q10846413", "language": "en", "label": "Pixel Game Maker MV", "desc": "visual editor based game engine", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q10890330", "language": "en", "label": "NEO iMAGING", "desc": "", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q10869057", "language": "en", "label": "The World Browser", "desc": "", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q10904827", "language": "en", "label": "thousand tunes player", "desc": "", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q10986558", "language": "en", "label": "scalability testing", "desc": "testing to measure an application's capability to scale up or out its non-functional capabilities, such as determining the limit of users or ensuring user experience during high loads", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q6269464", "language": "en", "label": "Joint Theater Level Simulation", "desc": "military simulation system", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q6458761", "language": "en", "label": "LINPACK benchmarks", "desc": "software", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q6423293", "language": "en", "label": "Knowledge Engineering Environment", "desc": "Lisp development tool", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q11070114", "language": "en", "label": "PowerShadow", "desc": "", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q11077272", "language": "en", "label": "SmartRename", "desc": "", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q11072368", "language": "en", "label": "Qvod", "desc": "media player software", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q11074806", "language": "en", "label": "Ulead Photo Express", "desc": "software", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q11072391", "language": "en", "label": "fastboot", "desc": "Android bootloader mode that allows flashing a system image to a device", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q11071469", "language": "en", "label": "Microsoft Pinyin IME", "desc": "pinyin input method implementation developed by Microsoft and Harbin Institute of Technology", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q8042783", "language": "en", "label": "X keyboard extension", "desc": "software", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q7075034", "language": "en", "label": "Object Description Language", "desc": "", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q8042789", "language": "en", "label": "X session manager", "desc": "session management program", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q8041714", "language": "en", "label": "XCOPY deployment", "desc": "", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q8046834", "language": "en", "label": "Yahoo! Assistant", "desc": "", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q7060684", "language": "en", "label": "Norton Safe Web", "desc": "software service by Symantec Corporation", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q7063591", "language": "en", "label": "Nottingham Arabidopsis Stock Centre", "desc": "Arabidopsis resource center at the University of Nottingham", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q9369219", "language": "en", "label": "MetaEdit+", "desc": "", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q9368621", "language": "en", "label": "Windows Multimedia Extensions", "desc": "", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q7118292", "language": "en", "label": "Phylogenetic Analysis Using Parsimony *and other methods", "desc": "software", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q7095825", "language": "en", "label": "OpenMI Standard", "desc": "", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q7246952", "language": "en", "label": "Problem Solving Environment", "desc": "type of computer software", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q11242971", "language": "en", "label": "Miki", "desc": "voice synthesizer software", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q7118736", "language": "en", "label": "PC²", "desc": "", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q7254691", "language": "en", "label": "pseudoconversational transaction", "desc": "", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q7119453", "language": "en", "label": "PIX", "desc": "performance tuning and debugging tool", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q7635093", "language": "en", "label": "Suggested Upper Merged Ontology", "desc": "type of upper ontology for computer systems", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q7312107", "language": "en", "label": "Remote Graphics Software", "desc": "remote desktop software", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q7244299", "language": "en", "label": "Prince XML", "desc": "software product, XML + CSS formatter, from YesLogic, formerly Prince XML", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q7641969", "language": "en", "label": "SuperBBS", "desc": "BBS software package written by Aki Antman and Risto Virkkala", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q23297255", "language": "en", "label": "Big Al (software)", "desc": "English language Vocaloid software", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q24833016", "language": "en", "label": "Mango TV", "desc": "Chinese video streaming platform", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q15912288", "language": "en", "label": "QQ.com", "desc": "Chinese portal website", "domain": "science_tech", "subdomain": "general"}
+{"concept_id": "Q15807046", "language": "en", "label": "ES File Explorer", "desc": "File management software for the Android operating system", "domain": "science_tech", "subdomain": "general"}

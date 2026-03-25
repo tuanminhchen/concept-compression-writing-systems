@@ -1,0 +1,50 @@
+{"concept_id": "Q12594263", "language": "zh", "spi": 0, "reason": "柳京将棋为专有名词，字面不揭示其作为朝鲜将棋软件的内部结构。", "confidence": 0.85}
+{"concept_id": "Q15912509", "language": "zh", "spi": 1, "reason": "腾讯和电脑管家均为常见词汇，但组合在一起不直接揭示软件的概念，需要一定的背景知识。", "confidence": 0.75}
+{"concept_id": "Q23579713", "language": "zh", "spi": 1, "reason": "群體和地球系統模型为专业术语，部分可识别成分（群体、地球系统）但整体需要专业知识背景才能理解其概念，直觉上‘有一点道理但不完全自明’。", "confidence": 0.75}
+{"concept_id": "Q24834774", "language": "zh", "spi": 0, "reason": "整体为品牌名称，为任意命名，字面汉字不揭示其具体功能或概念内容。", "confidence": 0.85}
+{"concept_id": "Q23542287", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示‘数据分析软件’的内部结构。", "confidence": 0.85}
+{"concept_id": "Q15912234", "language": "zh", "spi": 2, "reason": "豆+荚 为常见复合，语素组合直接指向豆类植物的果实结构。", "confidence": 0.9}
+{"concept_id": "Q15927131", "language": "zh", "spi": 1, "reason": "微米是长度单位，但在此作为软件名称时，其含义不直接从字面推断，需要背景知识了解其含义。", "confidence": 0.75}
+{"concept_id": "Q15927531", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示“地图软件”的内部结构。", "confidence": 0.85}
+{"concept_id": "Q15928738", "language": "zh", "spi": 0, "reason": "整体为品牌名称，为任意命名，无法从字面合理推出概念内容。", "confidence": 0.95}
+{"concept_id": "Q24836220", "language": "zh", "spi": 1, "reason": "腾讯和微云都是常见的中文品牌和词汇，但单独的词汇没有直接指向存储服务的含义，需要结合背景知识理解。", "confidence": 0.75}
+{"concept_id": "Q23680120", "language": "zh", "spi": 0, "reason": "整体为专有名词，无明显的语素或复合结构提示其含义。", "confidence": 0.95}
+{"concept_id": "Q17042610", "language": "zh", "spi": 0, "reason": "整体为专有名词，且包含多个专业术语，无法从字面直接推断其概念内容。", "confidence": 0.85}
+{"concept_id": "Q7679607", "language": "zh", "spi": 1, "reason": "TalkBox 和 語音聊 分别为专有名词和描述性词汇的组合，虽然部分可识别，但整体依赖背景知识理解其含义。", "confidence": 0.75}
+{"concept_id": "Q7671022", "language": "zh", "spi": 0, "reason": "整体为专有名词，由多个词汇组合而成，但字面不揭示其具体功能或用途。", "confidence": 0.85}
+{"concept_id": "Q15494057", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示其作为数字货币的内部结构。", "confidence": 0.85}
+{"concept_id": "Q28135345", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示“密码共享工具”的内部结构。", "confidence": 0.85}
+{"concept_id": "Q15896237", "language": "zh", "spi": 0, "reason": "整体为品牌名称，字面汉字不揭示其作为音乐平台的内部结构。", "confidence": 0.85}
+{"concept_id": "Q15898172", "language": "zh", "spi": 2, "reason": "知+乎 为可分析复合，知表示知识，乎用于疑问句，组合表示一个问答平台，语素组合直接指向其概念内容。", "confidence": 0.85}
+{"concept_id": "Q21041527", "language": "zh", "spi": 1, "reason": "減效裝置由減效和裝置两个部分组成，減效可以理解为减少效率，裝置则指设备，但单独的语素并不能完全揭示其概念内容，需要一定的背景知识才能理解其具体含义。", "confidence": 0.75}
+{"concept_id": "Q15242322", "language": "zh", "spi": 0, "reason": "Lulu 是一个专有名词，没有从字面揭示其概念内容。", "confidence": 0.95}
+{"concept_id": "Q7663672", "language": "zh", "spi": 1, "reason": "系统+策略+编辑器 为复合结构，但系统与策略的语义关系不直观，需要背景知识理解。", "confidence": 0.75}
+{"concept_id": "Q27928931", "language": "zh", "spi": 2, "reason": "日+历 为常见复合，语素组合直接指向记录日期的工具。", "confidence": 0.95}
+{"concept_id": "Q7389455", "language": "zh", "spi": 1, "reason": "SDI 是地理信息系统（Geographic Information System）的缩写，工具是可识别的成分，但整体为缩写，不完全自明。", "confidence": 0.75}
+{"concept_id": "Q21042804", "language": "zh", "spi": 1, "reason": "17直播由数字和直播两个部分组成，数字部分指代平台或频道编号，直播是常见的网络用语，但整体缺乏语素上的直接解释，需要一定的背景知识才能理解其含义。", "confidence": 0.75}
+{"concept_id": "Q17042611", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示统计软件的内部结构。", "confidence": 0.85}
+{"concept_id": "Q23680026", "language": "zh", "spi": 0, "reason": "Paktor拍拖为音译加专名化表达，字面汉字不揭示其概念内容。", "confidence": 0.85}
+{"concept_id": "Q15633715", "language": "zh", "spi": 1, "reason": "Buffer 是音译，但结合 '（应用程序）' 提示，可以推断其与缓冲有关，但具体含义仍需背景知识支持。", "confidence": 0.75}
+{"concept_id": "Q24024832", "language": "zh", "spi": 0, "reason": "Spiking 是直接音译，没有从字面揭示其概念内容。", "confidence": 0.95}
+{"concept_id": "Q28136228", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示其具体含义。", "confidence": 0.85}
+{"concept_id": "Q15904677", "language": "zh", "spi": 0, "reason": "整体为品牌名称，为专名化标签，字面汉字不揭示其具体功能或特性。", "confidence": 0.85}
+{"concept_id": "Q7671401", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示其内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q18844946", "language": "zh", "spi": 1, "reason": "Windows 和 Holographic 分别是常见词汇，但组合在一起不直接揭示其增强现实平台的含义，需要一定的背景知识。", "confidence": 0.75}
+{"concept_id": "Q17084669", "language": "zh", "spi": 1, "reason": "軟體和令牌都是常见词汇，但軟體令牌作为一个组合词，其含义需要一定的背景知识来理解，不是完全自明的。", "confidence": 0.75}
+{"concept_id": "Q24838019", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示“生活服务平台”的内部结构。", "confidence": 0.85}
+{"concept_id": "Q24836390", "language": "zh", "spi": 1, "reason": "RC語音由RC和語音两部分组成，RC可能是团队名称的缩写，語音直接指代语音，但RC的具体含义需要背景知识，因此整体上具有一定的透明度但不是完全自明的。", "confidence": 0.75}
+{"concept_id": "Q11259709", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示“不知不覺交换日记”的内部结构。", "confidence": 0.85}
+{"concept_id": "Q24839807", "language": "zh", "spi": 1, "reason": "苹果和助手都是常见词汇，但苹果应用助手作为一个整体，其含义需要结合背景知识才能理解，不是完全自明的。", "confidence": 0.75}
+{"concept_id": "Q19599488", "language": "zh", "spi": 0, "reason": "整体为品牌名和产品功能的组合，字面汉字不揭示具体功能或内部结构。", "confidence": 0.85}
+{"concept_id": "Q11315313", "language": "zh", "spi": 0, "reason": "整体为复合词，但软件和电池分别指代不同的概念，无法从字面直接推断出其具体含义，需要背景知识才能理解。", "confidence": 0.75}
+{"concept_id": "Q11325079", "language": "zh", "spi": 0, "reason": "整体为产品名称，为专有名词，字面汉字不揭示其具体功能或特性。", "confidence": 0.85}
+{"concept_id": "Q24841151", "language": "zh", "spi": 1, "reason": "360极速浏览器由品牌名和产品功能描述组成，品牌名不提供语义信息，但极速暗示浏览速度快，但整体不透明，需要背景知识理解其含义。", "confidence": 0.75}
+{"concept_id": "Q24836950", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示‘行动漫画平台’的内部结构。", "confidence": 0.85}
+{"concept_id": "Q19854793", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示其具体含义。", "confidence": 0.85}
+{"concept_id": "Q24841467", "language": "zh", "spi": 1, "reason": "360安全卫士由数字和词汇组合而成，数字360和词汇安全、卫士可以提供一些线索，但具体含义需要背景知识，因此不是完全透明。", "confidence": 0.75}
+{"concept_id": "Q28402090", "language": "zh", "spi": 0, "reason": "快牙是一个音译词，字面意义无法推断其概念内容，属于任意命名或专名化标签。", "confidence": 0.95}
+{"concept_id": "Q21041339", "language": "zh", "spi": 1, "reason": "微信和朋友圈都是常见词汇，但组合在一起时，微信的语义需要背景知识来理解其社交功能，朋友圈则指代特定的社交功能，整体上部分线索可及，但需要背景知识支持。", "confidence": 0.85}
+{"concept_id": "Q7388714", "language": "zh", "spi": 0, "reason": "整体为专有名词，SAP OnDemand Solutions 是特定产品或服务的名称，字面无法推断其具体内容或功能。", "confidence": 0.95}
+{"concept_id": "Q21190510", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示‘交通网络公司’的内部结构。", "confidence": 0.82}
+{"concept_id": "Q22080128", "language": "zh", "spi": 1, "reason": "label 由两个部分组成，但 '英國' 和 'Play' 均为专有名词，不提供语义线索。", "confidence": 0.75}
+{"concept_id": "Q28410483", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示其作为学习工具的内部结构。", "confidence": 0.85}

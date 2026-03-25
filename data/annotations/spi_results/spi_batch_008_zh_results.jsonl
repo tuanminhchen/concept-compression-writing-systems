@@ -1,0 +1,50 @@
+{"concept_id": "Q7360292", "language": "zh", "spi": 0, "reason": "整体为专名化标签，字面汉字不揭示其内容或内部结构。", "confidence": 0.85}
+{"concept_id": "Q906196", "language": "zh", "spi": 0, "reason": "整体为专名化标签，字面汉字不揭示其作为商法典的内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q698262", "language": "zh", "spi": 0, "reason": "整体为专有名词，字面汉字不揭示其内容或结构。", "confidence": 0.85}
+{"concept_id": "Q2981466", "language": "zh", "spi": 1, "reason": "‘商法典’由‘商’和‘法典’两个部分组成，其中‘法典’是常见的法律术语，但‘商’在这里并不是一个常见的法律术语，需要一定的背景知识才能理解其含义，因此具有一定的透明度但不是完全自明的。", "confidence": 0.75}
+{"concept_id": "Q6366894", "language": "zh", "spi": 1, "reason": "卡波季斯第亚斯改革为专有名词，虽然从字面可以推断出与改革有关，但具体内容需要背景知识才能理解。", "confidence": 0.75}
+{"concept_id": "Q5166243", "language": "zh", "spi": 1, "reason": "The label is a formal name of an international treaty, which is semi-transparent. The words '关于' and '公约' are recognizable, but the specific content of the treaty is not directly inferred from the label.", "confidence": 0.75}
+{"concept_id": "Q2593864", "language": "zh", "spi": 0, "reason": "整体为任意命名、专名化标签，无法从字面合理推出概念内容。", "confidence": 0.85}
+{"concept_id": "Q151060", "language": "zh", "spi": 0, "reason": "整体为专名化表达，字面汉字不揭示其作为民法典的内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q1760625", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示其内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q5500181", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示卡的具体功能或用途。", "confidence": 0.85}
+{"concept_id": "Q5185579", "language": "zh", "spi": 0, "reason": "整体为专名化表达，字面汉字不揭示其具体内容或内部结构。", "confidence": 0.85}
+{"concept_id": "Q630568", "language": "zh", "spi": 0, "reason": "整体为专名化表达，字面汉字不揭示‘葡萄牙共和国民法’的内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q2974875", "language": "zh", "spi": 0, "reason": "整体为专名化表达，字面汉字不揭示“特别权力”的具体含义和“法案”的内部结构。", "confidence": 0.85}
+{"concept_id": "Q314649", "language": "zh", "spi": 0, "reason": "整体为专名化表达，字面汉字不揭示‘商法典’的内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q14858002", "language": "zh", "spi": 0, "reason": "整体为专名化表达，字面汉字不揭示‘刑法’的内部结构及其与‘韩国’的关系。", "confidence": 0.85}
+{"concept_id": "Q5323966", "language": "zh", "spi": 1, "reason": "电子+护照闸门 由两个可识别的成分组成，但闸门的具体含义需要背景知识，不是完全自明的。", "confidence": 0.75}
+{"concept_id": "Q4676703", "language": "zh", "spi": 0, "reason": "整体为历史事件名称，字面汉字不揭示其具体内容或内部结构。", "confidence": 0.85}
+{"concept_id": "Q206851", "language": "zh", "spi": 0, "reason": "整体为专名化标签，字面汉字不揭示其内容或内部结构。", "confidence": 0.95}
+{"concept_id": "Q206834", "language": "zh", "spi": 0, "reason": "整体为专名化表达，字面汉字不揭示其内容或内部结构。", "confidence": 0.85}
+{"concept_id": "Q165728", "language": "zh", "spi": 2, "reason": "德国+民法典 为常见复合，语素组合直接指向德国的民法法典。", "confidence": 0.9}
+{"concept_id": "Q5456963", "language": "zh", "spi": 0, "reason": "整体为专有名词，字面汉字不揭示具体内容，需要背景知识才能理解。", "confidence": 0.85}
+{"concept_id": "Q3518201", "language": "zh", "spi": 1, "reason": "直属于和封臣为常见复合词，但直属于和封臣的具体含义需要背景知识才能理解。", "confidence": 0.75}
+{"concept_id": "Q6056460", "language": "zh", "spi": 0, "reason": "整体为专名化表达，字面汉字不揭示其具体内容或概念结构。", "confidence": 0.85}
+{"concept_id": "Q849365", "language": "zh", "spi": 0, "reason": "哈瓦利吉派为专有名词，字面汉字不揭示其内部结构或概念内容。", "confidence": 0.95}
+{"concept_id": "Q465185", "language": "zh", "spi": 0, "reason": "整体为专有名词，字面汉字不揭示其内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q664925", "language": "zh", "spi": 0, "reason": "整体为专有名词，字面汉字不揭示事件的具体内容或性质。", "confidence": 0.95}
+{"concept_id": "Q2975523", "language": "zh", "spi": 0, "reason": "整体为专名化表达，字面汉字不揭示其作为民法典的内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q5999564", "language": "zh", "spi": 0, "reason": "整体为专有名词，字面汉字不揭示其内部结构和意义。", "confidence": 0.85}
+{"concept_id": "Q206843", "language": "zh", "spi": 0, "reason": "整体为专名化表达，字面汉字不揭示其内容或内部结构。", "confidence": 0.85}
+{"concept_id": "Q206845", "language": "zh", "spi": 0, "reason": "整体为专名化表达，字面汉字不揭示其内容或结构。", "confidence": 0.95}
+{"concept_id": "Q842577", "language": "zh", "spi": 0, "reason": "整体为专名化表达，字面汉字不揭示其内容或内部结构。", "confidence": 0.85}
+{"concept_id": "Q6015845", "language": "zh", "spi": 0, "reason": "整体为专有名词，字面汉字不揭示其具体内容或概念结构。", "confidence": 0.85}
+{"concept_id": "Q18836859", "language": "zh", "spi": 0, "reason": "整体为专名化标签，无法从字面合理推出概念内容。", "confidence": 0.95}
+{"concept_id": "Q7247438", "language": "zh", "spi": 0, "reason": "整体为序号和公告的组合，字面不揭示具体内容，属于专名化标签。", "confidence": 0.85}
+{"concept_id": "Q3390520", "language": "zh", "spi": 1, "reason": "自動查驗通關系統 是一个复合结构，但其中的自动、查驗、通關等词汇在普通语境中可能需要一定的背景知识才能完全理解其组合意义。", "confidence": 0.75}
+{"concept_id": "Q3266588", "language": "zh", "spi": 0, "reason": "整体为专有名词，字面汉字不揭示其具体功能或结构。", "confidence": 0.85}
+{"concept_id": "Q2981450", "language": "zh", "spi": 0, "reason": "整体为专名化表达，字面汉字不揭示其内容或结构。", "confidence": 0.85}
+{"concept_id": "Q5530946", "language": "zh", "spi": 0, "reason": "整体为专有名词，字面汉字不揭示其内部结构和含义。", "confidence": 0.85}
+{"concept_id": "Q45177", "language": "zh", "spi": 1, "reason": "免簽證計劃由兩個部分組成，'免簽證'和'計劃'，其中'免簽證'可以從字面理解為不需要簽證，但'計劃'在此並不特指某個計劃，而是與'免簽證'一起構成一個專業術語，需要背景知識來理解其全貌。", "confidence": 0.75}
+{"concept_id": "Q24321", "language": "zh", "spi": 1, "reason": "歐洲聯盟簽證政策由专有名词组成，虽然可以猜测与欧洲联盟和签证有关，但无法从字面直接推断出具体政策内容，需要一定的背景知识。", "confidence": 0.75}
+{"concept_id": "Q19727767", "language": "zh", "spi": 0, "reason": "整体为专名化表达，字面汉字不揭示其作为刑法典的内部结构。", "confidence": 0.85}
+{"concept_id": "Q65059056", "language": "zh", "spi": 1, "reason": "快捷+通道 由两个可识别的语素组成，但快捷的具体含义需要一定的背景知识，不是完全自明的。", "confidence": 0.75}
+{"concept_id": "Q48817210", "language": "zh", "spi": 1, "reason": "自助+出入境+检查+系统 为复合结构，但部分成分如“自助”和“系统”在字面上不直接揭示其功能或概念，需要一定背景知识理解。", "confidence": 0.75}
+{"concept_id": "Q26708838", "language": "zh", "spi": 0, "reason": "整体为专名化表达，字面汉字不揭示其作为法律典籍的内部结构。", "confidence": 0.85}
+{"concept_id": "Q18836874", "language": "zh", "spi": 0, "reason": "整体为专名化标签，字面汉字不揭示具体内容，需要背景知识才能理解。", "confidence": 0.85}
+{"concept_id": "Q18836883", "language": "zh", "spi": 0, "reason": "整体为专名化标签，由特定机构发布，无法从字面推断内容。", "confidence": 0.95}
+{"concept_id": "Q58090767", "language": "zh", "spi": 0, "reason": "整体为专名化标签，字面汉字不揭示具体内容或概念结构。", "confidence": 0.85}
+{"concept_id": "Q15937124", "language": "zh", "spi": 0, "reason": "整体为专名化标签，字面汉字不揭示具体内容，需要背景知识才能理解。", "confidence": 0.85}
+{"concept_id": "Q15937039", "language": "zh", "spi": 0, "reason": "整体为专名化表达，字面汉字不揭示具体内容的内部结构。", "confidence": 0.85}
+{"concept_id": "Q15937013", "language": "zh", "spi": 0, "reason": "整体为专名化标签，无法从字面合理推出概念内容。", "confidence": 0.95}

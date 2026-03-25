@@ -1,0 +1,50 @@
+{"concept_id": "Q47770", "language": "zh", "label": "藍光光碟", "desc": "數據儲存格式", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q29435", "language": "zh", "label": "杜比真高清", "desc": "", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q200483", "language": "zh", "label": "易搜比軟體", "desc": "", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q935809", "language": "zh", "label": "逗号分隔值", "desc": "文文格式", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q726218", "language": "zh", "label": "可擴展使用者介面語言", "desc": "別名：擴展用戶介面語言、可擴展使用者介面語言", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q184473", "language": "zh", "label": "开放文档格式", "desc": "", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q736623", "language": "zh", "label": "Beamer (LaTeX)", "desc": "", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q926165", "language": "zh", "label": "地理标记语言", "desc": "", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q183169", "language": "zh", "label": "爪哇服务页面", "desc": "基於Java的動態網頁技術標準", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q86920", "language": "zh", "label": "文本文件", "desc": "一种仅包含纯文本的电脑文件", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q231136", "language": "zh", "label": "英卡特百科全書", "desc": "數字多媒體百科全書", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q930281", "language": "zh", "label": "Windows缩略图缓存", "desc": "檔名為「thumbs.db」的檔案內容", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q369089", "language": "zh", "label": "Google 藝術與文化", "desc": "", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q731135", "language": "zh", "label": "Microsoft管理控制台", "desc": "", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q368253", "language": "zh", "label": "Uniform Server", "desc": "", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q114409", "language": "zh", "label": "Turtle 語法格式", "desc": "RDF数据模型中表示数据的格式", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q158836", "language": "zh", "label": "Lutz Roeder's .NET Reflector", "desc": "", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q122381", "language": "zh", "label": "黑莓行動電話應用程式世界", "desc": "", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q1970847", "language": "zh", "label": "两行轨道要素形式", "desc": "", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q986448", "language": "zh", "label": "HE-AAC", "desc": "", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q1376385", "language": "zh", "label": "EDID", "desc": "", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q2025611", "language": "zh", "label": "OASIS", "desc": "", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q977900", "language": "zh", "label": "XML纸张规范", "desc": "", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q1983918", "language": "zh", "label": "Nexus", "desc": "", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q8811", "language": "zh", "label": "超文本标记语言", "desc": "为浏览器显示网页内容而设计的一种标记语言", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q974182", "language": "zh", "label": "通用3D", "desc": "", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q959950", "language": "zh", "label": "XBRL", "desc": "", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q176061", "language": "zh", "label": "VRML", "desc": "", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q361923", "language": "zh", "label": "LPAC", "desc": "", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q283579", "language": "zh", "label": "tar格式", "desc": "可以將多個檔案組合成一個名為「tarball」的單個檔案的電腦檔案格式", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q945923", "language": "zh", "label": "WAR", "desc": "", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q959549", "language": "zh", "label": "Shell指令碼", "desc": "为shell编写的脚本或者操作系统的命令行解释器", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q420959", "language": "zh", "label": "藍牙檔案交換程式", "desc": "", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q205748", "language": "zh", "label": "可移植式棋局记录法", "desc": "国际象棋记谱文件格式", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q1023647", "language": "zh", "label": "Microsoft已編譯的HTML Help", "desc": "", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q164388", "language": "zh", "label": "通用標記語言", "desc": "別名：通用置標語言、通用標示語言", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q178990", "language": "zh", "label": "高質量媒體儲存光碟", "desc": "高解析度DVD标准", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q378530", "language": "zh", "label": "Praat语音学软件", "desc": "", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q382944", "language": "zh", "label": "翱翔", "desc": "", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q268201", "language": "zh", "label": "無線標記語言", "desc": "", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q1050471", "language": "zh", "label": "Plist", "desc": "苹果系统文件", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q207819", "language": "zh", "label": "標準通用標記語言", "desc": "標準廣義置標語言、標準廣義標記語言", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q420557", "language": "zh", "label": "DVD播放程式", "desc": "", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q196765", "language": "zh", "label": "证书吊销列表", "desc": "", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q213602", "language": "zh", "label": "Google街景", "desc": "", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q2017", "language": "zh", "label": "维客旅行", "desc": "使用wiki的全球旅游指南", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q263", "language": "zh", "label": "維基文庫", "desc": "蒐集開放內容來源材料的線上圖書館", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q1886335", "language": "zh", "label": "制造者交换格式", "desc": "", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q1890189", "language": "zh", "label": "翻译记忆交换", "desc": "", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q1936828", "language": "zh", "label": "毀滅戰士WAD", "desc": "维基媒体列表条目", "domain": "digital_neologism", "subdomain": "general"}

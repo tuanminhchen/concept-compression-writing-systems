@@ -1,0 +1,50 @@
+{"concept_id": "Q1429295", "language": "zh", "spi": 1, "reason": "整体为专有名词，由地理位置和植物学领域构成，但字面不直接揭示内容，需要背景知识理解其含义。", "confidence": 0.75}
+{"concept_id": "Q973269", "language": "zh", "spi": 1, "reason": "行動和裝置都是常见的中文词汇，但‘行動裝置管理’作为一个新词，其组合意义需要一定的背景知识来理解，不是完全自明的。", "confidence": 0.75}
+{"concept_id": "Q1422837", "language": "zh", "spi": 0, "reason": "整体为书名，属于专名化标签，字面汉字不揭示其内容或概念结构。", "confidence": 0.85}
+{"concept_id": "Q535473", "language": "zh", "spi": 0, "reason": "PCX 是一个缩写，没有从字面直接揭示其概念内容，需要背景知识才能理解其含义。", "confidence": 0.85}
+{"concept_id": "Q1196431", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示“Pandora电台”的内部结构。", "confidence": 0.85}
+{"concept_id": "Q536775", "language": "zh", "spi": 0, "reason": "整体为专有名词，字面汉字不揭示其内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q1189399", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示杂志的内部结构。", "confidence": 0.85}
+{"concept_id": "Q1188969", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示“对外百老汇演出的戏剧作品编目在线数据库”的内部结构。", "confidence": 0.85}
+{"concept_id": "Q1394656", "language": "zh", "spi": 0, "reason": "紅色迴紋針为音译和专名化标签，字面汉字不揭示其概念内容。", "confidence": 0.85}
+{"concept_id": "Q4115031", "language": "zh", "spi": 1, "reason": "中国网络电视台由三个可识别的语素组成，但网络电视作为一个新兴概念，其含义可能需要一些背景知识才能完全理解。", "confidence": 0.75}
+{"concept_id": "Q1048936", "language": "zh", "spi": 0, "reason": "S90 是一个缩写或代号，没有明显的语素或复合结构可以揭示其含义，对普通母语者而言不透明。", "confidence": 0.85}
+{"concept_id": "Q307271", "language": "zh", "spi": 0, "reason": "整体为文件扩展名，属于任意命名，无法从字面合理推出概念内容。", "confidence": 0.95}
+{"concept_id": "Q572649", "language": "zh", "spi": 0, "reason": "整体为专有名词，且包含技术术语，字面不揭示其概念内容。", "confidence": 0.85}
+{"concept_id": "Q1188699", "language": "zh", "spi": 1, "reason": "网络独立宣言为特定概念，虽然包含“网络”和“独立宣言”两个词，但整体为专有名词，字面不揭示具体概念内容，需要背景知识理解其含义。", "confidence": 0.75}
+{"concept_id": "Q1041170", "language": "zh", "spi": 0, "reason": "整体为专有名词，由多个部分组成，但字面意思无法推断其具体功能或概念。", "confidence": 0.85}
+{"concept_id": "Q479833", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示其概念内容。", "confidence": 0.85}
+{"concept_id": "Q1041347", "language": "zh", "spi": 0, "reason": "整体为专有名词，无明显的语素或复合结构提示其含义，需要背景知识才能理解。", "confidence": 0.85}
+{"concept_id": "Q379324", "language": "zh", "spi": 1, "reason": "進階創作格式 由两个词组成，但進階和創作格式的语义组合并不直观，需要一定的背景知识才能理解其含义。", "confidence": 0.75}
+{"concept_id": "Q1393805", "language": "zh", "spi": 0, "reason": "整体为任意命名，字面汉字不揭示其概念内容。", "confidence": 0.85}
+{"concept_id": "Q1046656", "language": "zh", "spi": 1, "reason": "The label '圖形裝置介面' is a compound of recognizable morphemes, but the meaning is not fully transparent without background knowledge.", "confidence": 0.75}
+{"concept_id": "Q976637", "language": "zh", "spi": 1, "reason": "复合词结构，但‘Web平台’和‘安装程序’的语义组合需要一定的背景知识才能完全理解。", "confidence": 0.75}
+{"concept_id": "Q375296", "language": "zh", "spi": 0, "reason": "整体为缩写和专名化标签，无法从字面合理推出概念内容。", "confidence": 0.95}
+{"concept_id": "Q4117029", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示其具体含义。", "confidence": 0.85}
+{"concept_id": "Q4115106", "language": "zh", "spi": 0, "reason": "整体为品牌名称，属于专名化标签，无法从字面合理推出概念内容。", "confidence": 0.85}
+{"concept_id": "Q370344", "language": "zh", "spi": 0, "reason": "整体为复合结构，但每个语素（開放式、出版、發佈、系統）在字面上不直接揭示其概念内容，需要专业知识或背景知识来理解。", "confidence": 0.75}
+{"concept_id": "Q1531638", "language": "zh", "spi": 0, "reason": "整体为复合结构，但每个部分（全球、网络、导航器）在字面上不直接揭示其作为导航器的概念，且属于数字新词，可能需要特定领域知识才能理解。", "confidence": 0.75}
+{"concept_id": "Q4119059", "language": "zh", "spi": 0, "reason": "整体为数字和日子的组合，没有直接指向具体概念，属于任意命名。", "confidence": 0.85}
+{"concept_id": "Q32111", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示“微博客社交網站”的内部结构。", "confidence": 0.85}
+{"concept_id": "Q31964", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示其作为网络数据库的内部结构。", "confidence": 0.85}
+{"concept_id": "Q4189717", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示其内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q373", "language": "zh", "spi": 1, "reason": "维基和导游分别指代维基百科和导游，但组合在一起形成了一个新词，其含义需要一定的背景知识来理解。", "confidence": 0.85}
+{"concept_id": "Q4120450", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示‘在线’的内部结构，且‘伊斯兰’作为专有名词，其含义不通过字面表达。", "confidence": 0.85}
+{"concept_id": "Q92526", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示“微博客网站”的内部结构。", "confidence": 0.85}
+{"concept_id": "Q627554", "language": "zh", "spi": 0, "reason": "憑證簽署請求 为数字新词，整体为任意命名，无法从字面合理推出概念内容。", "confidence": 0.85}
+{"concept_id": "Q116947", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示即时通讯服务的内部结构。", "confidence": 0.85}
+{"concept_id": "Q1022947", "language": "zh", "spi": 1, "reason": "電腦輔助科技由两个常见词汇组成，但‘輔助’一词在复合结构中可能不如‘電腦’和‘科技’那样直观，且在非专业语境中可能需要解释。", "confidence": 0.75}
+{"concept_id": "Q116933", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示社群网络的内部结构。", "confidence": 0.85}
+{"concept_id": "Q624610", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示其内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q73617", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示‘美国报纸’的内部结构。", "confidence": 0.85}
+{"concept_id": "Q1035868", "language": "zh", "spi": 0, "reason": "凯业必达为任意命名，没有明显的语素或复合结构可以揭示其概念内容。", "confidence": 0.95}
+{"concept_id": "Q1050348", "language": "zh", "spi": 1, "reason": "The label combines familiar Chinese characters that individually have clear meanings, but the term itself is a technical one that requires domain knowledge to fully understand.", "confidence": 0.75}
+{"concept_id": "Q172266", "language": "zh", "spi": 0, "reason": "整体为专名化表达，字面汉字不揭示“全球合作数据库”的内部结构。", "confidence": 0.85}
+{"concept_id": "Q4381452", "language": "zh", "spi": 0, "reason": "整体为特定事件或运动的名称，属于任意命名，无法从字面合理推出概念内容。", "confidence": 0.85}
+{"concept_id": "Q59083", "language": "zh", "spi": 0, "reason": "斜杠點为非标准汉字，且没有明显的语素或复合结构，整体为任意命名，无法从字面合理推出概念内容。", "confidence": 0.85}
+{"concept_id": "Q1208798", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示其作为网站的概念内容。", "confidence": 0.85}
+{"concept_id": "Q1472349", "language": "zh", "spi": 0, "reason": "整体为专名化标签，字面汉字不揭示其作为足球门户网站的内部结构。", "confidence": 0.85}
+{"concept_id": "Q1485594", "language": "zh", "spi": 1, "reason": "GIGA电视由GIGA和电视两个部分组成，GIGA是数字的千倍，但电视本身没有从字面意义上提供更多信息，需要一定的背景知识来理解其含义。", "confidence": 0.75}
+{"concept_id": "Q1155881", "language": "zh", "spi": 0, "reason": "整体为专名化标签，字面汉字不揭示其概念内容。", "confidence": 0.85}
+{"concept_id": "Q1224716", "language": "zh", "spi": 0, "reason": "整体为专有名词，柏林爱乐和数字音乐厅均为专有名词，无法从字面推断其概念内容。", "confidence": 0.85}
+{"concept_id": "Q1486163", "language": "zh", "spi": 0, "reason": "GNE 是一个缩写，没有从字面直接揭示其概念内容，需要背景知识才能理解其含义。", "confidence": 0.85}

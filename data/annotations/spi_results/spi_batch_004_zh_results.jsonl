@@ -1,0 +1,50 @@
+{"concept_id": "Q21272794", "language": "zh", "spi": 1, "reason": "横+向壓縮+寬屏幕为复合结构，但横和向壓縮不是常用词汇，需要一定背景知识才能理解其含义。", "confidence": 0.75}
+{"concept_id": "Q103820061", "language": "zh", "spi": 1, "reason": "火烧油层由两个常见词汇组成，但火烧和油层分别指代特定的地质和燃烧过程，整体含义需要一定的背景知识才能理解。", "confidence": 0.75}
+{"concept_id": "Q4788873", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示软件的内部结构。", "confidence": 0.85}
+{"concept_id": "Q6165044", "language": "zh", "spi": 1, "reason": "Java优化处理器由两个部分组成，Java和优化处理器，Java是一个编程语言，优化处理器则暗示对处理器的优化，但单独的Java和优化处理器没有直接指向具体概念，需要一定的背景知识来理解。", "confidence": 0.75}
+{"concept_id": "Q117091378", "language": "zh", "spi": 1, "reason": "电子和图像处理是可识别的成分，但整体组合可能需要一些背景知识来完全理解其含义。", "confidence": 0.75}
+{"concept_id": "Q10850880", "language": "zh", "spi": 0, "reason": "Hacmp 是一个缩写或专有名词，没有明显的语素或复合结构可以揭示其含义。", "confidence": 0.95}
+{"concept_id": "Q123529209", "language": "zh", "spi": 0, "reason": "钢丝录音为非标准术语，字面组合无法直接推断其概念内容，属于任意命名或专名化标签。", "confidence": 0.85}
+{"concept_id": "Q10853335", "language": "zh", "spi": 1, "reason": "Windows 和 清理助手 分别是常见词汇，但组合在一起没有明显的语义关系，需要一定的背景知识来理解其功能。", "confidence": 0.75}
+{"concept_id": "Q6503178", "language": "zh", "spi": 1, "reason": "資源回收筒 和 計算機 分别为常见词汇，但组合在一起时，仅从字面无法直接推断其具体含义，需要一定的背景知识。", "confidence": 0.75}
+{"concept_id": "Q10852229", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示‘流媒体音乐平台’的内部结构。", "confidence": 0.85}
+{"concept_id": "Q10853069", "language": "zh", "spi": 0, "reason": "Transit is a loanword from English and does not have a transparent semantic structure in Chinese.", "confidence": 0.85}
+{"concept_id": "Q10852697", "language": "zh", "spi": 0, "reason": "Strict DLP Chinese is a term that seems to be a specific term in the field of data loss prevention, which is not transparent to a lay reader without prior knowledge.", "confidence": 0.85}
+{"concept_id": "Q10846413", "language": "zh", "spi": 1, "reason": "Action game maker 由 action 和 game maker 组成，action 意为动作，game maker 意为游戏制作者，但 action 在此处没有明确的语义指向，需要一定的背景知识才能理解其含义。", "confidence": 0.75}
+{"concept_id": "Q10890330", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示其作为图像处理软件的内部结构。", "confidence": 0.85}
+{"concept_id": "Q10869057", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示“浏览器”的内部结构。", "confidence": 0.85}
+{"concept_id": "Q10904827", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示其作为音乐平台的内部结构。", "confidence": 0.85}
+{"concept_id": "Q10986558", "language": "zh", "spi": 0, "reason": "整体为非常见复合结构，且无明确语素指向具体概念，难以从字面推断其含义。", "confidence": 0.85}
+{"concept_id": "Q6269464", "language": "zh", "spi": 0, "reason": "整体为专有名词，字面汉字不揭示系统的具体功能或内部结构。", "confidence": 0.85}
+{"concept_id": "Q6458761", "language": "zh", "spi": 0, "reason": "LINPACK基准为专有名词，字面无直接语义信息，需要背景知识才能理解其含义。", "confidence": 0.85}
+{"concept_id": "Q6423293", "language": "zh", "spi": 1, "reason": "知识+工程+环境 为复合结构，但各部分语义透明度有限，需要一定背景知识理解其整体概念。", "confidence": 0.75}
+{"concept_id": "Q11070114", "language": "zh", "spi": 1, "reason": "影子系统由两个汉字组成，但单独的‘影’和‘子’并不直接指向系统的概念，需要一定的背景知识来理解其含义。", "confidence": 0.75}
+{"concept_id": "Q11077272", "language": "zh", "spi": 0, "reason": "整体为任意命名，无法从字面合理推出概念内容。", "confidence": 0.85}
+{"concept_id": "Q11072368", "language": "zh", "spi": 0, "reason": "快播整体为音译专名化表达，字面汉字不揭示其作为视频播放软件的内部结构。", "confidence": 0.85}
+{"concept_id": "Q11074806", "language": "zh", "spi": 1, "reason": "该标签由两个词组成，但每个词单独看都没有明显的语义线索，整体含义需要结合上下文理解，因此具有一定的透明度但不是完全自明的。", "confidence": 0.75}
+{"concept_id": "Q11072391", "language": "zh", "spi": 1, "reason": "快速和启动都是常见词汇，但快速作为形容词修饰启动，构成复合词，其语义关系不是完全自明的，需要一定的背景知识来理解。", "confidence": 0.75}
+{"concept_id": "Q11071469", "language": "zh", "spi": 0, "reason": "整体为品牌名称，为专名化标签，字面汉字不揭示其作为拼音输入法的内部结构。", "confidence": 0.85}
+{"concept_id": "Q8042783", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示其内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q7075034", "language": "zh", "spi": 1, "reason": "复合词'对象描述语言'中的'对象'和'描述'都是常见词汇，但'语言'在此作为名词使用，没有明显的语素线索指向其具体含义，需要一定的背景知识来理解。", "confidence": 0.75}
+{"concept_id": "Q8042789", "language": "zh", "spi": 0, "reason": "整体为专有名词，字面汉字不揭示其概念内容。", "confidence": 0.85}
+{"concept_id": "Q8041714", "language": "zh", "spi": 1, "reason": "复制和安装都是常见词汇，但‘复制安装’作为一个组合词，其语义不是完全自明的，需要一定的背景知识来理解其含义。", "confidence": 0.75}
+{"concept_id": "Q8046834", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示“助手”的内部结构。", "confidence": 0.85}
+{"concept_id": "Q7060684", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示其提供网页安全服务的内部结构。", "confidence": 0.85}
+{"concept_id": "Q7063591", "language": "zh", "spi": 0, "reason": "整体为专名化表达，字面汉字不揭示其内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q9369219", "language": "zh", "spi": 0, "reason": "Metaedit 是一个专有名词，没有明显的语素或复合结构可以揭示其概念内容。", "confidence": 0.95}
+{"concept_id": "Q9368621", "language": "zh", "spi": 0, "reason": "MME 是一个缩写，没有从字面提供其概念内容，需要专业知识才能理解其含义。", "confidence": 0.95}
+{"concept_id": "Q7118292", "language": "zh", "spi": 0, "reason": "PAUP 是一个缩写，没有从字面揭示其概念内容，需要专业知识才能理解其含义。", "confidence": 0.95}
+{"concept_id": "Q7095825", "language": "zh", "spi": 0, "reason": "整体为缩写和专有名词的组合，字面汉字不揭示其概念内容。", "confidence": 0.85}
+{"concept_id": "Q7246952", "language": "zh", "spi": 1, "reason": "问题+求解+环境 为复合结构，但问题求解的具体含义需要一定的背景知识，不是完全自明的。", "confidence": 0.75}
+{"concept_id": "Q11242971", "language": "zh", "spi": 0, "reason": "整体为特定开发代号的专名化表达，字面汉字不揭示其内部结构或含义。", "confidence": 0.85}
+{"concept_id": "Q7118736", "language": "zh", "spi": 0, "reason": "整体为符号表示，不提供语义信息，无法从字面推断概念内容。", "confidence": 0.95}
+{"concept_id": "Q7254691", "language": "zh", "spi": 1, "reason": "伪会话交易由两个不相关的会话交易组成，但‘伪’字增加了理解的难度，需要一定的背景知识。", "confidence": 0.75}
+{"concept_id": "Q7119453", "language": "zh", "spi": 0, "reason": "PIX (微軟) 是一个音译加专名化的标签，字面汉字不揭示其概念内容。", "confidence": 0.85}
+{"concept_id": "Q7635093", "language": "zh", "spi": 1, "reason": "推荐和上层合并本体都是专业术语，虽然推荐可以理解为动词，但上层合并本体作为一个整体，其内部结构对非专业人士不透明。", "confidence": 0.75}
+{"concept_id": "Q7312107", "language": "zh", "spi": 1, "reason": "远程和图形软件均为常见词汇，但远程与图形软件的组合并非直观，需要一定的背景知识来理解其含义。", "confidence": 0.75}
+{"concept_id": "Q7244299", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示软件的内部结构。", "confidence": 0.85}
+{"concept_id": "Q7641969", "language": "zh", "spi": 0, "reason": "SuperBBS 是一个缩写，没有从字面直接揭示其概念内容，需要背景知识才能理解。", "confidence": 0.85}
+{"concept_id": "Q23297255", "language": "zh", "spi": 0, "reason": "整体为专有名词，无明显的语素或复合结构提示其含义。", "confidence": 0.95}
+{"concept_id": "Q24833016", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示其作为互联网视频平台的内部结构。", "confidence": 0.85}
+{"concept_id": "Q15912288", "language": "zh", "spi": 0, "reason": "整体为专名化表达，字面汉字不揭示‘门户网站’的内部结构。", "confidence": 0.85}
+{"concept_id": "Q15807046", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示“文件浏览器”的内部结构。", "confidence": 0.85}

@@ -1,0 +1,51 @@
+concept_id,language,label,desc,domain,subdomain
+Q6987428,en,telegraph,telecommunication system,science_tech,general
+Q7315737,en,Resonance Raman spectroscopy,Raman spectroscopy technique,science_tech,general
+Q858325,en,anti-aliasing,proces used before a signal sampler to prevent aliasing,science_tech,general
+Q251212,en,Internet of things,Internet-like structure connecting everyday physical objects,science_tech,general
+Q463026,en,contour crafting,technology for 3D printing of buildings,science_tech,general
+Q676252,en,motion capture,tracking procedure which makes it possible to detect any type of movement and convert it to a digital format,science_tech,general
+Q221425,en,industrial etching,manufacturing process using baths of etching chemicals to remove material,science_tech,general
+Q303288,en,solar thermal energy,technology using solar energy to heat something,science_tech,general
+Q490249,en,bone conduction,conduction of sound to the inner ear through bones other than the ossicles of the middle ear,science_tech,general
+Q874342,en,interactive television,form of media convergence,science_tech,general
+Q486936,en,deep reactive-ion etching,highly anisotropic etch process,science_tech,general
+Q333717,en,goal-line technology,electronic aid to determine if a goal has been scored or not,science_tech,general
+Q246103,en,overscan,behavior in certain television sets where part of the picture is cut off,science_tech,general
+Q254183,en,augmented reality,interactive experience of a real-world environment enhanced by computer-generated perceptual information spatially registered to the user's environment,science_tech,general
+Q211017,en,e-government,use of electronic communications to improve government services,science_tech,general
+Q3537732,en,radio reception,,science_tech,general
+Q3274317,en,IBM ThinkPad ThinkLight,keyboard light,science_tech,general
+Q2246483,en,lubrication method,method where the lubricant is to be distributed in a machine,science_tech,general
+Q3490039,en,sound-on-disc,an early type of sound film installations,science_tech,general
+Q1755670,en,reliability-centered maintenance,maintenance planning approach based on reliability and safety system assessment,science_tech,general
+Q2135146,en,receiver autonomous integrity monitoring,technology to assess the integrity of GPS signals,science_tech,general
+Q2697287,en,radio communication,technology of using radio waves to carry information,science_tech,general
+Q878691,en,bit slicing,computer technique,science_tech,general
+Q1780765,en,companding,method of mitigating the detrimental effects of a channel with limited dynamic range,science_tech,general
+Q2188827,en,hanging scroll,type of scroll painting,science_tech,general
+Q3634161,en,organ culture,technology in cultivation,science_tech,general
+Q3042540,en,X-ray microtomography,X-ray imaging method,science_tech,general
+Q3006273,en,pixelation,image artifact in which individual pixels of a raster image are visible,science_tech,general
+Q2119938,en,saturation diving,"diving where all tissues are saturated with inert gas, and pressure on the body is maintained for the duration of assignments",science_tech,general
+Q2368605,en,etching,technique in microfabrication,science_tech,general
+Q1756248,en,particle image velocimetry,method to measure velocities in fluid,science_tech,general
+Q1756385,en,time release technology,mechanism that delivers a drug with a delay after its administration,science_tech,general
+Q841645,en,Internet television,distribution of television content via the public Internet,science_tech,general
+Q680016,en,roaming,"ability of a mobile network operator to automatically receive or make calls in an other foreign network, to send and receive data, or to have access to other cellular network services",science_tech,general
+Q844613,en,sintering,"process of compacting granular material into a coherent solid by heat or pressure, without melting",science_tech,general
+Q1045587,en,supersampling,anti-aliasing method,science_tech,general
+Q1155630,en,missile defense,defense concept involving the destruction of attacking missiles,science_tech,general
+Q352072,en,link aggregation,computer networking technology to increase throughput by using multiple connections in parallel,science_tech,general
+Q1142557,en,T9,predictive text input technology for mobile phones,science_tech,general
+Q1071882,en,TurboCache,technology by Nvidia,science_tech,general
+Q904595,en,token bus network,computer network architecture,science_tech,general
+Q357554,en,ripple control,controlling electrical loads by a superimposed signal on the standard mains frequency,science_tech,general
+Q1063793,en,integrated logistics support,technology in the system engineering to lower a product life cycle cost and decrease demand for logistics by the maintenance system optimization,science_tech,general
+Q1122190,en,computer-integrated manufacturing,Manufacturing approach of using computers to control the entire production process,science_tech,general
+Q682496,en,systems engineering,interdisciplinary field of engineering and engineering management that focuses on how to design and manage complex systems over their life cycles,science_tech,general
+Q1047300,en,Mechanical engineering technology,overview of mechanical engineering technology,science_tech,general
+Q918306,en,thermal insulation,insulation against heat transfer,science_tech,general
+Q1128138,en,direct digital control,reading and steering of HVAC devices,science_tech,general
+Q370563,en,cloud security,"broad set of policies, technologies, applications, and controls utilized to protect virtualized IP, data, applications, services, and the associated infrastructure of cloud computing",science_tech,general
+Q10296912,en,imaging method,method of medical technology,science_tech,general

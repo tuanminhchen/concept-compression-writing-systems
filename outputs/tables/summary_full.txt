@@ -1,0 +1,32 @@
+# summary_stats
+n_rows=900
+
+## domain_counts
+digital_neologism	300
+institution_policy	300
+science_tech	300
+
+## ccr
+n_valid=900
+mean=0.6611865266666667
+median=0.5
+std=0.48666028301277453
+
+## spi_en_counts
+0	348
+1	544
+2	8
+
+## spi_zh_counts
+0	617
+1	259
+2	24
+
+## lat_en_counts
+B	26
+S	874
+
+## lat_zh_counts
+B	77
+H	112
+S	711

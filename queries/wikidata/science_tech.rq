@@ -1,0 +1,25 @@
+# 科学与技术相关实体：科学 (Q336)、软件 (Q7397)、化合物 (Q11016) 等实例
+# 要求同时存在英文与简体中文标签。LIMIT 可按需调小以避免超时。
+SELECT DISTINCT ?concept_id ?en_label ?zh_label ?en_desc ?zh_desc WHERE {
+  {
+    ?item wdt:P31/wdt:P279* wd:Q336 .
+  } UNION {
+    ?item wdt:P31 wd:Q7397 .
+  } UNION {
+    ?item wdt:P31 wd:Q11016 .
+  }
+  ?item rdfs:label ?en_label .
+  FILTER(LANG(?en_label) = "en")
+  ?item rdfs:label ?zh_label .
+  FILTER(LANG(?zh_label) IN ("zh", "zh-cn", "zh-hans", "zh-hant"))
+  OPTIONAL {
+    ?item schema:description ?en_desc .
+    FILTER(LANG(?en_desc) = "en")
+  }
+  OPTIONAL {
+    ?item schema:description ?zh_desc .
+    FILTER(LANG(?zh_desc) IN ("zh", "zh-cn", "zh-hans", "zh-hant"))
+  }
+  BIND(REPLACE(STR(?item), "http://www.wikidata.org/entity/", "") AS ?concept_id)
+}
+LIMIT 4000

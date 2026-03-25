@@ -1,0 +1,50 @@
+{"concept_id": "Q22868", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示‘俄罗斯电视联播网’的内部结构。", "confidence": 0.85}
+{"concept_id": "Q4585", "language": "zh", "spi": 1, "reason": "沙发和冲浪都是常见词汇，但组合在一起形成了一个新词，其含义需要背景知识来理解，因此具有一定的透明度但不是完全自明的。", "confidence": 0.75}
+{"concept_id": "Q1388362", "language": "zh", "spi": 0, "reason": "整体为任意命名，字面汉字不揭示“卫星音乐”的内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q1072180", "language": "zh", "spi": 1, "reason": "该标签由多个词汇组成，但每个词汇的具体含义在非专业背景下可能不明确，需要一定的背景知识来理解其整体意义。", "confidence": 0.75}
+{"concept_id": "Q1185230", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示“网络影片平台”的内部结构。", "confidence": 0.85}
+{"concept_id": "Q219763", "language": "zh", "spi": 0, "reason": "整体为任意命名、专名化标签，无法从字面合理推出概念内容。", "confidence": 0.85}
+{"concept_id": "Q1406710", "language": "zh", "spi": 0, "reason": "该标签为数字新造词，没有明显的语素或复合结构可以揭示其语义，整体为任意命名。", "confidence": 0.85}
+{"concept_id": "Q1204187", "language": "zh", "spi": 0, "reason": "整体为任意命名，字面汉字不揭示概念内容，属于专名化标签。", "confidence": 0.85}
+{"concept_id": "Q250173", "language": "zh", "spi": 1, "reason": "钥匙和串是常见词汇，但组合在一起时，‘钥匙串’的语义并不是直接从单个词的语义推断出来，需要一定的背景知识。", "confidence": 0.75}
+{"concept_id": "Q1141412", "language": "zh", "spi": 0, "reason": "整体为缩写，字面汉字不揭示其概念内容。", "confidence": 0.85}
+{"concept_id": "Q905689", "language": "zh", "spi": 0, "reason": "整体为任意命名、专名化标签，无法从字面合理推出概念内容。", "confidence": 0.85}
+{"concept_id": "Q1196805", "language": "zh", "spi": 0, "reason": "整体为专有名词，字面汉字不揭示其概念内容，属于任意命名或专名化标签。", "confidence": 0.85}
+{"concept_id": "Q266990", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示其概念内容。", "confidence": 0.85}
+{"concept_id": "Q258778", "language": "zh", "spi": 0, "reason": "XAML 是一个缩写，没有从字面意义上揭示其定义，需要背景知识才能理解其含义。", "confidence": 0.95}
+{"concept_id": "Q212327", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示“资料类型描述”的内部结构。", "confidence": 0.85}
+{"concept_id": "Q196465", "language": "zh", "spi": 0, "reason": "EXIF 是一个缩写，没有从字面揭示其作为文件格式的概念内容。", "confidence": 0.95}
+{"concept_id": "Q194831", "language": "zh", "spi": 0, "reason": "CAB 作为缩写，没有直接从字面揭示其概念内容，需要背景知识才能理解其含义。", "confidence": 0.85}
+{"concept_id": "Q209054", "language": "zh", "spi": 0, "reason": "AVI是音译，不直接揭示其作为视频文件格式的概念内容。", "confidence": 0.95}
+{"concept_id": "Q1109779", "language": "zh", "spi": 1, "reason": "文件和快捷方式都是常见词汇，但组合在一起时，快捷方式的具体含义需要背景知识，因此具有一定的透明度但不是完全自明的。", "confidence": 0.75}
+{"concept_id": "Q1143208", "language": "zh", "spi": 1, "reason": "CUE脚本由CUE和脚本两部分组成，CUE是一个缩写，脚本则是一个常见的词根，但整体上CUE脚本作为一个缩写，其含义不完全从字面可以推断出来，需要一定的背景知识。", "confidence": 0.75}
+{"concept_id": "Q1238229", "language": "zh", "spi": 0, "reason": "STL 是一个缩写，其含义需要背景知识才能理解，不是通过字面意思直接推断出来的。", "confidence": 0.95}
+{"concept_id": "Q1122075", "language": "zh", "spi": 0, "reason": "整体为任意命名，字面汉字不揭示“可计算文档”的内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q219983", "language": "zh", "spi": 0, "reason": "ZOO 是一个缩写，没有从字面揭示其作为档案格式的概念内容。", "confidence": 0.95}
+{"concept_id": "Q288256", "language": "zh", "spi": 0, "reason": "ACE 是一个缩写，没有从字面意义上揭示其作为文件格式的概念，需要背景知识才能理解其含义。", "confidence": 0.95}
+{"concept_id": "Q1385430", "language": "zh", "spi": 0, "reason": "整体为专名化表达，字面汉字不揭示“太阳系外行星在线数据库”的内部结构。", "confidence": 0.85}
+{"concept_id": "Q1397143", "language": "zh", "spi": 0, "reason": "整体为专名化表达，字面汉字不揭示“通讯社”的内部结构。", "confidence": 0.85}
+{"concept_id": "Q1398059", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示‘人脉’的内部结构。", "confidence": 0.85}
+{"concept_id": "Q1179914", "language": "zh", "spi": 0, "reason": "整体为专名化标签，字面汉字不揭示其概念内容。", "confidence": 0.85}
+{"concept_id": "Q380319", "language": "zh", "spi": 1, "reason": "动态和链接库都是常见词汇，但动态作为前缀在这里没有明确的意义，需要背景知识理解其作为共享函数库的概念。", "confidence": 0.75}
+{"concept_id": "Q428159", "language": "zh", "spi": 0, "reason": "SVCD 是一个缩写，没有从字面直接揭示其概念内容，需要背景知识才能理解其含义。", "confidence": 0.85}
+{"concept_id": "Q996052", "language": "zh", "spi": 0, "reason": "整体为专名化标签，字面汉字不揭示其作为问题求解器的内部结构。", "confidence": 0.85}
+{"concept_id": "Q1165116", "language": "zh", "spi": 1, "reason": "Perl 和 模組 分别是可识别的成分，但 Perl 作为一种编程语言，其模組的概念需要一定的背景知识才能理解，因此不是完全透明。", "confidence": 0.75}
+{"concept_id": "Q989961", "language": "zh", "spi": 0, "reason": "整体为任意命名，字面汉字不揭示其作为示踪物的概念内容。", "confidence": 0.85}
+{"concept_id": "Q969634", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示其内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q971477", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示其作为望远镜的功能或特性。", "confidence": 0.85}
+{"concept_id": "Q382011", "language": "zh", "spi": 0, "reason": "整体为任意命名，字面汉字不揭示“程序信息”的内部结构。", "confidence": 0.85}
+{"concept_id": "Q478705", "language": "zh", "spi": 1, "reason": "复合词“代理”和“自动配置”分别具有明确含义，但整体词组在自然语言中不常见，需要一定的背景知识来理解其含义。", "confidence": 0.75}
+{"concept_id": "Q1002643", "language": "zh", "spi": 0, "reason": "XRandR 是一个缩写，没有从字面意义上揭示其概念内容，需要专业知识才能理解其含义。", "confidence": 0.95}
+{"concept_id": "Q426674", "language": "zh", "spi": 1, "reason": "复合词“临时”和“文件”分别有明确含义，但“临时文件”作为一个整体，其语义并非完全自明，需要一定的背景知识来理解其具体含义。", "confidence": 0.75}
+{"concept_id": "Q1194435", "language": "zh", "spi": 0, "reason": "MPEG2-TS 是一个缩写，没有从字面揭示其概念内容，需要专业知识才能理解其含义。", "confidence": 0.95}
+{"concept_id": "Q1166919", "language": "zh", "spi": 1, "reason": "达尔文信息分类体系结构为复合结构，但达尔文和分类体系结构两个部分对于非专业人士来说可能不够透明，需要一定的背景知识来理解其含义。", "confidence": 0.75}
+{"concept_id": "Q2193155", "language": "zh", "spi": 1, "reason": "Java 类别档案为专有名词，Java 为编程语言名称，类别档案为文件类型，但整体不透明，需要背景知识才能理解其含义。", "confidence": 0.75}
+{"concept_id": "Q2297620", "language": "zh", "spi": 0, "reason": "整体为专有名词，字面汉字不揭示其内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q2190356", "language": "zh", "spi": 1, "reason": "Lossless JPEG 是一个专有名词，由 'Lossless' 和 'JPEG' 组成，'Lossless' 表示无损压缩，'JPEG' 是一种图像文件格式，但整体上不是通过语素或复合结构直接传达其概念。", "confidence": 0.85}
+{"concept_id": "Q4174036", "language": "zh", "spi": 0, "reason": "整体为专名化表达，字面汉字不揭示其内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q1203487", "language": "zh", "spi": 1, "reason": "抖音百科由抖音和百科两个词组成，抖音作为品牌名称具有一定的透明度，但百科作为一个词汇整体并不直接揭示其作为在线百科全书的概念，需要一定的背景知识。", "confidence": 0.75}
+{"concept_id": "Q2104918", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示其内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q2119595", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示“Wavefront .obj文件”的内部结构。", "confidence": 0.85}
+{"concept_id": "Q2307314", "language": "zh", "spi": 0, "reason": "整体为复合结构，但每个成分的语义不透明，无法从字面推断概念内容。", "confidence": 0.85}
+{"concept_id": "Q4122324", "language": "zh", "spi": 1, "reason": "若比鄰 是由两个汉字组成，但这两个字单独看没有明显的语义指向，需要结合上下文才能理解其含义，因此具有一定的透明度但不是完全自明的。", "confidence": 0.75}

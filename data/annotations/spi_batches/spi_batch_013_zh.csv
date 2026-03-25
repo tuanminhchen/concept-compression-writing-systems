@@ -1,0 +1,51 @@
+concept_id,language,label,desc,domain,subdomain
+Q307740,zh,iDeaS,軟體,digital_neologism,general
+Q1269709,zh,PHAR,,digital_neologism,general
+Q826165,zh,网络本体语言,编纂本体的知识表达语言,digital_neologism,general
+Q1340077,zh,编码档案描述,,digital_neologism,general
+Q824708,zh,引文格式语言,,digital_neologism,general
+Q641388,zh,Creole (标记语言),,digital_neologism,general
+Q684554,zh,Autorun脚本,自動播放的設置文件,digital_neologism,general
+Q1312725,zh,本地共享对象,,digital_neologism,general
+Q1260547,zh,LRC格式,带有时间轴的歌词文件格式,digital_neologism,general
+Q116038,zh,安全增强式Linux,Linux核心安全模組,digital_neologism,general
+Q1315657,zh,Textile (标记语言),,digital_neologism,general
+Q634978,zh,EAR (文件格式),,digital_neologism,general
+Q831087,zh,地理数据文件,,digital_neologism,general
+Q683670,zh,WebP,,digital_neologism,general
+Q357569,zh,哈希码,,digital_neologism,general
+Q294730,zh,AMD 700晶片組系列,,digital_neologism,general
+Q672985,zh,Au文件格式,音頻文件格式,digital_neologism,general
+Q1485017,zh,GDSII,,digital_neologism,general
+Q1428303,zh,FITS,,digital_neologism,general
+Q1545782,zh,智能游戏格式,棋盘游戏记谱文件格式,digital_neologism,general
+Q1566078,zh,HTML应用程序,,digital_neologism,general
+Q2053,zh,動態超文件標示語言第5版,超文本标记语言的第五次修订版本,digital_neologism,general
+Q1530640,zh,MPEG-4 ALS,,digital_neologism,general
+Q1546911,zh,XPInstall,,digital_neologism,general
+Q2115,zh,可擴展標記語言,別名：可擴展置標語言、可擴充標示語言、擴展標注語言,digital_neologism,general
+Q722609,zh,機讀編目格式標準,图书馆编目数据标准,digital_neologism,general
+Q921122,zh,JAR,,digital_neologism,general
+Q1690938,zh,活件定义格式,,digital_neologism,general
+Q719519,zh,福斯夫－愛德華茲記號法,,digital_neologism,general
+Q1570391,zh,Uuencode,,digital_neologism,general
+Q762694,zh,PostScript打印机描述文件,,digital_neologism,general
+Q1662484,zh,信息簡報設施,,digital_neologism,general
+Q391444,zh,Microsoft Office 2004 for Mac,,digital_neologism,general
+Q919226,zh,MPEG-1 音频层I（MP1）,,digital_neologism,general
+Q918221,zh,Web開放字型格式,,digital_neologism,general
+Q388612,zh,SAP Web应用服务器,,digital_neologism,general
+Q1601835,zh,標準測試資料格式,,digital_neologism,general
+Q1593782,zh,FASTA格式,文件格式,digital_neologism,general
+Q900927,zh,DOT语言,,digital_neologism,general
+Q901031,zh,DVI (文件格式),,digital_neologism,general
+Q1587964,zh,Harwell-Boeing文件格式,,digital_neologism,general
+Q1601331,zh,传输中性封装格式,,digital_neologism,general
+Q784695,zh,ZIM (文件格式),,digital_neologism,general
+Q79587,zh,KML,用於在網路地圖中表達地理註釋與視覺化的表示方式,digital_neologism,general
+Q904873,zh,密碼訊息語法,,digital_neologism,general
+Q751800,zh,TrueType,,digital_neologism,general
+Q1840684,zh,隐私增强型电子邮件,,digital_neologism,general
+Q32061,zh,可扩展样式语言,别名:可扩展样式语言，可扩展风格语言,digital_neologism,general
+Q42332,zh,可移植文档格式,用於呈現文件檔案的文件格式系列,digital_neologism,general
+Q46441,zh,层叠样式表,用于调整文档样式的标记语言,digital_neologism,general

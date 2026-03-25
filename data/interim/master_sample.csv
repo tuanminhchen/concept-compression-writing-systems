@@ -1,0 +1,901 @@
+id,concept_id,domain,subdomain,en_label,zh_label,en_desc,zh_desc,qc_flag
+1,Q5074262,science_tech,general,charge control,充電控制,,,ok
+2,Q1420475,science_tech,general,laser Doppler velocimetry,激光多普勒测速,optical method of measuring fluid flow,,ok
+3,Q4476379,science_tech,general,mobility management,临时移动用户识别码,one of the major functions of a GSM or a UMTS network that allows mobile phones to work,,ok
+4,Q207971,science_tech,general,token ring,令牌環,technology developed by IBM for local area networks,,ok
+5,Q1425307,science_tech,general,Théâtrophone,劇院電話,technology,,ok
+6,Q5157383,science_tech,general,computer-aided mural,电脑辅助壁画,use of computer technology for designing mural art and wall decoration resulting in the frescography procedure,,ok
+7,Q81945,science_tech,general,Voice over IP,網際協議通話技術,technology for transmitting voice and other data over IP networks,透過 IP 網路傳輸語音和其他資料的技術。,ok
+8,Q4135593,science_tech,general,creative geography,創造性空間,film editing technique,,ok
+9,Q5377214,science_tech,general,Energy security and renewable technology,能源安全和可再生技術,,,ok
+10,Q2590038,science_tech,general,AirPrint,隔空打印,technology in Apple Inc.'s macOS and iOS operating systems for printing via a wireless LAN,,ok
+11,Q4400004,science_tech,general,Roll-to-roll processing,卷对卷技术,countinous printing method that prints directly onto a roll of fabric or other materials,,ok
+12,Q2429654,science_tech,general,tape bias,磁帶偏向,technique that improve the fidelity of analogue tape recorders,,ok
+13,Q1425813,science_tech,general,nasal irrigation,鼻沖洗,personal hygiene practice for rinsing out nasal passages.,,ok
+14,Q5437019,science_tech,general,fast approximate anti-aliasing,快速近似抗鋸齒,anti-aliasing algorithm created by Timothy Lottes,,ok
+15,Q1935611,science_tech,general,millipede memory,Millipede,"non-volatile computer memory stored on nanoscopic pits burned into the surface of a thin polymer layer, read and written by a MEMS-based probe",,ok
+16,Q1958286,science_tech,general,web indexing,网络索引,methods for indexing the contents of a website or of the Internet as a whole.,,ok
+17,Q4112083,science_tech,general,virtual currency,虚拟货币,currency in a virtual environment,,ok
+18,Q4505965,science_tech,general,frescography,壁画数码印刷,"method for producing murals digitally on paper, canvas, glass or tiles",,ok
+19,Q1788216,science_tech,general,desktop virtualization,桌面即服务,software technology that separates the desktop environment and associated application software from the physical client device that is used to access it,,ok
+20,Q1479544,science_tech,general,nanoelectronics,奈米電子學,use of nanotechnology in electronic components,,ok
+21,Q116007,science_tech,general,anammox,厭氧氨氧化菌,"anaerobic ammonium oxidation, a microbial process of the nitrogen cycle",,ok
+22,Q2022368,science_tech,general,Teller-Ulam design,泰勒-乌拉姆设计方案,,,ok
+23,Q4112081,science_tech,general,network virtualization,网络虚拟化,combining hardware and software network resources and network functionality into a single administrative entity,,ok
+24,Q185571,science_tech,general,fluidics,流體元件,use of a fluid to perform analog or digital computing operations,,ok
+25,Q4817336,science_tech,general,atomic layer epitaxy,原子層磊晶,,,ok
+26,Q5403359,science_tech,general,Ethernet flow control,IEEE 802.3x,technology for computer networking,,ok
+27,Q2577671,science_tech,general,bio-energy with carbon capture and storage,生物能源与碳捕获和储存,"removing carbon dioxide from the atmosphere by growing plants, and then putting it permanently underground",,ok
+28,Q210816,science_tech,general,launch control,发动控制,electronic aid to assist drivers,,ok
+29,Q872,science_tech,general,radio,无线电,technology of signaling and communicating using radio waves,利用頻率在300GHz以下的電磁波，傳遞信號或通信的技術,ok
+30,Q51817,science_tech,general,Synchronous Digital Hierarchy,同步数字体系,standardized protocol that transfers multiple digital bit streams synchronously over optical fiber,,ok
+31,Q51832,science_tech,general,Plesiochronous digital hierarchy,准同步数字体系,technology used in telecommunications networks,,ok
+32,Q64809,science_tech,general,High Frame Rate,高畫面更新率,frame rate technology with a higher frame rate than the former conventional frame rates,,ok
+33,Q62270,science_tech,general,RPC,遠程過程調用,mechanism to allow software to execute a remote procedure,,ok
+34,Q270471,science_tech,general,virtualization,硬件虚拟化,computing technique for setting up virtual versions of operating systems or computer resources,將計算機實體資源抽象轉換為若干資源環境的技術,ok
+35,Q5526366,science_tech,general,membrane gas separation,薄膜氣體分離,technology for splitting specific gases out of mixtures,,ok
+36,Q1592494,science_tech,general,heat-assisted magnetic recording,熱輔助磁性錄寫,magnetic storage technology,,ok
+37,Q217270,science_tech,general,echolocation,动物回声定位,the general use of reflected sound waves to locate objects,,ok
+38,Q5628952,science_tech,general,HARMST,高深寬比微結構技術,fabrication technology,,ok
+39,Q5647631,science_tech,general,handscroll,長卷,long narrow scroll for displaying painting and calligraphy,,ok
+40,Q184199,science_tech,general,automation,自动化技术,control systems using technology such that a process or procedure is performed with minimal human assistance,使用各种控制系统的操作设备,ok
+41,Q174858,science_tech,general,molecular modelling,分子建模,discovering chemical properties by physical simulations,,ok
+42,Q5591934,science_tech,general,grading on a curve,评分曲线,,,ok
+43,Q1487512,science_tech,general,tape-automated bonding,载带自动键合,industrial process in electronics,,ok
+44,Q184915,science_tech,general,interlaced video,隔行扫描,video displaying technique,,ok
+45,Q5972003,science_tech,general,IMETS,綜合氣象系統,Military technology,,ok
+46,Q5973191,science_tech,general,IP forwarding,IP转发,process used to determine which path a packet or datagram can be sent,,ok
+47,Q1630384,science_tech,general,Lorentz force velocimetry,洛伦兹力测速仪,electromagnetic flow measurement technique,,ok
+48,Q264364,science_tech,general,Common Gateway Interface,通用网关接口,Interface which offers a standard protocol for web servers to execute programs install,公用網關接口,ok
+49,Q1671136,science_tech,general,Pound–Drever–Hall technique,龐德德-瑞福-霍爾技術,light-stabilizing technique,,ok
+50,Q1754803,science_tech,general,register renaming,寄存器重命名,technique that eliminates the false data dependencies arising from the reuse of architectural registers by successive instructions that do not have any real data dependencies between them,消除由於在它們之間沒有任何實際數據依賴性的連續指令重用架構寄存器而產生的錯誤數據依賴性的技術,ok
+51,Q6987428,science_tech,general,telegraph,電報,telecommunication system,電力通信系統,ok
+52,Q7315737,science_tech,general,Resonance Raman spectroscopy,共振拉曼光谱学,Raman spectroscopy technique,,ok
+53,Q858325,science_tech,general,anti-aliasing,抗混叠滤波器,proces used before a signal sampler to prevent aliasing,,ok
+54,Q251212,science_tech,general,Internet of things,物联网,Internet-like structure connecting everyday physical objects,能行使獨立功能的普通物體實現互聯互通的網絡,ok
+55,Q463026,science_tech,general,contour crafting,轮廓成型工艺暨3D建筑打印,technology for 3D printing of buildings,,ok
+56,Q676252,science_tech,general,motion capture,动作捕捉,tracking procedure which makes it possible to detect any type of movement and convert it to a digital format,記錄並處理人或其他物體動作的技術,ok
+57,Q221425,science_tech,general,industrial etching,化學銑切,manufacturing process using baths of etching chemicals to remove material,,ok
+58,Q303288,science_tech,general,solar thermal energy,太陽熱能,technology using solar energy to heat something,,ok
+59,Q490249,science_tech,general,bone conduction,骨传导,conduction of sound to the inner ear through bones other than the ossicles of the middle ear,,ok
+60,Q874342,science_tech,general,interactive television,互动电视,form of media convergence,一种电视平台类型,ok
+61,Q486936,science_tech,general,deep reactive-ion etching,深度反應性離子蝕刻,highly anisotropic etch process,,ok
+62,Q333717,science_tech,general,goal-line technology,门线技术,electronic aid to determine if a goal has been scored or not,,ok
+63,Q246103,science_tech,general,overscan,過掃描,behavior in certain television sets where part of the picture is cut off,,ok
+64,Q254183,science_tech,general,augmented reality,擴增實境,interactive experience of a real-world environment enhanced by computer-generated perceptual information spatially registered to the user's environment,別名：增強現實、增強實境、擴充實境,ok
+65,Q211017,science_tech,general,e-government,电子政务,use of electronic communications to improve government services,,ok
+66,Q3537732,science_tech,general,radio reception,无线电,,一种电磁波,ok
+67,Q3274317,science_tech,general,IBM ThinkPad ThinkLight,ThinkLight,keyboard light,,ok
+68,Q2246483,science_tech,general,lubrication method,润滑方法,method where the lubricant is to be distributed in a machine,,ok
+69,Q3490039,science_tech,general,sound-on-disc,影音分離,an early type of sound film installations,,ok
+70,Q1755670,science_tech,general,reliability-centered maintenance,以可靠性為中心的維修,maintenance planning approach based on reliability and safety system assessment,,ok
+71,Q2135146,science_tech,general,receiver autonomous integrity monitoring,接收机自主完整性监测,technology to assess the integrity of GPS signals,,ok
+72,Q2697287,science_tech,general,radio communication,无线电通信,technology of using radio waves to carry information,,ok
+73,Q878691,science_tech,general,bit slicing,位元片,computer technique,,ok
+74,Q1780765,science_tech,general,companding,縮擴,method of mitigating the detrimental effects of a channel with limited dynamic range,,ok
+75,Q2188827,science_tech,general,hanging scroll,立軸,type of scroll painting,中國書畫裝裱的一種式樣，也稱掛軸,ok
+76,Q3634161,science_tech,general,organ culture,器官培養,technology in cultivation,,ok
+77,Q3042540,science_tech,general,X-ray microtomography,微電腦斷層掃描,X-ray imaging method,,ok
+78,Q3006273,science_tech,general,pixelation,像素化,image artifact in which individual pixels of a raster image are visible,,ok
+79,Q2119938,science_tech,general,saturation diving,飽和潛水,"diving where all tissues are saturated with inert gas, and pressure on the body is maintained for the duration of assignments",,ok
+80,Q2368605,science_tech,general,etching,刻蚀,technique in microfabrication,半導體製程,ok
+81,Q1756248,science_tech,general,particle image velocimetry,粒子圖像測速技術,method to measure velocities in fluid,,ok
+82,Q1756385,science_tech,general,time release technology,緩釋技術,mechanism that delivers a drug with a delay after its administration,,ok
+83,Q841645,science_tech,general,Internet television,网络电视,distribution of television content via the public Internet,通過公共互聯網分發電視內容,ok
+84,Q680016,science_tech,general,roaming,漫遊,"ability of a mobile network operator to automatically receive or make calls in an other foreign network, to send and receive data, or to have access to other cellular network services",在本地网络之外使用移动通信服务,ok
+85,Q844613,science_tech,general,sintering,燒結,"process of compacting granular material into a coherent solid by heat or pressure, without melting",,ok
+86,Q1045587,science_tech,general,supersampling,超级采样,anti-aliasing method,,ok
+87,Q1155630,science_tech,general,missile defense,战区导弹防御系统,defense concept involving the destruction of attacking missiles,,ok
+88,Q352072,science_tech,general,link aggregation,链路聚合,computer networking technology to increase throughput by using multiple connections in parallel,,ok
+89,Q1142557,science_tech,general,T9,9鍵文字輸入法,predictive text input technology for mobile phones,手機的預測文本輸入技術,ok
+90,Q1071882,science_tech,general,TurboCache,NVIDIA TurboCache,technology by Nvidia,,ok
+91,Q904595,science_tech,general,token bus network,令牌总线,computer network architecture,,ok
+92,Q357554,science_tech,general,ripple control,削峰,controlling electrical loads by a superimposed signal on the standard mains frequency,,ok
+93,Q1063793,science_tech,general,integrated logistics support,綜合後勤保障,technology in the system engineering to lower a product life cycle cost and decrease demand for logistics by the maintenance system optimization,,ok
+94,Q1122190,science_tech,general,computer-integrated manufacturing,電腦整合製造,Manufacturing approach of using computers to control the entire production process,,ok
+95,Q682496,science_tech,general,systems engineering,系统工程,interdisciplinary field of engineering and engineering management that focuses on how to design and manage complex systems over their life cycles,工程与工程管理领域的跨学科研究领域，专注于如何在整个生命周期内设计和管理复杂系统,ok
+96,Q1047300,science_tech,general,Mechanical engineering technology,機械工程技術,overview of mechanical engineering technology,,ok
+97,Q918306,science_tech,general,thermal insulation,热绝缘,insulation against heat transfer,,ok
+98,Q1128138,science_tech,general,direct digital control,直接數位控制,reading and steering of HVAC devices,,ok
+99,Q370563,science_tech,general,cloud security,雲端運算的安全性,"broad set of policies, technologies, applications, and controls utilized to protect virtualized IP, data, applications, services, and the associated infrastructure of cloud computing",,ok
+100,Q10296912,science_tech,general,imaging method,成像,method of medical technology,,ok
+101,Q8075320,science_tech,general,Zuora,祖睿,American enterprise software company,,ok
+102,Q11702361,science_tech,general,food storage,食品儲存,type of storage that allows food to be eaten after time,,ok
+103,Q718608,science_tech,general,dosage form,劑型,completed form of a pharmaceutical preparation in which prescribed doses of medication are included,指代用于上市销售的药物产品形式的药物制剂术语,ok
+104,Q744862,science_tech,general,Trusted Execution Technology,Intel受信任執行技術,"computer hardware technology by Intel, verifies a launch environment and establishes the root of trust, which in turn allows software to build a chain of trust",,ok
+105,Q12646543,science_tech,general,Power to gas,電轉氣,process to convert electric power into hydrogen or methane,,ok
+106,Q972851,science_tech,general,surface-conduction electron-emitter display,表面傳導電子發射顯示器,technology,別名：表面傳導電子發射顯示器,ok
+107,Q815830,science_tech,general,Digital Audio Broadcasting,數碼聲音廣播,digital radio standard,數位語音廣播,ok
+108,Q971505,science_tech,general,general-purpose computing on graphics processing units,图形处理器通用计算,use of a graphics processing unit to perform computation in applications traditionally handled by the central processing unit,使用GPU来完成除了绘制以外的其他传统由CPU承担的计算任务,ok
+109,Q6840171,science_tech,general,Microsoft Music Central,微软音乐中心,CD-ROM music encyclopedia by Microsoft Home,,ok
+110,Q756568,science_tech,general,digital signage,数字标牌,computer screen or electronic light panel used as signage with dynamically changing content,子的标志,ok
+111,Q1017228,science_tech,general,bus sniffing,匯流排窺探器,scheme by which a coherency controller (snooper) monitors or snoops,,ok
+112,Q831858,science_tech,general,power over Ethernet,以太网供电,system for delivering power along with data over an Ethernet cable,在以太网双绞线同时传输数据和电力的技术,ok
+113,Q10847376,science_tech,general,horizontal back porch,HBP,Display Technology,,ok
+114,Q11122272,science_tech,general,horizontal scroll,横披,,中国书画的一种装裱形式,ok
+115,Q821098,science_tech,general,telephone newspaper,电话报纸,technology,,ok
+116,Q12115009,science_tech,general,cross-platform virtualization,跨平台虚拟化,type of computer virtualisation,,ok
+117,Q13417140,science_tech,general,wing warping,翘曲机翼,early system for lateral control of a fixed-wing aircraft,,ok
+118,Q1013431,science_tech,general,dynamic device mapping,動態裝置對映更新技術,technology,電腦切換器技術,ok
+119,Q11105328,science_tech,general,word analysis,析字,rhetorical technique,,ok
+120,Q6897378,science_tech,general,Momo,陌陌,software,一个社交软件,ok
+121,Q1192553,science_tech,general,facial recognition system,人臉辨識系統,computer application capable of identifying or verifying an individual person from a digital image,计算机科学技术,ok
+122,Q1172408,science_tech,general,remote data transmission,数据远程传送,transmission of data between computers over a medium,,ok
+123,Q4781169,science_tech,general,Apple HD SC Setup,蘋果公司HD SC設置,software,,ok
+124,Q4781745,science_tech,general,iOS app approvals,IOS应用程序审核,methods used by Apple for approving or rejecting apps from the app store.,苹果应用审核规则,ok
+125,Q5282296,science_tech,general,Disk First Aid,磁盤急救,deprecated Apple utility software,,ok
+126,Q7935028,science_tech,general,Virtual Radar Client,模擬雷達軟體,radar program used on VATSIM,,ok
+127,Q5255023,science_tech,general,My5,我的第五台,brand name of video-on-demand services offered by Channel 5 in the United Kingdom,,ok
+128,Q4781275,science_tech,general,Apple menu,苹果菜单,drop-down menu,,ok
+129,Q4781496,science_tech,general,application release automation,应用程序自动化发布,process of automating packaging and deployment of an application,,ok
+130,Q7936540,science_tech,general,Visual Café,Visual Cafe,,,ok
+131,Q7977910,science_tech,general,We the People,我们人民,United States government public opinion input website,美国白宫联署网站,ok
+132,Q134260478,science_tech,general,infrastructure intelligence,基础设施智能,"Integration of artificial intelligence with physical infrastructure to enable real-time optimization, automation, and self-learning across energy, mobility, and smart services.",将人工智能与物理基础设施集成，以实现能源、移动和智能服务的实时优化、自动化和自学习。,ok
+133,Q134262851,science_tech,general,self-optimizing systems,自我优化系统,"Systems that automatically adjust and improve their performance over time without human intervention, based on real-time data and learning algorithms.",基于实时数据和学习算法，无需人工干预即可随时间自动调整和改进其性能的系统。,ok
+134,Q6883835,science_tech,general,Mixcraft,全能音雄,multitrack recording application,,ok
+135,Q4817929,science_tech,general,Attack Surface Analyzer,攻击表面分析器,,,ok
+136,Q4822388,science_tech,general,Postback,回发,,,ok
+137,Q4824324,science_tech,general,Australian Integrated Forecast System,澳洲綜合預報系統,,,ok
+138,Q6908766,science_tech,general,Mop.com,猫扑网,Chinese bulletin board system,简体中文网上论坛和社交网站,ok
+139,Q132774334,science_tech,general,album of paintings,画册,,,ok
+140,Q4826241,science_tech,general,Sketchbook,素描簿,Sketchbook presentation software,,ok
+141,Q56283264,science_tech,general,refraction networking,折射网络,internet censorship circumvention technique,互聯網審查規避技術,ok
+142,Q110475758,science_tech,general,screw propeller,船用螺旋桨,,,ok
+143,Q48967837,science_tech,general,technological literacy,技術素養,"ability to use, manage, understand, and assess technology",,ok
+144,Q104569338,science_tech,general,Independent Core Cooling System,緊急爐心冷卻系統,security system for nuclear power plants ensuring continuous cooling even after a major disaster interrrupting ordinary suppy with water and electricity,,ok
+145,Q48972079,science_tech,general,variable refresh rate,可變重新整理率,display technology which varies the refresh rate of a display on the fly,,ok
+146,Q107285264,science_tech,general,Sorption enhanced water gas shift,吸附增強水煤氣變換,technology combining a water-gas shift reaction with the adsorption of CO2 onto a solid material,,ok
+147,Q28104579,science_tech,general,album leaf,相册叶,sheet of paper that is or was part of an album,一种传统艺术形式,ok
+148,Q7908420,science_tech,general,Vagaa,哇嘎,,点对点软件,ok
+149,Q25143914,science_tech,general,Genotyping by sequencing,基因分型测序,,,ok
+150,Q7939997,science_tech,general,Volatility,Volatility (内存取证),computer memory forensics,,ok
+151,Q21272794,science_tech,general,anamorphic widescreen,橫向壓縮寬屏幕,technique that compresses a widescreen image onto a 4:3 frame,,ok
+152,Q103820061,science_tech,general,in situ combustion,火烧油层,"in oil recovery, the injection of an oxidizing gas and the combustion of a part of the reservoir",,ok
+153,Q4788873,science_tech,general,Arena,Arena (軟體),discrete event simulation software simulation and automation software,,ok
+154,Q6165044,science_tech,general,Java optimized processor,Java优化处理器,processor which can execute Java bytecode,,ok
+155,Q117091378,science_tech,general,electronic imaging,电子图像处理系统,"process of recording, storing, and management of graphic information or images for use in computer or video systems",,ok
+156,Q10850880,science_tech,general,IBM High Availability Cluster Multiprocessing,Hacmp,Clustering software from IBM,,ok
+157,Q123529209,science_tech,general,Wire recording,钢丝录音,early magnetic recording technology,,ok
+158,Q10853335,science_tech,general,ARSwp,Windows清理助手,,一款适用于Windows操作系统的计算机安全防护软件,ok
+159,Q6503178,science_tech,general,trash,資源回收筒 (計算機),temporary storage for files that have been deleted,,ok
+160,Q10852229,science_tech,general,QQ Music,QQ音乐,Tencent Music-operated Chinese music streaming service,腾讯公司的流媒体音乐平台,ok
+161,Q10853069,science_tech,general,fundamental risk,Transit,,,ok
+162,Q10852697,science_tech,general,SDC,Strict DLP Chinese,,,ok
+163,Q10846413,science_tech,general,Pixel Game Maker MV,Action game maker,visual editor based game engine,,ok
+164,Q10890330,science_tech,general,NEO iMAGING,光影魔术手,,,ok
+165,Q10869057,science_tech,general,The World Browser,世界之窗浏览器,,瀏覽器,ok
+166,Q10904827,science_tech,general,thousand tunes player,千千静听,,中国大陆音乐平台,ok
+167,Q10986558,science_tech,general,scalability testing,擴充套件性測試,"testing to measure an application's capability to scale up or out its non-functional capabilities, such as determining the limit of users or ensuring user experience during high loads",,ok
+168,Q6269464,science_tech,general,Joint Theater Level Simulation,战区级联合作战兵棋系统,military simulation system,美国开发的兵棋系统,ok
+169,Q6458761,science_tech,general,LINPACK benchmarks,LINPACK基准,software,,ok
+170,Q6423293,science_tech,general,Knowledge Engineering Environment,知识工程环境,Lisp development tool,,ok
+171,Q11070114,science_tech,general,PowerShadow,影子系统,,,ok
+172,Q11077272,science_tech,general,SmartRename,拖把更名器,,,ok
+173,Q11072368,science_tech,general,Qvod,快播,media player software,视频播放软件,ok
+174,Q11074806,science_tech,general,Ulead Photo Express,我形我速,software,,ok
+175,Q11072391,science_tech,general,fastboot,快速启动,Android bootloader mode that allows flashing a system image to a device,,ok
+176,Q11071469,science_tech,general,Microsoft Pinyin IME,微软拼音输入法,pinyin input method implementation developed by Microsoft and Harbin Institute of Technology,汉语拼音输入法,ok
+177,Q8042783,science_tech,general,X keyboard extension,X鍵盤擴展,software,,ok
+178,Q7075034,science_tech,general,Object Description Language,对象描述语言,,,ok
+179,Q8042789,science_tech,general,X session manager,X会话管理器,session management program,,ok
+180,Q8041714,science_tech,general,XCOPY deployment,复制安装,,,ok
+181,Q8046834,science_tech,general,Yahoo! Assistant,雅虎助手,,,ok
+182,Q7060684,science_tech,general,Norton Safe Web,諾頓網頁安全,software service by Symantec Corporation,,ok
+183,Q7063591,science_tech,general,Nottingham Arabidopsis Stock Centre,诺丁汉拟南芥库存中心,Arabidopsis resource center at the University of Nottingham,,ok
+184,Q9369219,science_tech,general,MetaEdit+,Metaedit,,,ok
+185,Q9368621,science_tech,general,Windows Multimedia Extensions,MME,,,ok
+186,Q7118292,science_tech,general,Phylogenetic Analysis Using Parsimony *and other methods,PAUP,software,,ok
+187,Q7095825,science_tech,general,OpenMI Standard,OpenMI-规范,,OpenMI-规范,ok
+188,Q7246952,science_tech,general,Problem Solving Environment,问题求解环境,type of computer software,,ok
+189,Q11242971,science_tech,general,Miki,SF-A2开发代号miki,voice synthesizer software,AHS歌声库系列,ok
+190,Q7118736,science_tech,general,PC²,PC^2,,,ok
+191,Q7254691,science_tech,general,pseudoconversational transaction,伪会话交易,,,ok
+192,Q7119453,science_tech,general,PIX,PIX (微軟),performance tuning and debugging tool,,ok
+193,Q7635093,science_tech,general,Suggested Upper Merged Ontology,推荐上层合并本体,type of upper ontology for computer systems,,ok
+194,Q7312107,science_tech,general,Remote Graphics Software,远程图形软件,remote desktop software,,ok
+195,Q7244299,science_tech,general,Prince XML,Prince (軟體),"software product, XML + CSS formatter, from YesLogic, formerly Prince XML",,ok
+196,Q7641969,science_tech,general,SuperBBS,SuperBBS (SBBS),BBS software package written by Aki Antman and Risto Virkkala,,ok
+197,Q23297255,science_tech,general,Big Al (software),BIG AL,English language Vocaloid software,,ok
+198,Q24833016,science_tech,general,Mango TV,芒果TV,Chinese video streaming platform,湖南广播电视台互联网视频平台,ok
+199,Q15912288,science_tech,general,QQ.com,腾讯网,Chinese portal website,中国门户网站,ok
+200,Q15807046,science_tech,general,ES File Explorer,ES文件浏览器,File management software for the Android operating system,,ok
+201,Q12594263,science_tech,general,Ryugyŏng Changgi,柳京将棋,Janggi software,朝鲜将棋软件,ok
+202,Q15912509,science_tech,general,Tencent Computer Manager,腾讯电脑管家,software,软件,ok
+203,Q23579713,science_tech,general,Community Earth System Model,群體地球系統模型,numerical simulation of Earth systems,,ok
+204,Q24834774,science_tech,general,360 Yunpan,360云盘,,,ok
+205,Q23542287,science_tech,general,Microsoft Power BI,Power BI,business analytics service by Microsoft,微软数据分析软件,ok
+206,Q15912234,science_tech,general,Wandoujia,豌豆荚,,,ok
+207,Q15927131,science_tech,general,WeMeet,微米 (軟體),,,ok
+208,Q15927531,science_tech,general,amap,高德地圖,navigation application,中國地圖軟件,ok
+209,Q15928738,science_tech,general,Herosoft STHVCD,豪杰超级解霸,software,,ok
+210,Q24836220,science_tech,general,Weiyun,腾讯微云,cloud storage service,腾讯云存储服务,ok
+211,Q23680120,science_tech,general,CNTK,Microsoft Cognitive Toolkit,"free, easy-to-use, open-source, commercial-grade toolkit that trains deep learning algorithms to learn like the human brain",,ok
+212,Q17042610,science_tech,general,Naval Observatory Vector Astrometry Subroutines,美國海軍天文台向量天測學副程式,astronomy software library,,ok
+213,Q7679607,science_tech,general,TalkBox Voice Messenger,TalkBox 語音聊,instant messaging software,,ok
+214,Q7671022,science_tech,general,TOPCAT,数据表格操作工具TOPCAT,Software Tool for OPerations on Catalogues And Tables,,ok
+215,Q15494057,science_tech,general,Mastercoin,万事达币,software,,ok
+216,Q28135345,science_tech,general,WiFi Master Key,WiFi万能钥匙,wifi sharing software,WiFi密码共享工具,ok
+217,Q15896237,science_tech,general,KuGou,酷狗音乐,Chinese music streaming service operated by Tencent Music,中国大陆的一个音乐平台,ok
+218,Q15898172,science_tech,general,Zhihu,知乎,Chinese question-and-answer website,中文社会化问答网站,ok
+219,Q21041527,science_tech,general,defeat device,減效裝置,software,,ok
+220,Q15242322,science_tech,general,Lulu (app),Lulu,mobile app that lets women rate men,,ok
+221,Q7663672,science_tech,general,System Policy Editor,系统策略编辑器,Discontinued Windows administration tool,,ok
+222,Q27928931,science_tech,general,Calendar,日历,Windows application from Microsoft,,ok
+223,Q7389455,science_tech,general,SDI Tools,SDI工具,commercial software,,ok
+224,Q21042804,science_tech,general,17LIVE,17直播,mobile app,即時影音串流平台,ok
+225,Q17042611,science_tech,general,NCSS,NCSS (統計軟體),statistical software,,ok
+226,Q23680026,science_tech,general,Paktor,Paktor拍拖,dating and networking mobile application,,ok
+227,Q15633715,science_tech,general,Buffer,Buffer（應用程序）,"software application for the web and mobile, designed to manage accounts in multiple social networks",,ok
+228,Q24024832,science_tech,general,Spiking (mobile app),Spiking,mobile social trading platform,,ok
+229,Q28136228,science_tech,general,Miaopai,秒拍,Chinese video sharing and live streaming service,,ok
+230,Q15904677,science_tech,general,Cheetah Security Browser,猎豹安全浏览器,Chromium-based web browser with WebKit and Trident engines,,ok
+231,Q7671401,science_tech,general,TRIP Database,TRIP資料庫,Clinical search engine,,ok
+232,Q18844946,science_tech,general,Windows Mixed Reality,Windows Holographic,mixed reality computing platform by Microsoft,微软增强现实平台,ok
+233,Q17084669,science_tech,general,software token,軟體令牌,multi-factor authentication,,ok
+234,Q24838019,science_tech,general,Ele.me,饿了么,online food delivery and local life service platform,中國大陸生活服務平台,ok
+235,Q24836390,science_tech,general,RaidCall,RC語音,gaming VoIP software,一個網路團隊語音通訊平臺的電腦軟體,ok
+236,Q11259709,science_tech,general,Swapnote,不知不覺交換日記,2011 application software for the Nintendo 3DS,,ok
+237,Q24839807,science_tech,general,apple zhushou,苹果應用助手,,,ok
+238,Q19599488,science_tech,general,Microsoft Download Manager,Microsoft下载管理器,computer programme,,ok
+239,Q11315313,science_tech,general,Soft-Denchi,软件电池,,,ok
+240,Q11325079,science_tech,general,Nintendo DSi Camera,任天堂DSi相機,,,ok
+241,Q24841151,science_tech,general,360 Extreme Browser,360极速浏览器,,网页浏览器,ok
+242,Q24836950,science_tech,general,Webtoon,NAVER WEBTOON,Webtoon hosting service,行動漫畫平台,ok
+243,Q19854793,science_tech,general,Boxful,寶易存,self storage company,,ok
+244,Q24841467,science_tech,general,360 Safeguard,360安全卫士,software,计算机安全辅助软件,ok
+245,Q28402090,science_tech,general,Zapya,快牙,File sharing app of China,,ok
+246,Q21041339,science_tech,general,Moments,微信朋友圈,,,ok
+247,Q7388714,science_tech,general,SAP Business ByDesign,SAP OnDemand Solutions,cloud enterprise resource planning software (Cloud ERP),,ok
+248,Q21190510,science_tech,general,DiDi,滴滴出行,Chinese transportation network company headquartered in Beijing,總部位於北京的交通网络公司,ok
+249,Q22080128,science_tech,general,U,英國電視Play,Video-on-demand service owned by UKTV,,needs_review
+250,Q28410483,science_tech,general,Baicizhan,百词斩,,,ok
+251,Q17164390,science_tech,general,Dynamic Leecher Protection,动态反吸血驴保护,,,ok
+252,Q17164093,science_tech,general,Windows Picture and Fax Viewer,Windows圖片及傳真檢視器,,,ok
+253,Q16947973,science_tech,general,Cainiao,菜鸟网络科技有限公司,package delivery service in China,物流公司,ok
+254,Q28502244,science_tech,general,Microsoft Power Automate,微软工作流程自动化软件,software by Microsoft for automation of recurring tasks,,ok
+255,Q19854637,science_tech,general,WPS Word Processor,WPS文字处理系统,Chinese-language DOS word processor,辦公軟件,ok
+256,Q28453245,science_tech,general,Leon,LEON (VOCALOID),soul-themed male vocal for the Vocaloid software,,ok
+257,Q18651095,science_tech,general,360 Clean Droid,360清理大师,,,ok
+258,Q18651125,science_tech,general,Google Now Launcher,Google即时桌面,,,ok
+259,Q18651505,science_tech,general,YY English TV Shows,人人影视,,中國大陸的影視字幕組網站,ok
+260,Q19773017,science_tech,general,NIAONiao Virtual Singer,袅袅虚拟歌手,first Chinese Singing Synthesizer,免费电子音乐制作语音合成软件,ok
+261,Q30929789,science_tech,general,ANiUTa,"ANiUTa#ANiUTa 原聲電台 Run Girls, Run！的PLAYLIST for You!",Music streaming service dedicated to anime-songs,,ok
+262,Q7444867,science_tech,general,secure coding,程式編寫安全,practice of avoiding accidental introduction of security vulnerabilities while developing software,,ok
+263,Q63017823,science_tech,general,MISP Threat Sharing,恶意软件信息共享平台,open source threat intelligence platform,,ok
+264,Q22682080,science_tech,general,RIPS,加強超文本預處理器安全性,software static code analysis tool,,ok
+265,Q14623425,science_tech,general,Cinemagraph,Lumia imaging apps,imaging applications by Microsoft Mobile,,ok
+266,Q15952517,science_tech,general,Tango,Project Tango,mobile computer vision platform for Android developed by Google,,ok
+267,Q18153273,science_tech,general,Global Address Space Programming Interface,全域性地址空間程式設計介面,VED PRAKASH PAL,,ok
+268,Q63065130,science_tech,general,esomidas,欧洲南方天文台慕尼黑图像数据分析系统,European Southern Observatory Munich Image Data Analysis System,,ok
+269,Q15981447,science_tech,general,Auroracoin,極光幣,Cryptocurrency,,ok
+270,Q30943865,science_tech,general,Nintendo Switch Online,任天堂Switch Online,"paid online service for the Nintendo Switch and Nintendo Switch 2, which provides several functions",任天堂Switch的在線服務,ok
+271,Q30945932,science_tech,general,NoxPlayer,夜神安卓模拟器,The Android emulator to play mobile games on PC,在電腦上玩手機遊戲的安卓模擬器,ok
+272,Q15989663,science_tech,general,global distribution system,全球分銷系統,computerised network system owned or operated by a company that enables transactions between travel industry service providers,,ok
+273,Q65075414,science_tech,general,Windows Remote Management,WinRM,implementation of WS-Management,,ok
+274,Q15995081,science_tech,general,Funshion,風行網,peer-to-peer streaming site in China,,ok
+275,Q17023100,science_tech,general,Koubei,口碑网,Chinese website,中国生活服务平台,ok
+276,Q65953937,science_tech,general,LingoCloud,彩云小译,a translation software,一款翻译软件,ok
+277,Q7795897,science_tech,general,Thomson Reuters Messenger,汤森路透信使,Professional Instant messaging client,,ok
+278,Q17010810,science_tech,general,Distributed manufacturing,分布式制造,decentralized manufacturing coordinated using information technology,,ok
+279,Q62019997,science_tech,general,NetEase Instant Messaging,網易云信,,,ok
+280,Q7394873,science_tech,general,STV Player,蘇格蘭電視Player,free Ad-funded streaming service based in UK,,ok
+281,Q28450700,science_tech,general,Alarms & Clock,Windows 闹钟和时钟,Microsoft Windows app,微軟Windows應用程式,ok
+282,Q7860618,science_tech,general,type-in program,自己輸入源代碼,Software whose source code is entered by the user,,ok
+283,Q20648354,science_tech,general,System Integrity Protection,系統完整性保護,Security mechanism of OS X,,ok
+284,Q20644946,science_tech,general,Quire.io,Quire,collaborative task management tool for breaking down goals in hierarchical lists,Quire是一款專案協同管理軟體，Quire的樹狀結構的項目列表，可以讓繁多的待辦項目，有層次的分類管理。,ok
+285,Q16247009,science_tech,general,Cambridge Algebra System,剑桥代数系统,computer algebra system,,ok
+286,Q116756249,science_tech,general,CLever Audio Plug-in,CLAP (音频插件格式),audio interface and effect program,,ok
+287,Q29364603,science_tech,general,PDF Expert (software),PDF点睛,PDF editing software,,ok
+288,Q7805276,science_tech,general,Time bomb,定时炸弹 (软件),Computer virus,,ok
+289,Q16251052,science_tech,general,Garant,卡蘭特法律數據庫,Russian legal research company,,ok
+290,Q115917025,science_tech,general,Freeform,无边记,Brainstorming software developed by Apple,,ok
+291,Q7860903,science_tech,general,Type generalization,一般化类,,,ok
+292,Q25345993,science_tech,general,HPCG benchmark,HPCG基准,supercomputing benchmark test,,ok
+293,Q56423180,science_tech,general,SPDX License List,SPDX授權條款列表,,,ok
+294,Q14473766,science_tech,general,PowerWord,金山词霸,,词典软件,ok
+295,Q16000499,science_tech,general,OpenWorm,开放蠕虫,digital organism,,ok
+296,Q110745757,science_tech,general,Android NDK,Android原生开发套件,Software development kit,,ok
+297,Q20313081,science_tech,general,BBC Store,BBC商城,2015–2017 video on demand store,,ok
+298,Q7898420,science_tech,general,Uppaal Model Checker,Uppaal模型检查器,integrated tool environment,,ok
+299,Q36218339,science_tech,general,Yixin (software),弈心,,,ok
+300,Q7530427,science_tech,general,Sirius visualization software,Sirius可视化软件,molecular modelling and analysis system,,ok
+301,Q749168,institution_policy,general,Decretals of Gregory IX,额我略九世教令集,Canon law codification,,ok
+302,Q674827,institution_policy,general,Strafgesetzbuch,德國刑法典,German criminal code,德国法律,ok
+303,Q7451795,institution_policy,general,separate system,賓夕法尼亞制度,prison system,,ok
+304,Q331504,institution_policy,general,Convention against Transnational Organized Crime,联合国打击跨国有组织犯罪公约,organized crime,,ok
+305,Q4705345,institution_policy,general,Hồng Đức Code,洪德法典,legal code promulgated by Lê Thánh Tông in 1483,,ok
+306,Q2910030,institution_policy,general,Basic Law: Human Dignity and Liberty,基本法：人类尊严与自由,de facto constitutional law of Israel,,ok
+307,Q869796,institution_policy,general,Swiss Criminal Code,瑞士刑法典,criminal code,,ok
+308,Q1029679,institution_policy,general,Polish Penal Code,波兰刑法典,Poland's criminal-law code,,ok
+309,Q677681,institution_policy,general,French penal code,刑法典,criminal code,法国法律,ok
+310,Q29441474,institution_policy,general,Penal Code of Macau,澳門特別行政區刑法典,,,ok
+311,Q210752,institution_policy,general,Didache,十二使徒遺訓,1st-century Koine Greek Christian text,,ok
+312,Q10883973,institution_policy,general,Imagawa Kana Mokuroku,今川假名目錄,,,ok
+313,Q20687997,institution_policy,general,Contract law of the People's Republic of China,中华人民共和国合同法,law of China,中华人民共和国法律,ok
+314,Q7351554,institution_policy,general,Roberti-Roos Assault Weapons Control Act of 1989,1989年羅伯蒂-羅斯攻擊性武器控制法案,California legislation regarding assault weapons,,ok
+315,Q11414805,institution_policy,general,Nagoya Avec Murder,名古屋情侣殺人事件,"1988 murder and rape case in Nagoya, Japan",,ok
+316,Q1342448,institution_policy,general,Engishiki,延喜式,Japanese book about laws and customs,延喜式者，皇紀一五六五年藤原時平奉醍醐天皇敕所肇撰。,ok
+317,Q1454299,institution_policy,general,Liberal democratic basic order,自由民主憲政秩序,"unchangeable, constitutional core structure of the community according to the constitution of the Federal Republic of Germany",,ok
+318,Q2912186,institution_policy,general,Asher yatzar,猶太教如廁祝福,Jewish blessing,,ok
+319,Q97183183,institution_policy,general,Republic Act No. 11479,2020年反恐法,11479th republic act of the Philippines,,ok
+320,Q1455195,institution_policy,general,Arm's length principle,arm's lengh bargaining,To make a transaction as if the parties were independent from each other,,ok
+321,Q112903504,institution_policy,general,Government Organization Law,政府組織法,,,ok
+322,Q8081639,institution_policy,general,Ōmuta murders,大牟田4人殺害事件,gang killings in Japan,,ok
+323,Q11329795,institution_policy,general,Park House Tamagawa,Park House多摩川,,,ok
+324,Q2880546,institution_policy,general,Basic Law: The Knesset,以色列國會選舉法,"First of the Basic Laws of Israel, outlining its parliament",,ok
+325,Q11354153,institution_policy,general,Sansē Isshinhō,三世一身法,,,ok
+326,Q4866981,institution_policy,general,Basic Law: Israel as the Nation-State of the Jewish People,犹太民族国家法,law defining Israel as a ethnostate,,ok
+327,Q7232630,institution_policy,general,Portuguese Criminal Code,葡萄牙共和国刑法,criminal code in Portugal,,ok
+328,Q4469074,institution_policy,general,Criminal Code of the RSFSR (1926),1926年俄羅斯蘇維埃聯邦社會主義共和國刑法,,,ok
+329,Q2904273,institution_policy,general,Basic Law: The Government,基本法：政府,Israeli law,,ok
+330,Q5796704,institution_policy,general,Penal Code of Argentina,阿根廷刑法典,,,ok
+331,Q874190,institution_policy,general,Reserved political positions,保留政治立場,practice of ensuring minority participation in government,,ok
+332,Q3045049,institution_policy,general,Disallowance and reservation,拒准及保留,Constitutional concept,,ok
+333,Q1414408,institution_policy,general,Parliament Acts 1911 and 1949,1911年及1949年國會法令,"two Acts of the Parliament of the United Kingdom, which jointly form part of the British constitution",,ok
+334,Q2750187,institution_policy,general,Penal Code of Japan,日本刑法,one of six Codes that form the foundation of modern Japanese law,,ok
+335,Q5185534,institution_policy,general,Criminal Code of Finland,芬蘭刑法,Finnish Act 39/1889,,ok
+336,Q695790,institution_policy,general,Constitutio Criminalis Carolina,加洛林纳刑法典,Holy Roman Empire legislation,,ok
+337,Q7777754,institution_policy,general,Theft Act (Northern Ireland) 1969,1969年盜竊罪法令（北愛爾蘭）,United Kingdom legislation,,ok
+338,Q5197762,institution_policy,general,Republic Act No. 10175,2012预防网络犯罪法,10175th republic act in the Philippines,,ok
+339,Q302471,institution_policy,general,Penal Code of Singapore,刑法,criminal code,,ok
+340,Q453914,institution_policy,general,State of siege,警备状态,constitutional law,,ok
+341,Q3436245,institution_policy,general,Danish Penal Code,丹麦刑法,act of the Parliament of Denmark,,ok
+342,Q2981598,institution_policy,general,French Penal Code of 1791,1791法国刑法典,French Revolution-era penal code,,ok
+343,Q4819349,institution_policy,general,Auburn system,奥本監獄系统,19th-century prison system,,ok
+344,Q27617,institution_policy,general,denazification,去纳粹化,"process by which former civilian and military members of Nazi Germany, under Allied Control Council authority, participated in abandonment of Nazi principles",清除納粹主義對德國的影響的轉型正義運動,ok
+345,Q7810046,institution_policy,general,Title 17 of the United States Code,美国法典第17章,United States copyright law,,ok
+346,Q1065972,institution_policy,general,Code of Federal Regulations,聯邦規則彙編,compilation of US federal regulations,,ok
+347,Q916673,institution_policy,general,The Signature at MGM Grand,美高梅署名酒店,"condo-hotel in Las Vegas, built in 2006",,ok
+348,Q2480675,institution_policy,general,Local Autonomy Act,地方自治法,Japanese law,日本法律,ok
+349,Q2981449,institution_policy,general,Civil Code of Macau,民法典,,,ok
+350,Q427530,institution_policy,general,timar,蒂马尔制,land granted by the Ottoman sultans,,ok
+351,Q7360292,institution_policy,general,Penal Code of Malaysia,馬來西亞刑法典,criminal code,,ok
+352,Q906196,institution_policy,general,Uniform Commercial Code,統一商法典,American law on commercial transactions,,ok
+353,Q698262,institution_policy,general,Allgemeines bürgerliches Gesetzbuch,奧地利民法典,civil code of Austria,,ok
+354,Q2981466,institution_policy,general,French commercial code,商法典,commercial code in France,法国法律法规,ok
+355,Q6366894,institution_policy,general,Kapodistrias reform,卡波季斯第亞斯改革,Greek administrative division reform,,ok
+356,Q5166243,institution_policy,general,Convention Relating to the Status of Stateless Persons,关于无国籍人地位的公约,1954 United Nations treaty,1954年聯合國條約,ok
+357,Q2593864,institution_policy,general,NEXUS,NEXUS卡,Canada-United States border agreement,,ok
+358,Q151060,institution_policy,general,Civil Code of the French,法国民法典,civil code of 1804,,ok
+359,Q1760625,institution_policy,general,Pseudo-Isidorian Decretals,以西多偽聖諭,9th-century Carolingian-era author and forger,,ok
+360,Q5500181,institution_policy,general,Free and Secure Trade,FAST卡,joint US-Canada border crossing initiative,,ok
+361,Q5185579,institution_policy,general,Criminal Law Act (Northern Ireland) 1967,1967年刑事法律法令（北愛爾蘭）,United Kingdom legislation,,ok
+362,Q630568,institution_policy,general,Portuguese Civil Code,葡萄牙共和国民法,since 1967,,ok
+363,Q2974875,institution_policy,general,Civil Authorities (Special Powers) Act (Northern Ireland) 1922,特别权力法案,United Kingdom legislation,,ok
+364,Q314649,institution_policy,general,Handelsgesetzbuch,德国商法典,German commercial code,,ok
+365,Q14858002,institution_policy,general,penal code of South Korea,韩国刑法,South Korean criminal law code,,ok
+366,Q5323966,institution_policy,general,ePassport gates,电子护照闸门,Type of automated self-service barrier,英國自助出入境檢查系統,ok
+367,Q4676703,institution_policy,general,Act of Uniformity 1549,1549年統一法案,United Kingdom law of religion,,ok
+368,Q206851,institution_policy,general,Civil Code of Russia,俄罗斯联邦民法典,prime source of civil law for the Russian Federation,,ok
+369,Q206834,institution_policy,general,Swiss Civil Code,瑞士民法典,codified law ruling in Switzerland,,ok
+370,Q165728,institution_policy,general,Bürgerliches Gesetzbuch,德国民法典,civil code of Germany,德国1900年施行的民法法典,ok
+371,Q5456963,institution_policy,general,Flags and Emblems (Display) Act (Northern Ireland) 1954,1954年北愛爾蘭旗幟和紋章法,United Kingdom legislation,,ok
+372,Q3518201,institution_policy,general,feudal land tenure,直属封臣,"form of land-holding of a lord, partially concessed to his vassals under the feudal system of Medieval Europe",,ok
+373,Q6056460,institution_policy,general,Interpretation Act (Northern Ireland) 1954,1954年釋義法令（北愛爾蘭）,United Kingdom legislation,,ok
+374,Q849365,institution_policy,general,poll tax in the Ottoman Empire,哈瓦利吉派,type of Islamic tax,,ok
+375,Q465185,institution_policy,general,Edict to Repel Foreign Vessels,異國船掃蕩令,1825 Tokugawa Shogunate law,,ok
+376,Q664925,institution_policy,general,Kobe child murders,酒鬼薔薇聖斗事件,Japanese double-murder case,日本連續殺人案,ok
+377,Q2975523,institution_policy,general,Civil Code of Quebec,魁北克民法典,provincial civil code,,ok
+378,Q5999564,institution_policy,general,Illinois Methamphetamine Precursor Control Act,伊利諾伊州甲基苯丙胺前體管制法案,,,ok
+379,Q206843,institution_policy,general,Civil code of Republic of Latvia,拉脱维亚共和国民法典,,,ok
+380,Q206845,institution_policy,general,Civil Code of Lithuania,立陶宛民法典,,,ok
+381,Q842577,institution_policy,general,Chilean Civil Code,智利民法典,Civil code of Chile since 1857,,ok
+382,Q6015845,institution_policy,general,"Indemnity Act, Bangladesh",孟加拉國賠償法,ordinance that is legalized by President Ziaur Rahman,,ok
+383,Q18836859,institution_policy,general,Decree of the State Council of the People's Republic of China No. 536,中华人民共和国国务院令第536号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+384,Q7247438,institution_policy,general,Proclamation No. 1081,第1081號公告,Document that proclaimed martial law in the Philippines that lasted from 1972 to 1981,,ok
+385,Q3390520,institution_policy,general,E-Gate,自動查驗通關系統,Taiwan Automated Border Control system,自动通关系统,ok
+386,Q3266588,institution_policy,general,e-Channel,自助出入境檢查系統,immigration system of Hong Kong,,ok
+387,Q2981450,institution_policy,general,Brazilian Civil Code,巴西民法典,the official systematic grouping of Brasilian civil rules,,ok
+388,Q5530946,institution_policy,general,Gender Recognition Act 2004,性別承認法,Public General Act of Parliament of the United Kingdom,,ok
+389,Q45177,institution_policy,general,Visa Waiver Program,免簽證計劃,program allowing 90-day visa free travel to the United States for citizens of some countries,美國出入境政策,ok
+390,Q24321,institution_policy,general,visa policy in the European Union,歐洲聯盟簽證政策,overview of the visa policy in the European Union,地域入境事務,ok
+391,Q19727767,institution_policy,general,Criminal Code Act,印尼刑法典,criminal Code of Indonesia and former Dutch East Indies,,ok
+392,Q65059056,institution_policy,general,e-Channel,快捷通道,Immigration system of Mainland China,,ok
+393,Q48817210,institution_policy,general,Automated Border Control system,自助出入境檢查系統,self-service scanning of biometric passports at border crossings,,ok
+394,Q26708838,institution_policy,general,Swedish Penal Code,瑞典刑法典,Swedish law from 1962,,ok
+395,Q18836874,institution_policy,general,Decree of the State Council of the People's Republic of China No. 538,中华人民共和国国务院令第538号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+396,Q18836883,institution_policy,general,Decree of the State Council of the People's Republic of China No. 539,中华人民共和国国务院令第539号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+397,Q58090767,institution_policy,general,Indonesian electoral law of 2017,2017年第7號法令,Indonesian law,,ok
+398,Q15937124,institution_policy,general,Decree of the State Council of the People's Republic of China No. 627,中华人民共和国国务院令第627号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+399,Q15937039,institution_policy,general,Decree of the State Council of the People's Republic of China No. 647,中华人民共和国国务院令第647号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+400,Q15937013,institution_policy,general,Decree of the State Council of the People's Republic of China No. 648,中华人民共和国国务院令第648号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+401,Q15937037,institution_policy,general,Decree of the State Council of the People's Republic of China No. 649,中华人民共和国国务院令第649号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+402,Q5124451,institution_policy,general,Civil Code of the Philippines,菲律宾民法典,private law in the Philippines,,ok
+403,Q5124449,institution_policy,general,Civil Code of the Republic of Korea,韓國民法典,South Korean legislation,,ok
+404,Q5348390,institution_policy,general,Egyptian Civil Code,埃及民法典,civil code of Egypt,,ok
+405,Q1373376,institution_policy,general,penal labor,刑罚劳动,work that prisoners are required to perform,,ok
+406,Q5166303,institution_policy,general,Convention on the Reduction of Statelessness,减少无国籍状态公约,1961 United Nations multilateral treaty,,ok
+407,Q17164556,institution_policy,general,Civil Servants Election And Recall Act,公職人員選舉罷免法,law of Taiwan,中華民國法律,ok
+408,Q1498185,institution_policy,general,penal system in China,中華人民共和國刑法制度,penal system in the People's Republic of China,,ok
+409,Q943866,institution_policy,general,Breviary of Alaric,亚拉里克法律要略,"a collection of Roman law, compiled by order of Alaric II",,ok
+410,Q18835757,institution_policy,general,Exit and Entry Administration Law of the People's Republic of China,中华人民共和国出境入境管理法,law of China,中华人民共和国法律,ok
+411,Q15991255,institution_policy,general,"Marrakesh Treaty to Facilitate Access to Published Works for Persons Who Are Blind, Visually Impaired or Otherwise Print Disabled",关于为盲人、视力障碍者或其他印刷品阅读障碍者获得已出版作品提供便利的马拉喀什条约,treaty,条约,ok
+412,Q4147566,institution_policy,general,Civil Code of Ukraine,乌克兰民法典,civil code adopted in 2003,,ok
+413,Q7250220,institution_policy,general,Property Law of the People's Republic of China,中華人民共和國物權法,law of China,中华人民共和国法律,ok
+414,Q1770529,institution_policy,general,penal transportation,流放,relocation of convicted criminals to a distant place,一种刑罚,ok
+415,Q5020317,institution_policy,general,California Civil Code,加利福尼亞州民法,civil code,,ok
+416,Q18836806,institution_policy,general,Decree of the State Council of the People's Republic of China No. 483,中华人民共和国国务院令第483号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+417,Q6062185,institution_policy,general,Turkish Civil Code of 1926,土耳其民法典,Turkish Civil Code (1926-2001),,ok
+418,Q5575125,institution_policy,general,Goa civil code,Goa民法,Indian state civil law,,ok
+419,Q18836817,institution_policy,general,Decree of the State Council of the People's Republic of China No. 501,中华人民共和国国务院令第501号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+420,Q18836826,institution_policy,general,Decree of the State Council of the People's Republic of China No. 513,中华人民共和国国务院令第513号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+421,Q18836835,institution_policy,general,Decree of the State Council of the People's Republic of China No. 519,中华人民共和国国务院令第519号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+422,Q18836851,institution_policy,general,Decree of the State Council of the People's Republic of China No. 529,中华人民共和国国务院令第529号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+423,Q18837251,institution_policy,general,Decree of the State Council of the People's Republic of China No. 635,中华人民共和国国务院令第635号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+424,Q18837259,institution_policy,general,Decree of the State Council of the People's Republic of China No. 636,中华人民共和国国务院令第636号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+425,Q18837269,institution_policy,general,Decree of the State Council of the People's Republic of China No. 637,中华人民共和国国务院令第637号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+426,Q18837286,institution_policy,general,Decree of the State Council of the People's Republic of China No. 639,中华人民共和国国务院令第639号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+427,Q18837294,institution_policy,general,Decree of the State Council of the People's Republic of China No. 640,中华人民共和国国务院令第640号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+428,Q18837303,institution_policy,general,Decree of the State Council of the People's Republic of China No. 641,中华人民共和国国务院令第641号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+429,Q18837329,institution_policy,general,Decree of the State Council of the People's Republic of China No. 644,中华人民共和国国务院令第644号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+430,Q18837339,institution_policy,general,Decree of the State Council of the People's Republic of China No. 645,中华人民共和国国务院令第645号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+431,Q18837351,institution_policy,general,Decree of the State Council of the People's Republic of China No. 646,中华人民共和国国务院令第646号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+432,Q18837364,institution_policy,general,Decree of the State Council of the People's Republic of China No. 652,中华人民共和国国务院令第652号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+433,Q18837378,institution_policy,general,Decree of the State Council of the People's Republic of China No. 653,中华人民共和国国务院令第653号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+434,Q18837382,institution_policy,general,Decree of the State Council of the People's Republic of China No. 654,中华人民共和国国务院令第654号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+435,Q18837389,institution_policy,general,Decree of the State Council of the People's Republic of China No. 655,中华人民共和国国务院令第655号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+436,Q18837394,institution_policy,general,Decree of the State Council of the People's Republic of China No. 656,中华人民共和国国务院令第656号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+437,Q18837402,institution_policy,general,Decree of the State Council of the People's Republic of China No. 657,中华人民共和国国务院令第657号,Decree of the State Council of the People's Republic of China,中華人民共和國國務院令,ok
+438,Q18846190,institution_policy,general,Decree of the State Council of the People's Republic of China No. 358,中华人民共和国国务院令第358号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+439,Q18846195,institution_policy,general,Decree of the State Council of the People's Republic of China No. 376,中华人民共和国国务院令第376号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+440,Q18846199,institution_policy,general,Decree of the State Council of the People's Republic of China No. 528,中华人民共和国国务院令第528号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+441,Q18846202,institution_policy,general,Decree of the State Council of the People's Republic of China No. 537,中华人民共和国国务院令第537号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+442,Q18837410,institution_policy,general,Decree of the State Council of the People's Republic of China No. 76,中华人民共和国国务院令第76号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+443,Q18837420,institution_policy,general,Decree of the State Council of the People's Republic of China No. 84,中华人民共和国国务院令第84号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+444,Q20204714,institution_policy,general,Decree of the State Council of the People's Republic of China No. 131,中华人民共和国国务院令第131号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+445,Q48780688,institution_policy,general,Biodiversity Beyond National Jurisdiction Treaty,《联合国海洋法公约》下国家管辖范围以外区域海洋生物多样性的养护和可持续利用协定,treaty protecting biodiversity by establishing large-scale marine protected areas and regulating marine research for scientific and commercial development,旨在养护和可持续利用海洋生物多样性的国际协定,ok
+446,Q130318104,institution_policy,general,Mutual Use of QR Code between HKSAR and Macao SAR Clearance Service,港澳通關互用二維碼服務,QR Code Immigration services in Hong Kong/Macao residents,香港及澳門之間快速通關服務,ok
+447,Q19588294,institution_policy,general,Decree of the State Council of the People's Republic of China No. 658,中华人民共和国国务院令第658号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+448,Q19588276,institution_policy,general,Decree of the State Council of the People's Republic of China No. 659,中华人民共和国国务院令第659号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+449,Q19800478,institution_policy,general,Decree of the State Council of the People's Republic of China No. 660,中华人民共和国国务院令第660号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+450,Q18851436,institution_policy,general,Decree of the State Council of the People's Republic of China No. 643,中华人民共和国国务院令第643号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+451,Q18846212,institution_policy,general,Decree of the State Council of the People's Republic of China No. 569,中华人民共和国国务院令第569号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+452,Q18846217,institution_policy,general,Decree of the State Council of the People's Republic of China No. 638,中华人民共和国国务院令第638号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+453,Q18846224,institution_policy,general,Decree of the State Council of the People's Republic of China No. 642,中华人民共和国国务院令第642号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+454,Q18846233,institution_policy,general,Decree of the State Council of the People's Republic of China No. 651,中华人民共和国国务院令第651号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+455,Q3918706,institution_policy,general,visa policy of Belarus,白俄罗斯签证政策,policy on permit required to enter Belarus,,ok
+456,Q4110892,institution_policy,general,visa policy of Georgia,喬治亞簽證政策,policy on permit required to enter Georgia,入境政策,ok
+457,Q5166300,institution_policy,general,Convention on the Political Rights of Women,妇女参政权公约,1953 treaty on women's rights,,ok
+458,Q4110896,institution_policy,general,visa policy of Costa Rica,哥斯達黎加簽證政策,policy on permit required to enter Costa Rica,概述,ok
+459,Q1150867,institution_policy,general,Civil Code of Spain,西班牙民法典,Spain law and civil code,,ok
+460,Q4110893,institution_policy,general,visa policy of Indonesia,印度尼西亚签证政策,policy on permit required to enter Indonesia,地区入境事务,ok
+461,Q4110900,institution_policy,general,visa policy of Russia,俄罗斯签证政策,policy which denotes whether a citizen of a foreign country requires an electronic visa or a visa to enter Russia,入境政策,ok
+462,Q4110901,institution_policy,general,visa policy of Singapore,新加坡签证政策,policy which denotes whether a citizen of a country requires an electronic visa or a visa vignette to enter Singapore,地區入境事務,ok
+463,Q1188500,institution_policy,general,Hessian Monument Protection Act,黑森文物保护法,"state law for the protection of cultural heritage monuments in Hesse, Germany",,ok
+464,Q1053947,institution_policy,general,Italian Civil Code,意大利民法典,,,ok
+465,Q196212,institution_policy,general,Louisiana Civil Code,路易斯安那民法典,state statute codifying the civil law in Louisiana,,ok
+466,Q4110902,institution_policy,general,visa policy of Thailand,泰国签证政策,Policy on permit required to enter Thailand,泰国针对外国公民的出入境政策,ok
+467,Q4110890,institution_policy,general,visa policy of Vietnam,越南签证政策,policy on permit required to enter Vietnam,越南政府的出入境政策,ok
+468,Q1352119,institution_policy,general,Convention on the Conservation of Antarctic Marine Living Resources,南极海洋生物资源养护公约,1980 environmental treaty,1980年环境公约,ok
+469,Q1156234,institution_policy,general,Convention on the Prevention of Marine Pollution by Dumping of Wastes and Other Matter,防止倾倒废物及其他物质污染海洋的公约,multilateral environmental agreement,1972年国际海事组织公约,ok
+470,Q4110895,institution_policy,general,visa policy of Cambodia,柬埔寨签证政策,policy on permit required to enter Cambodia,,ok
+471,Q4110898,institution_policy,general,visa policy of Mexico,墨西哥簽證政策,policy on permit required to enter Mexico,,ok
+472,Q4110889,institution_policy,general,visa policy of Algeria,阿爾及利亞簽證政策,policy on permit required to enter Algeria,,ok
+473,Q4110899,institution_policy,general,visa policy of Namibia,納米比亞簽證政策,policy on permit required to enter Namibia,,ok
+474,Q16325988,institution_policy,general,Decree of the State Council of the People's Republic of China No. 650,中华人民共和国国务院令第650号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+475,Q18836551,institution_policy,general,Decree of the State Council of the People's Republic of China No. 103,中华人民共和国国务院令第103号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+476,Q18836558,institution_policy,general,Decree of the State Council of the People's Republic of China No. 105,中华人民共和国国务院令第105号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+477,Q18836565,institution_policy,general,Decree of the State Council of the People's Republic of China No. 123,中华人民共和国国务院令第123号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+478,Q4110894,institution_policy,general,visa policy of India,印度签证政策,policy on permits required to enter India,地区入境事务,ok
+479,Q18836610,institution_policy,general,Decree of the State Council of the People's Republic of China No. 1,中华人民共和国国务院令第1号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+480,Q18836574,institution_policy,general,Decree of the State Council of the People's Republic of China No. 167,中华人民共和国国务院令第167号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+481,Q18836583,institution_policy,general,Decree of the State Council of the People's Republic of China No. 17,中华人民共和国国务院令第17号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+482,Q18836593,institution_policy,general,Decree of the State Council of the People's Republic of China No. 184,中华人民共和国国务院令第184号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+483,Q18836604,institution_policy,general,Decree of the State Council of the People's Republic of China No. 198,中华人民共和国国务院令第198号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+484,Q18836616,institution_policy,general,Decree of the State Council of the People's Republic of China No. 221,中华人民共和国国务院令第221号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+485,Q18836626,institution_policy,general,Decree of the State Council of the People's Republic of China No. 213,中华人民共和国国务院令第213号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+486,Q18836632,institution_policy,general,Decree of the State Council of the People's Republic of China No. 225,中华人民共和国国务院令第225号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+487,Q18836643,institution_policy,general,Decree of the State Council of the People's Republic of China No. 227,中华人民共和国国务院令第227号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+488,Q18836653,institution_policy,general,Decree of the State Council of the People's Republic of China No. 253,中华人民共和国国务院令第253号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+489,Q18836661,institution_policy,general,Decree of the State Council of the People's Republic of China No. 265,中华人民共和国国务院令第265号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+490,Q18836675,institution_policy,general,Decree of the State Council of the People's Republic of China No. 270,中华人民共和国国务院令第270号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+491,Q18836681,institution_policy,general,Decree of the State Council of the People's Republic of China No. 318,中华人民共和国国务院令第318号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+492,Q18836693,institution_policy,general,Decree of the State Council of the People's Republic of China No. 336,中华人民共和国国务院令第336号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+493,Q18836700,institution_policy,general,Decree of the State Council of the People's Republic of China No. 339,中华人民共和国国务院令第339号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+494,Q18836711,institution_policy,general,Decree of the State Council of the People's Republic of China No. 353,中华人民共和国国务院令第353号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+495,Q18836725,institution_policy,general,Decree of the State Council of the People's Republic of China No. 359,中华人民共和国国务院令第359号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+496,Q18836732,institution_policy,general,Decree of the State Council of the People's Republic of China No. 362,中华人民共和国国务院令第362号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+497,Q18836741,institution_policy,general,Decree of the State Council of the People's Republic of China No. 370,中华人民共和国国务院令第370号,Decree of the State Council of the People's Republic of China,中華人民共和國國務院令,ok
+498,Q18836757,institution_policy,general,Decree of the State Council of the People's Republic of China No. 396,中华人民共和国国务院令第396号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+499,Q18836765,institution_policy,general,Decree of the State Council of the People's Republic of China No. 406,中华人民共和国国务院令第406号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+500,Q18836771,institution_policy,general,Decree of the State Council of the People's Republic of China No. 429,中华人民共和国国务院令第429号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+501,Q18836781,institution_policy,general,Decree of the State Council of the People's Republic of China No. 452,中华人民共和国国务院令第452号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+502,Q18836791,institution_policy,general,Decree of the State Council of the People's Republic of China No. 462,中华人民共和国国务院令第462号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+503,Q18836797,institution_policy,general,Decree of the State Council of the People's Republic of China No. 468,中华人民共和国国务院令第468号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+504,Q18836917,institution_policy,general,Decree of the State Council of the People's Republic of China No. 543,中华人民共和国国务院令第543号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+505,Q18836973,institution_policy,general,Decree of the State Council of the People's Republic of China No. 572,中华人民共和国国务院令第572号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+506,Q18836992,institution_policy,general,Decree of the State Council of the People's Republic of China No. 574,中华人民共和国国务院令第574号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+507,Q18837001,institution_policy,general,Decree of the State Council of the People's Republic of China No. 575,中华人民共和国国务院令第575号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+508,Q18837073,institution_policy,general,Decree of the State Council of the People's Republic of China No. 588,中华人民共和国国务院令第588号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+509,Q18837083,institution_policy,general,Decree of the State Council of the People's Republic of China No. 593,中华人民共和国国务院令第593号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+510,Q28528355,institution_policy,general,Decree of the State Council of the People's Republic of China No. 275,中华人民共和国国务院令第275号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+511,Q28528354,institution_policy,general,Decree of the State Council of the People's Republic of China No. 326,中华人民共和国国务院令第326号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+512,Q28528351,institution_policy,general,Decree of the State Council of the People's Republic of China No. 665,中华人民共和国国务院令第665号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+513,Q18837090,institution_policy,general,Decree of the State Council of the People's Republic of China No. 596,中华人民共和国国务院令第596号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+514,Q18837099,institution_policy,general,Decree of the State Council of the People's Republic of China No. 607,中华人民共和国国务院令第607号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+515,Q18837106,institution_policy,general,Decree of the State Council of the People's Republic of China No. 610,中华人民共和国国务院令第610号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+516,Q28528352,institution_policy,general,Decree of the State Council of the People's Republic of China No. 180,中华人民共和国国务院令第180号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+517,Q28528356,institution_policy,general,Decree of the State Council of the People's Republic of China No. 216,中华人民共和国国务院令第216号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+518,Q28528357,institution_policy,general,Decree of the State Council of the People's Republic of China No. 307,中华人民共和国国务院令第307号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+519,Q28528360,institution_policy,general,Decree of the State Council of the People's Republic of China No. 619,中华人民共和国国务院令第619号,Decree of the State Council of the People's Republic of China,中華人民共和國國務院令,ok
+520,Q28528358,institution_policy,general,Decree of the State Council of the People's Republic of China No. 625,中华人民共和国国务院令第625号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+521,Q28528353,institution_policy,general,Decree of the State Council of the People's Republic of China No. 663,中华人民共和国国务院令第663号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+522,Q28528359,institution_policy,general,Decree of the State Council of the People's Republic of China No. 9,中华人民共和国国务院令第9号,Decree of the State Council of the People's Republic of China,中华人民共和国国务院令,ok
+523,Q93647,institution_policy,general,visa policy of Kazakhstan,哈萨克斯坦签证政策,visa policy,,ok
+524,Q7574493,institution_policy,general,Special Category Visa,特類簽證,Australian visa category,,ok
+525,Q535519,institution_policy,general,Fugitive Slave Act of 1850,1850年逃奴追缉法,Act of the United States Congress,,ok
+526,Q1059892,institution_policy,general,Taihō Code,大寶令,"administrative reorganization enacted in 703 in Japan, at the end of the Asuka period. It was historically one of the Ritsuryō-sei. It was compiled at the direction of Prince Osakabe, Fujiwara no Fuhito and Awata no Mahito.",,ok
+527,Q1435600,institution_policy,general,Mecelle,梅塞勒,Ottoman civil code of the late 19th and early 20th centuries,,ok
+528,Q4818189,institution_policy,general,visa policy of Azerbaijan,阿塞拜疆簽證政策,"Visitors to Azerbaijan must obtain a visa from one of the Azerbaijani diplomatic missions, unless they come from one of the visa exempt countries",概述,ok
+529,Q133703,institution_policy,general,visa policy of Israel,以色列签证政策,visa policy,,ok
+530,Q93623,institution_policy,general,visa policy of New Zealand,新西兰签证政策,visa policy,護照,ok
+531,Q619762,institution_policy,general,Kansas–Nebraska Act,堪萨斯-内布拉斯加法,1854 United States legislation promoted by Stephen A. Douglas which repealed the Missouri Compromise line and disrupted the Compromise of 1850,,ok
+532,Q173260,institution_policy,general,visa policy of Australia,電子簽證,visa policy,,ok
+533,Q2981515,institution_policy,general,French Intellectual Property Code,知识产权法典,covers intellectual and industrial property laws,法国法律法规,ok
+534,Q7935343,institution_policy,general,visa policy of Albania,阿爾巴尼亞簽證政策,policy on permit required to enter Albania,,ok
+535,Q620475,institution_policy,general,National School Lunch Act,學校午餐餐單,United States Law,,ok
+536,Q1378142,institution_policy,general,European Landscape Convention,欧洲景观公约,multilaterial environmental agreement,,ok
+537,Q548645,institution_policy,general,Indian Citizenship Act of 1924,1924年印第安公民法,law granting U.S. citizenship to all Native Americans,,ok
+538,Q4110906,institution_policy,general,visa policy of South Africa,南非簽證政策,policy on permit required to enter South Africa,概述,ok
+539,Q536633,institution_policy,general,Agricultural Adjustment Administration,農業調節法,New Deal program to restore agricultural prosperity in the United States during the Great Depression,,ok
+540,Q4110904,institution_policy,general,visa policy of Sri Lanka,斯里兰卡签证政策,policy on permit required to enter Sri Lanka,地区入境事务,ok
+541,Q5929556,institution_policy,general,visa policy of the Marshall Islands,马绍尔群岛签证政策,policy on permit required to enter the Marshall Islands,,ok
+542,Q1105702,institution_policy,general,visa policy of the People's Republic of China,中华人民共和国签证政策,policy which denotes whether a citizen of a country requires a visa to enter the mainland of China (PRC),国家入境政策,ok
+543,Q1105736,institution_policy,general,visa policy of Japan,日本簽證政策,policy on permits required to enter Japan,地区入境事务,ok
+544,Q585962,institution_policy,general,Civil Rights Act of 1964,1964年民權法案,landmark U.S. civil rights and labor law,,ok
+545,Q625634,institution_policy,general,North Korean Human Rights Act of 2004,北朝鲜人权法案,United States law,,ok
+546,Q4110905,institution_policy,general,visa policy of Ecuador,厄瓜多尔签证政策,policy on permit required to enter Ecuador,出入境政策,ok
+547,Q7233992,institution_policy,general,Postal Reorganization Act,郵政重組法令,United States federal law that created the United States Postal Service,,ok
+548,Q5930665,institution_policy,general,visa policy of Hong Kong,香港签证政策,policy on permits required to enter Hong Kong,入境事務,ok
+549,Q73871,institution_policy,general,visa policy of Morocco,摩洛哥簽證政策,visa policy,,ok
+550,Q7239887,institution_policy,general,Pregnancy Discrimination Act,反孕期歧視法,1978 US federal law,,ok
+551,Q421521,institution_policy,general,visa policy of Ukraine,乌克兰签证政策,visa policy,,ok
+552,Q421459,institution_policy,general,visa policy of Venezuela,委内瑞拉签证政策,visa policy,,ok
+553,Q4110903,institution_policy,general,visa policy of Turkmenistan,土庫曼斯坦簽證政策,policy on permit required to enter Turkmenistan,土庫曼斯坦簽證政策,ok
+554,Q2981534,institution_policy,general,French code of criminal procedure,法国刑事诉讼法典,French judiciary code,法国法律,ok
+555,Q628615,institution_policy,general,Education for All Handicapped Children Act of 1975,所有残疾儿童教育法,act granting equal access to education and one free meal a day for children with physical and mental disabilities,,ok
+556,Q2918599,institution_policy,general,visa policy of the United States,美國簽證政策,"visa policy of the United States deals with the requirements which a foreign national wishing to enter the United States must meet to obtain a visa, which is a permit to travel to, enter, and remain in the United States",國家入境事務,ok
+557,Q2981565,institution_policy,general,labour code,法國勞動法典,French juridical text,,ok
+558,Q2981513,institution_policy,general,Code de la route (France),法国交通法,laws and regulations governing traffic on public roads in France,,ok
+559,Q1107204,institution_policy,general,visa policy of the Republic of China,中華民國簽證政策,policy which denotes whether a citizen of a country requires a visa to enter the Republic of China (Taiwan),國家入境政策,ok
+560,Q1641195,institution_policy,general,massacre at Huế,戊申順化屠殺,massacre in Vietnam War,,ok
+561,Q7235602,institution_policy,general,Poultry Products Inspection Act of 1957,1957年家禽产品检验法,,,ok
+562,Q136943,institution_policy,general,visa policy of Nigeria,奈及利亞簽證政策,visa policy,,ok
+563,Q2575743,institution_policy,general,Yōrō Code,養老律令,700's Japanese legal code of the Nara period,,ok
+564,Q114899,institution_policy,general,visa policy of Macau,澳門簽證政策,visa policy,入境政策,ok
+565,Q4817547,institution_policy,general,visa policy of Turkey,土耳其签证政策,policy on permit required to enter Turkey,,ok
+566,Q1869175,institution_policy,general,London Declaration concerning the Laws of Naval War,倫敦宣言,international code of maritime law,,ok
+567,Q2981422,institution_policy,general,Asuka Kiyomihara Code,飛鳥淨御原令,late 600's Japanese legal code,,ok
+568,Q2981495,institution_policy,general,French code of Defense,法国国防法,French code of Law,,ok
+569,Q526944,institution_policy,general,Ōmi Code,近江律令,late 600's Japanese legal code,,ok
+570,Q213013,institution_policy,general,visa policy of the United Arab Emirates,阿联酋签证政策,visa policy,入境事務,ok
+571,Q606563,institution_policy,general,Health Insurance Portability and Accountability Act,健康保险便利和责任法案,United States federal law concerning health information,,ok
+572,Q16932948,institution_policy,general,Plantation Act 1740,外国人归化法律,United Kingdom legislation,,ok
+573,Q7935346,institution_policy,general,visa policy of Armenia,亞美尼亞簽證政策,policy on permit required to enter Armenia,,ok
+574,Q7935345,institution_policy,general,visa policy of Andorra,安道爾簽證政策,policy on permit required to enter Andorra,,ok
+575,Q7935359,institution_policy,general,visa policy of Colombia,哥倫比亞簽證政策,policy on permit required to enter Colombia,,ok
+576,Q7935350,institution_policy,general,visa policy of Bolivia,玻利維亞簽證政策,policy on permit required to enter Bolivia,,ok
+577,Q7935366,institution_policy,general,visa policy of Iran,伊朗签证政策,policy on permit required to enter Iran,,ok
+578,Q7935358,institution_policy,general,visa policy of Chile,智利簽證政策,policy on permit required to enter Chile,,ok
+579,Q7935362,institution_policy,general,visa policy of Fiji,斐濟簽證政策,policy on permit required to enter Fiji,,ok
+580,Q7935369,institution_policy,general,visa policy of Kiribati,基里巴斯签证政策,policy on permit required to enter Kiribati,,ok
+581,Q7935363,institution_policy,general,visa policy of Guyana,蓋亞那簽證政策,policy on permit required to enter Guyana,,ok
+582,Q7935367,institution_policy,general,visa policy of Jordan,约旦签证政策,policy on permit required to enter Jordan,,ok
+583,Q7935368,institution_policy,general,visa policy of Kosovo,科索沃簽證政策,policy on permit required to enter Kosovo,,ok
+584,Q7935371,institution_policy,general,visa policy of Kuwait,科威特签证政策,policy on permit required to enter Kuwait,,ok
+585,Q7935389,institution_policy,general,visa policy of South Sudan,南蘇丹簽證政策,policy on permit required to enter South Sudan,,ok
+586,Q7935391,institution_policy,general,visa policy of Tajikistan,塔吉克簽證政策,policy on permit required to enter Tajikistan,,ok
+587,Q7935397,institution_policy,general,visa policy of the Dominican Republic,多明尼加共和國簽證政策,policy on permit required to enter Dominican Republic,,ok
+588,Q7935390,institution_policy,general,visa policy of Suriname,蘇利南簽證政策,policy on permit required to enter Suriname,,ok
+589,Q7935392,institution_policy,general,visa policy of Tonga,湯加簽證政策,policy on permit required to enter Tonga,,ok
+590,Q7935396,institution_policy,general,visa policy of Zambia,尚比亞簽證政策,policy on permit required to enter Zambia,,ok
+591,Q7935393,institution_policy,general,visa policy of Uruguay,烏拉圭簽證政策,policy on permits required to enter Uruguay,,ok
+592,Q7935401,institution_policy,general,visa policy of the Solomon Islands,索羅門群島簽證政策,policy on permit required to enter Solomon Islands,,ok
+593,Q7935394,institution_policy,general,visa policy of Uzbekistan,烏茲別克簽證政策,policy on permit required to enter Uzbekistan,,ok
+594,Q7935399,institution_policy,general,visa policy of the Philippines,菲律宾签证政策,policy on permit required to enter the Philippines,,ok
+595,Q7935395,institution_policy,general,visa policy of Vanuatu,萬那杜簽證政策,policy on permit required to enter Vanuatu,,ok
+596,Q11203581,institution_policy,general,Serbian civil law,塞尔维亚民法典,,,ok
+597,Q10372494,institution_policy,general,Civil Code of Japan,日本民法典,civil code of Japan,日本民法典,ok
+598,Q16127272,institution_policy,general,Fiqh al-aqallīyāt,少數族裔法學,jurisprudence of Muslim minorities,,ok
+599,Q7935349,institution_policy,general,visa policy of Belize,貝里斯簽證政策,policy on permits required to enter Belize,概述,ok
+600,Q7935364,institution_policy,general,visa policy of Haiti,海地簽證政策,policy on permit required to enter Haiti,概述,ok
+601,Q307740,digital_neologism,general,iDeaS Emulator,iDeaS,software,軟體,ok
+602,Q1269709,digital_neologism,general,PHP Archive,PHAR,file format,,ok
+603,Q826165,digital_neologism,general,Web Ontology Language,网络本体语言,family of knowledge representation languages,编纂本体的知识表达语言,ok
+604,Q1340077,digital_neologism,general,Encoded Archival Description,编码档案描述,XML standard for encoding archival finding aids,,ok
+605,Q824708,digital_neologism,general,Citation Style Language,引文格式语言,open XML-based language,,ok
+606,Q641388,digital_neologism,general,Creole,Creole (标记语言),lightweight markup language for wikis,,ok
+607,Q684554,digital_neologism,general,Autorun.inf,Autorun脚本,configuration file for AutoRun,自動播放的設置文件,ok
+608,Q1312725,digital_neologism,general,local shared object,本地共享对象,piece of data that websites using Adobe Flash may store on a user’s computer,,ok
+609,Q1260547,digital_neologism,general,LyRiCs,LRC格式,computer file format that synchronizes song lyrics with an audio file,带有时间轴的歌词文件格式,ok
+610,Q116038,digital_neologism,general,Security-Enhanced Linux,安全增强式Linux,Linux kernel security module,Linux核心安全模組,ok
+611,Q1315657,digital_neologism,general,Textile,Textile (标记语言),lightweight markup language,,ok
+612,Q634978,digital_neologism,general,Enterprise Application aRchive,EAR (文件格式),file format,,ok
+613,Q831087,digital_neologism,general,Geographic Data Files,地理数据文件,file format,,ok
+614,Q683670,digital_neologism,general,WebP Lossless,WebP,lossless version of the WebP image file format,,ok
+615,Q357569,digital_neologism,general,Hashcash,哈希码,system for dealing with email spam,,ok
+616,Q294730,digital_neologism,general,AMD 700 chipset series,AMD 700晶片組系列,set of chipsets designed by ATI,,ok
+617,Q672985,digital_neologism,general,Sun Microsystems audio file,Au文件格式,audio file format,音頻文件格式,ok
+618,Q1485017,digital_neologism,general,GDSII stream format,GDSII,database file format for data exchange of integrated circuit layout artwork,,ok
+619,Q1428303,digital_neologism,general,Flexible Image Transport System,FITS,file format,,ok
+620,Q1545782,digital_neologism,general,Smart Game Format,智能游戏格式,"file format for storing go (weiqi, baduk) games and other related games",棋盘游戏记谱文件格式,ok
+621,Q1566078,digital_neologism,general,HTML Application,HTML应用程序,file format,,ok
+622,Q2053,digital_neologism,general,HTML5,動態超文件標示語言第5版,fifth and current version of the hypertext markup language,超文本标记语言的第五次修订版本,ok
+623,Q1530640,digital_neologism,general,Audio Lossless Coding,MPEG-4 ALS,lossless audio coding format,,ok
+624,Q1546911,digital_neologism,general,Cross-Platform Installer Module,XPInstall,file format standing for Cross-Platform Install,,ok
+625,Q2115,digital_neologism,general,XML,可擴展標記語言,markup language by the W3C for encoding of data,別名：可擴展置標語言、可擴充標示語言、擴展標注語言,ok
+626,Q722609,digital_neologism,general,MARC standards,機讀編目格式標準,digital formats for library cataloguing,图书馆编目数据标准,ok
+627,Q921122,digital_neologism,general,Java archive,JAR,archive file format based on the zip format,,ok
+628,Q1690938,digital_neologism,general,Job Definition Format,活件定义格式,technical standard,,ok
+629,Q719519,digital_neologism,general,Forsyth–Edwards Notation,福斯夫－愛德華茲記號法,text file format that represents a board position in a game of chess,,ok
+630,Q1570391,digital_neologism,general,Uuencoding,Uuencode,format that encodes binary data as a sequence of printable ASCII characters,,ok
+631,Q762694,digital_neologism,general,PostScript Printer Description,PostScript打印机描述文件,file format,,ok
+632,Q1662484,digital_neologism,general,Information Presentation Facility,信息簡報設施,file format,,ok
+633,Q391444,digital_neologism,general,Office 2004 for Mac,Microsoft Office 2004 for Mac,,,ok
+634,Q919226,digital_neologism,general,MPEG-1 Audio Layer I,MPEG-1 音频层I（MP1）,audio formats,,ok
+635,Q918221,digital_neologism,general,Web Open Font Format,Web開放字型格式,file format for fonts in web pages,,ok
+636,Q388612,digital_neologism,general,SAP NetWeaver Application Server,SAP Web应用服务器,component of SAP NetWeaver,,ok
+637,Q1601835,digital_neologism,general,Standard Test Data Format,標準測試資料格式,file format,,ok
+638,Q1593782,digital_neologism,general,FASTA format,FASTA格式,file format used to store nucleotide or amino acid sequences,文件格式,ok
+639,Q900927,digital_neologism,general,DOT language,DOT语言,file format for Graphviz graphs,,ok
+640,Q901031,digital_neologism,general,device independent file format,DVI (文件格式),output file format of the TeX typesetting program,,ok
+641,Q1587964,digital_neologism,general,Harwell-Boeing file format,Harwell-Boeing文件格式,file format,,ok
+642,Q1601331,digital_neologism,general,Transport Neutral Encapsulation Format,传输中性封装格式,proprietary email attachment format,,ok
+643,Q784695,digital_neologism,general,ZIM,ZIM (文件格式),open file format that stores Web content for offline usage,,ok
+644,Q79587,digital_neologism,general,Keyhole Markup Language,KML,notation for expressing geographic annotation and visualization within Internet-based maps,用於在網路地圖中表達地理註釋與視覺化的表示方式,ok
+645,Q904873,digital_neologism,general,Cryptographic Message Syntax,密碼訊息語法,cryptographic standard,,ok
+646,Q751800,digital_neologism,general,TrueType Font,TrueType,file format,,ok
+647,Q1840684,digital_neologism,general,Privacy-enhanced Electronic Mail,隐私增强型电子邮件,family of file formats associated with RFC 1421,,ok
+648,Q32061,digital_neologism,general,XSL,可扩展样式语言,XML stylesheet language family,别名:可扩展样式语言，可扩展风格语言,ok
+649,Q42332,digital_neologism,general,PDF,可移植文档格式,family of file formats used to present documents,用於呈現文件檔案的文件格式系列,ok
+650,Q46441,digital_neologism,general,Cascading Style Sheets,层叠样式表,declarative language for styling web pages,用于调整文档样式的标记语言,ok
+651,Q47770,digital_neologism,general,Blu-ray Disc,藍光光碟,digital optical disc data storage format,數據儲存格式,ok
+652,Q29435,digital_neologism,general,Dolby TrueHD,杜比真高清,advanced lossless multi-channel audio codec,,ok
+653,Q200483,digital_neologism,general,eSobi,易搜比軟體,type of information management tool,,ok
+654,Q935809,digital_neologism,general,comma-separated values,逗号分隔值,file format used to store data,文文格式,ok
+655,Q726218,digital_neologism,general,XML User Interface Language,可擴展使用者介面語言,user interface markup language implemented as an XML dialect,別名：擴展用戶介面語言、可擴展使用者介面語言,ok
+656,Q184473,digital_neologism,general,OpenDocument,开放文档格式,family of file formats most known for use with LibreOffice and OpenOffice software,,ok
+657,Q736623,digital_neologism,general,Beamer,Beamer (LaTeX),LaTeX class to design slides,,ok
+658,Q926165,digital_neologism,general,Geography Markup Language,地理标记语言,used to describe geographical features,,ok
+659,Q183169,digital_neologism,general,Jakarta Server Pages,爪哇服务页面,Jakarta EE dynamic web pages technology,基於Java的動態網頁技術標準,ok
+660,Q86920,digital_neologism,general,text file,文本文件,kind of computer file containing plain text,一种仅包含纯文本的电脑文件,ok
+661,Q231136,digital_neologism,general,Encarta,英卡特百科全書,digital multimedia encyclopedia,數字多媒體百科全書,ok
+662,Q930281,digital_neologism,general,Windows thumbnail cache,Windows缩略图缓存,aspect of the Windows operating system,檔名為「thumbs.db」的檔案內容,ok
+663,Q369089,digital_neologism,general,Google Arts & Culture,Google 藝術與文化,app and website exploring partner museums,,ok
+664,Q731135,digital_neologism,general,Microsoft Management Console,Microsoft管理控制台,component of Windows 2000,,ok
+665,Q368253,digital_neologism,general,The Uniform Server,Uniform Server,,,ok
+666,Q114409,digital_neologism,general,Turtle,Turtle 語法格式,format for expressing data in the RDF data model,RDF数据模型中表示数据的格式,ok
+667,Q158836,digital_neologism,general,.NET Reflector,Lutz Roeder's .NET Reflector,"class browser, decompiler and static analyzer",,ok
+668,Q122381,digital_neologism,general,BlackBerry World,黑莓行動電話應用程式世界,application distribution service and application by BlackBerry Ltd,,ok
+669,Q1970847,digital_neologism,general,two-line element set,两行轨道要素形式,astronomy file format,,ok
+670,Q986448,digital_neologism,general,High-Efficiency Advanced Audio Coding,HE-AAC,file format,,ok
+671,Q1376385,digital_neologism,general,Extended Display Identification Data,EDID,VESA standard for metadata describing a computer monitor's capabilities,,ok
+672,Q2025611,digital_neologism,general,Open Artwork System Interchange Standard,OASIS,file format used for specification of data structures for photomask production,,ok
+673,Q977900,digital_neologism,general,Open XML Paper Specification,XML纸张规范,file format,,ok
+674,Q1983918,digital_neologism,general,Nexus file,Nexus,file format,,ok
+675,Q8811,digital_neologism,general,HTML,超文本标记语言,family of markup languages for displaying content in a web browser,为浏览器显示网页内容而设计的一种标记语言,ok
+676,Q974182,digital_neologism,general,Universal 3D,通用3D,3D graphics file format,,ok
+677,Q959950,digital_neologism,general,eXtensible Business Reporting Language,XBRL,file format,,ok
+678,Q176061,digital_neologism,general,Virtual Reality Modeling Language,VRML,file format for representing 3D interactive vector graphics,,ok
+679,Q361923,digital_neologism,general,Lossless predictive audio compression,LPAC,lossless audio coding format,,ok
+680,Q283579,digital_neologism,general,tar,tar格式,"computer file format that can combine multiple files into a single file called ""tarball""",可以將多個檔案組合成一個名為「tarball」的單個檔案的電腦檔案格式,ok
+681,Q945923,digital_neologism,general,Web application ARchive,WAR,file format,,ok
+682,Q959549,digital_neologism,general,shell script,Shell指令碼,"script written for the shell, or command line interpreter, of an operating system",为shell编写的脚本或者操作系统的命令行解释器,ok
+683,Q420959,digital_neologism,general,Bluetooth File Exchange,藍牙檔案交換程式,,,ok
+684,Q205748,digital_neologism,general,Portable Game Notation,可移植式棋局记录法,computer data format for recording chess games,国际象棋记谱文件格式,ok
+685,Q1023647,digital_neologism,general,Microsoft Compiled HTML Help,Microsoft已編譯的HTML Help,"proprietary online help format, consisting of multiple HTML pages compressed into a binary file with the .chm extension",,ok
+686,Q164388,digital_neologism,general,IBM Generalized Markup Language,通用標記語言,markup language,別名：通用置標語言、通用標示語言,ok
+687,Q178990,digital_neologism,general,HD DVD,高質量媒體儲存光碟,discontinued optical disc format,高解析度DVD标准,ok
+688,Q378530,digital_neologism,general,Praat,Praat语音学软件,computer software for the analysis of speech,,ok
+689,Q382944,digital_neologism,general,Soar,翱翔,symbolic cognitive architecture,,ok
+690,Q268201,digital_neologism,general,Wireless Markup Language,無線標記語言,markup language intended for devices that implement the Wireless Application Protocol specification,,ok
+691,Q1050471,digital_neologism,general,Property list,Plist,file format,苹果系统文件,ok
+692,Q207819,digital_neologism,general,Standard Generalized Markup Language,標準通用標記語言,markup language,標準廣義置標語言、標準廣義標記語言,ok
+693,Q420557,digital_neologism,general,DVD Player,DVD播放程式,macOS software by Apple,,ok
+694,Q196765,digital_neologism,general,revocation list,证书吊销列表,"in computing, a list of revoked certificates",,ok
+695,Q213602,digital_neologism,general,Google Street View,Google街景,technology featured in Google Maps and Google Earth that provides panoramic views from positions along many streets in the world,,ok
+696,Q2017,digital_neologism,general,Wikitravel,维客旅行,collaborative wiki travel website,使用wiki的全球旅游指南,ok
+697,Q263,digital_neologism,general,Wikisource,維基文庫,online multilingual library that collects open-content source material,蒐集開放內容來源材料的線上圖書館,ok
+698,Q1886335,digital_neologism,general,Maker Interchange Format,制造者交换格式,file format,,ok
+699,Q1890189,digital_neologism,general,Translation Memory eXchange,翻译记忆交换,file format,,ok
+700,Q1936828,digital_neologism,general,WAD,毀滅戰士WAD,file format for Doom,维基媒体列表条目,ok
+701,Q22868,digital_neologism,general,RT,今日俄罗斯电视台,Russian state-controlled international television network,俄羅斯電視聯播網,needs_review
+702,Q4585,digital_neologism,general,CouchSurfing,沙发冲浪,corporation,,ok
+703,Q1388362,digital_neologism,general,Sputnikmusic,卫星音乐网,music criticism website,,ok
+704,Q1072180,digital_neologism,general,Synchronized Multimedia Integration Language,同步多媒体集成语言,XML-based markup language for multimedia presentations,,ok
+705,Q1185230,digital_neologism,general,Tudou,土豆网,website,中國網路影片平台,ok
+706,Q219763,digital_neologism,general,MPEG-4,动态图像专家组-4,video encoding standard,定義音頻和視頻數字數據壓縮的標準系列,ok
+707,Q1406710,digital_neologism,general,Foundational Model of Anatomy,解剖学基础模型,ontology for the domain of human anatomy,,ok
+708,Q1204187,digital_neologism,general,The Criterion Collection,标准收藏,American company,,ok
+709,Q250173,digital_neologism,general,Keychain,钥匙串,password management system in macOS,,ok
+710,Q1141412,digital_neologism,general,INI file,INI格式,configuration file format,,ok
+711,Q905689,digital_neologism,general,ExPASy,專家蛋白質分析系統,Expert Protein-Analysis System,瑞士生物信息學研究所的專家蛋白質分析系統,ok
+712,Q1196805,digital_neologism,general,Resource Interchange File Format,資源交換檔案格式,tagged file structure for multimedia resource files,,ok
+713,Q266990,digital_neologism,general,Netscape,網景,family of web browsers,,ok
+714,Q258778,digital_neologism,general,Extensible Application Markup Language,XAML,programming language,定义程序界面的标记语言,ok
+715,Q212327,digital_neologism,general,Document Type Definition,文件类型描述,set of markup declarations that define a document type for an SGML-family markup language,資料類型描述,ok
+716,Q196465,digital_neologism,general,Exchangeable image file format,EXIF,file format,文件格式,ok
+717,Q194831,digital_neologism,general,Cabinet,CAB,file format,,ok
+718,Q209054,digital_neologism,general,Audio Video Interleave,AVI格式,file format,,ok
+719,Q1109779,digital_neologism,general,file shortcut,文件快捷方式,handle in a user interface that allows the user to find a file or resource,,ok
+720,Q1143208,digital_neologism,general,Cue sheet,CUE脚本,file format,文件格式,ok
+721,Q1238229,digital_neologism,general,STL,STL (檔案格式),file format used by CAD software and 3D printers,檔案格式,ok
+722,Q1122075,digital_neologism,general,Computable Document Format,可计算文档格式,file format,,ok
+723,Q219983,digital_neologism,general,Zoo,ZOO (檔案格式),data compression program and file format,,ok
+724,Q288256,digital_neologism,general,ACE 1,ACE (文件格式),archive file format,,ok
+725,Q1385430,digital_neologism,general,Extrasolar Planets Encyclopaedia,太陽系外行星百科,astronomical database,太阳系外行星在线数据库,ok
+726,Q1397143,digital_neologism,general,Fars News Agency,法尔斯通讯社,Iranian news agency,伊朗的一个通讯社,ok
+727,Q1398059,digital_neologism,general,People,人脈,part of Microsoft's Windows Live services,,ok
+728,Q1179914,digital_neologism,general,De Groene Amsterdammer,绿阿姆斯特丹报,Independent weekly opinion magazine since 1877,,ok
+729,Q380319,digital_neologism,general,dynamic-link library,动态链接库,Microsoft's implementation of the shared library concept in Windows and OS/2,在微軟視窗作業系統中實現共享函式庫概念的一種實作方式,ok
+730,Q428159,digital_neologism,general,Super Video CD,SVCD,digital media storage format,数字媒体存储,ok
+731,Q996052,digital_neologism,general,STRIPS,斯坦福研究机构问题求解器,artificial intelligence system for automated planning,,ok
+732,Q1165116,digital_neologism,general,Perl module,Perl模組,component of software for the Perl programming language,Perl程式語言的軟體元件,ok
+733,Q989961,digital_neologism,general,Flow tracer,流体示踪物,any fluid property used to track flow,,ok
+734,Q969634,digital_neologism,general,TPT,時間分割測試,Time Partition Testing,,ok
+735,Q971477,digital_neologism,general,GoTo,GoTo望遠鏡,type of telescope mount and related software,,ok
+736,Q382011,digital_neologism,general,Program information file,程序信息文件,Settings for running DOS applications,,ok
+737,Q478705,digital_neologism,general,proxy auto-config,代理自动配置,configuration file,,ok
+738,Q1002643,digital_neologism,general,RandR,XRandR,"X11 extension to configure screen sizes, orientations, layout and refresh rate",,ok
+739,Q426674,digital_neologism,general,temporary file,临时文件,file format,檔案格式,ok
+740,Q1194435,digital_neologism,general,MPEG-2 transport stream,MPEG2-TS,digital video format used for storage network transmission,,ok
+741,Q1166919,digital_neologism,general,Darwin Information Typing Architecture,达尔文信息分类体系结构,XML data model for topic-based authoring and publishing,一种用于结构化写作和发布的标准架构。,ok
+742,Q2193155,digital_neologism,general,Java class file,Java類別檔案,file format,,ok
+743,Q2297620,digital_neologism,general,Software Package Data Exchange,軟體包資料交換規範,file format used to document information on the software licenses under which a given piece of computer software is distributed,,ok
+744,Q2190356,digital_neologism,general,JPEG-LS,Lossless JPEG,lossless and near-lossless compression of continuous-tone still images,,ok
+745,Q4174036,digital_neologism,general,Russian Internet blacklist,禁止网站统一登记表,,,ok
+746,Q1203487,digital_neologism,general,baike.com,抖音百科,social network and a large encyclopedia in China,字节跳动旗下中文在线百科全书,ok
+747,Q2104918,digital_neologism,general,Portable Sound Format,PlayStation声音格式,file format,,ok
+748,Q2119595,digital_neologism,general,Wavefront .obj file,Wavefront .obj文件,geometry definition file format,,ok
+749,Q2307314,digital_neologism,general,Direct Access Archive,直接存檔檔案,file format for disk images,,ok
+750,Q4122324,digital_neologism,general,Zorpia,若比鄰,social networking service,,ok
+751,Q1429295,digital_neologism,general,Flora of North America,北美植物誌,"book, website, database",記述北美洲本土植物和歸化植物的多卷圖書暨同名線上資料庫,ok
+752,Q973269,digital_neologism,general,mobile device management,行動裝置管理,Management systems for mobile computing devices.,,ok
+753,Q1422837,digital_neologism,general,Grove Dictionary of Music and Musicians,新格罗夫音乐与音乐家辞典,encyclopedic dictionary of music and musicians,,ok
+754,Q535473,digital_neologism,general,PCX file format family,PCX,file format family,檔案格式,ok
+755,Q1196431,digital_neologism,general,Pandora,Pandora电台,American music streaming and recommendation website,,ok
+756,Q536775,digital_neologism,general,NMEA 0183,海用电子设备接口标准,communications standard,,ok
+757,Q1189399,digital_neologism,general,Parade,大觀 (美國雜誌),American Sunday newspaper magazine,,ok
+758,Q1188969,digital_neologism,general,Internet Off-Broadway Database,網際網路外百老匯資料庫,online database,一个对外百老汇演出的戏剧作品进行编目的在线数据库,ok
+759,Q1394656,digital_neologism,general,One red paperclip,紅色迴紋針,website,,ok
+760,Q4115031,digital_neologism,general,China Network Television,中国网络电视台,Chinese online television broadcaster,中国中央电视台下辖的网络电视平台,ok
+761,Q1048936,digital_neologism,general,Series 90,S90,software,,ok
+762,Q307271,digital_neologism,general,.DS_Store,.DS Store,proprietary format hidden file,,ok
+763,Q572649,digital_neologism,general,Intel HEX,Intel十六进制格式,file format for conveying binary information,,ok
+764,Q1188699,digital_neologism,general,A Declaration of the Independence of Cyberspace,网络独立宣言,John Perry Barlow's essay on internet freedom,,ok
+765,Q1041170,digital_neologism,general,Microsoft InterConnect,Microsoft Office InterConnect,Discontinued personal information manager,,ok
+766,Q479833,digital_neologism,general,batch file,批次檔,script file for Microsoft computer operating systems,,ok
+767,Q1041347,digital_neologism,general,Microsoft Office Accounting,Microsoft Small Business Accounting,Defunct accounting software application from Microsoft,,ok
+768,Q379324,digital_neologism,general,Advanced Authoring Format,進階創作格式,"a file format for professional cross-platform data interchange, designed for the video post-production and authoring environment",,ok
+769,Q1393805,digital_neologism,general,Fakty i Kommentarii,事實與評論報,"Fakty - Latest Ukrainian and global news online - articles, commentary, and analysis ""Fakty""",,ok
+770,Q1046656,digital_neologism,general,Graphics Device Interface,圖形裝置介面,Microsoft Windows component responsible for representing objects as output devices such as monitors and printers,別名：圖形設備接口、圖像設備界面,ok
+771,Q976637,digital_neologism,general,Microsoft Web Platform Installer,Web平台安装程序,,,ok
+772,Q375296,digital_neologism,general,ICC profile,ICC色彩特性文件,file format that characterizes a color input or output device,,ok
+773,Q4117029,digital_neologism,general,CNN Arabic,CNN阿拉伯,"Arabic-language version of CNN, based in Atlanta, Georgia",,ok
+774,Q4115106,digital_neologism,general,Yahoo! Screen,雅虎Video,"On-demand streaming service for TV shows, movies, webisodes and other new media.",,ok
+775,Q370344,digital_neologism,general,OPDS,開放式出版發佈系統,syndication format for electronic publications based on Atom and HTTP,,ok
+776,Q1531638,digital_neologism,general,Global Network Navigator,全球网络导航器,website,,ok
+777,Q4119059,digital_neologism,general,Youm7,第七日,Egyptian privately owned daily newspaper,埃及报纸,ok
+778,Q32111,digital_neologism,general,Plurk,噗浪,social networking and micro-blogging service,微博客社交網站,ok
+779,Q31964,digital_neologism,general,Internet Broadway Database,百老匯網路資料庫,online database of Broadway theatre productions and their personnel,,ok
+780,Q4189717,digital_neologism,general,Zvuki.ru,俄音乐之声,,,ok
+781,Q373,digital_neologism,general,Wikivoyage,维基导游,free multilingual online travel guide,人人可編輯的自由旅行手冊,ok
+782,Q4120450,digital_neologism,general,IslamOnline,伊斯兰在线,Web site,,ok
+783,Q92526,digital_neologism,general,Weibo,新浪微博,Chinese microblogging website,中国大陆的微博客网站,ok
+784,Q627554,digital_neologism,general,certificate signing request,憑證簽署請求,"message from an applicant to a certificate authority to apply for a digital identity certificate; lists the public key the certificate should be issued for, identifying information (e.g. domain name) and integrity protection (e.g. digital signature)",,ok
+785,Q116947,digital_neologism,general,Messenger,Facebook Messenger,instant messaging app developed by Meta Platforms,即時通訊服務和軟體應用程式,ok
+786,Q1022947,digital_neologism,general,Computer-aided technologies,電腦輔助科技,Wikimedia disambiguation page,維基媒體消歧義頁,ok
+787,Q116933,digital_neologism,general,VK,VKontakte,largest European social networking service from Russia,俄羅斯的社群網路,needs_review
+788,Q624610,digital_neologism,general,Dublin Core Metadata Element Set,都柏林核心集,standardized set of metadata elements,,ok
+789,Q73617,digital_neologism,general,The Chronicle of Higher Education,高等教育紀事報,"American newspaper and website that presents news, information, and jobs for college and university faculty and student affairs professionals",美国报纸,ok
+790,Q1035868,digital_neologism,general,CareerBuilder,凯业必达,employment website,,ok
+791,Q1050348,digital_neologism,general,Point-to-Point Protocol daemon,點對點協定幕後程式,daemon which implements the PPP protocol for internetworking over dialup lines,實作透過撥號線路PPP協定的幕後程式,ok
+792,Q172266,digital_neologism,general,Biodiversity Heritage Library,生物多样性历史文献图书馆,"digital library, online database and large-scale digitization project for biodiversity literature",旨在保护及共享全球范围内生物学文献资料的全球合作数据库,ok
+793,Q4381452,digital_neologism,general,I Apologize campaign,“我道歉”运动,online campaign in Turkey 2008 calling for a collective apology for the Armenian Genocide,,ok
+794,Q59083,digital_neologism,general,Slashdot,斜杠點,technology-related news website (launched 1997),技術相關新聞網站,ok
+795,Q1208798,digital_neologism,general,The Big Cartoon DataBase,大卡通資料庫,website,网站,ok
+796,Q1472349,digital_neologism,general,FuPa,德國地區足球門戶網站,Internet portal for regional amateur football,,ok
+797,Q1485594,digital_neologism,general,GIGA,GIGA电视,former German television station and today online magazine,,ok
+798,Q1155881,digital_neologism,general,CNET Download,Download.com,Internet download directory website,,ok
+799,Q1224716,digital_neologism,general,Digital Concert Hall,柏林爱乐数字音乐厅,online website of the Berlin Philharmonic Orchestra,,ok
+800,Q1486163,digital_neologism,general,GNE,GNE（百科全书）,former free content encyclopedia,曾经存在的自由百科全书项目,ok
+801,Q4501841,digital_neologism,general,Hronos,柯羅諾斯,Russian encyclopedic website,,ok
+802,Q38840,digital_neologism,general,Catalogue of Life,全球生物物种名录,online database of taxa,生物学数据库,ok
+803,Q1505816,digital_neologism,general,Stagecoach Theatre Arts,驿马戏剧艺术学校,Theatre arts school,,ok
+804,Q1276901,digital_neologism,general,World Football Elo Ratings,世界足球ELO排名,ranking system for men's national association football teams,,ok
+805,Q986608,digital_neologism,general,Qzone,QQ空间,social networking website,腾讯开发的社交网站,ok
+806,Q986447,digital_neologism,general,Yahoo! Photos,雅虎相册,website,,ok
+807,Q1340177,digital_neologism,general,Encyclopedia of Triangle Centers,三角形中心百科,description of triangle related points,,ok
+808,Q1376154,digital_neologism,general,Putin Must Go,普京必须下台,political protest against President Vladimir Putin of Russia,,ok
+809,Q151135,digital_neologism,general,Youku,优酷,Chinese video platform,中國影片分享網站,ok
+810,Q1337542,digital_neologism,general,quantified self,量化生活,movement of people who track themselves with body-related data,,ok
+811,Q1326160,digital_neologism,general,Electronic System for Travel Authorization,旅遊許可電子系統,automated system that determines the eligibility of visitors to travel to the United States under the Visa Waiver Program,,ok
+812,Q1172192,digital_neologism,general,Jet Data Access Objects,数据访问对象,Windows database API designed for Microsoft Jet and ACE,,ok
+813,Q979593,digital_neologism,general,Open Clip Art Library,開放美工圖庫,website collecting free clip art images,图书馆,ok
+814,Q1373513,digital_neologism,general,NNDB,全球名人資料庫,database of famous people,名人數據庫,ok
+815,Q1051984,digital_neologism,general,openDemocracy,开放民主网,independent global media organization,,ok
+816,Q1045245,digital_neologism,general,Office.com,Microsoft Office website,website,,ok
+817,Q3273508,digital_neologism,general,MDN Web Docs,Mozilla Developer Network,cross-browser documentation center on web technologies,,ok
+818,Q1377139,digital_neologism,general,World Socialist Web Site,世界社會主義者網站,"website of the International Committee of the Fourth International (ICFI), which describes itself as an ""online newspaper of the international Trotskyist movement""",网站,ok
+819,Q1453503,digital_neologism,general,Freecode,鮮肉站,Website,,ok
+820,Q1378127,digital_neologism,general,Google Insights for Search,Google搜索解析,service by Google,Google服务,ok
+821,Q3244027,digital_neologism,general,nick.com,尼克網站,"Website of Nickelodeon, an American kids' TV channel.",,ok
+822,Q3244666,digital_neologism,general,HighBeam Research,遠光燈研究,former online archive,,ok
+823,Q1563206,digital_neologism,general,Norsk biografisk leksikon,挪威人物全書,Norwegian biographical encyclopedia,,ok
+824,Q1475722,digital_neologism,general,Mehr News Agency,迈赫尔通讯社,Iranian News Agency,伊朗的通讯社,ok
+825,Q1456845,digital_neologism,general,Xunlei,迅雷,Chinese download manager,中國下載管理器,ok
+826,Q3281156,digital_neologism,general,Shōsetsuka ni Narō,成为小说作家吧,Japanese novel publishing website,日本小說投稿網站,ok
+827,Q1634671,digital_neologism,general,The Brick Testament,樂高聖經故事,lego illustrations of Bible stories,,ok
+828,Q1461441,digital_neologism,general,Ovi,諾基亞门,former Internet services by Nokia,諾基亞以前的互聯網服務,ok
+829,Q1550542,digital_neologism,general,inbound marketing,內拉式行銷,technique for drawing customers to products and services,將客戶轉換成實際採購行為的一種技巧,ok
+830,Q1187310,digital_neologism,general,Microsoft Azure SQL Database,Windows Azure SQL Database,software,,ok
+831,Q1186962,digital_neologism,general,Network Access Protection,網絡訪問保護技術,computer security technology,,ok
+832,Q1187627,digital_neologism,general,I Am Rich,我很富有,iOS application,,ok
+833,Q233358,digital_neologism,general,Public Library of Science,公共科學圖書館,nonprofit open-access publisher,非盈利計畫,ok
+834,Q1074931,digital_neologism,general,WikiTree,维基树,"genealogy website operated by Interesting.com, Inc. of New York",家谱网站,ok
+835,Q1016982,digital_neologism,general,Kaixin001,开心网,website,,ok
+836,Q1056238,digital_neologism,general,56.com,56網,website,,ok
+837,Q1018480,digital_neologism,general,Swimmy,小黑魚,online platform for private pool sharing,,ok
+838,Q1058152,digital_neologism,general,ChaCha,查查搜索,human-guided search engine,,ok
+839,Q1053553,digital_neologism,general,DNA Data Bank of Japan,日本DNA数据库,DNA sequence database,,ok
+840,Q1187803,digital_neologism,general,Windows Server Update Services,Windows Server更新服务,update distribution system for Windows,微軟公司開發的程式,ok
+841,Q1067752,digital_neologism,general,Charter 97,97憲章,Belarusian pro-democracy website,,ok
+842,Q1065154,digital_neologism,general,Microsoft Academic Search,微軟學術搜索,former academic search engine,2016年停止服务的微软学术搜索,ok
+843,Q183552,digital_neologism,general,Viewster,Viewster網絡電影節,former video on demand service,,ok
+844,Q1074185,digital_neologism,general,Tokyo Metropolitan Government,東京都廳,"prefectural government of Tokyo, Japan",日本東京都的行政機關,ok
+845,Q1087965,digital_neologism,general,Google News Archive,Google新聞檔案,archive,,ok
+846,Q1188053,digital_neologism,general,AirPort Utility,AirPort工具程式,,,ok
+847,Q4537973,digital_neologism,general,YooMoney,Yandex.Money,electronic payment system that implements the idea of electronic money,,ok
+848,Q1308139,digital_neologism,general,The Daily Beast,每日野獸,American news publication,美國新聞網站,ok
+849,Q3339343,digital_neologism,general,Google Ngram Viewer,谷歌N元语法查看器,online search engine,线上搜索引擎,ok
+850,Q1265403,digital_neologism,general,Combined DNA Index System,美國聯合DNA指數系統,United States national DNA database,,ok
+851,Q1320548,digital_neologism,general,WIEM Encyklopedia,WIEM百科,Polish Internet encyclopedia,,ok
+852,Q3287213,digital_neologism,general,Tianditu,天地图,,,ok
+853,Q1710193,digital_neologism,general,Chinese Artist Association of Hong Kong,香港八和會館,non-profit association of Cantonese opera groups and artists in Hong Kong,創立於1953年的香港粵劇會館及非牟利慈善團體,ok
+854,Q3298136,digital_neologism,general,Tophit,俄羅斯音樂排行榜,"Radio Distribution, Airplay Monitoring, Charts",,ok
+855,Q1770710,digital_neologism,general,Tripadvisor,貓途鷹,American travel website company,美國旅遊網站（TripAdvisor）,ok
+856,Q1741191,digital_neologism,general,Kijiji,客齊集,free local classifieds website,Ebay旗下网站,ok
+857,Q4397735,digital_neologism,general,Rosbalt,俄罗斯波罗的海通讯社,Russian news agency,,ok
+858,Q1225395,digital_neologism,general,McAfee SiteAdvisor,SiteAdvisor,website safety report software,程序,ok
+859,Q223474,digital_neologism,general,TOM Online,TOM在线,website,中国网站,ok
+860,Q1129596,digital_neologism,general,The Cook Political Report,庫克政治報告,"US independent, non-partisan online newsletter",,ok
+861,Q147505,digital_neologism,general,Zappos,Zappos.com,online shoe and clothing shop,零售网站,ok
+862,Q1661737,digital_neologism,general,Indonesia Stock Exchange,雅加達證券交易所,Merger of Jakarta (JSX) and Surabaya (SSX) stock exchanges,,ok
+863,Q142667,digital_neologism,general,Transporter Classification database,轉運分類資料庫,classification of membrane proteins including ion channels,,ok
+864,Q1647664,digital_neologism,general,Techdirt,迈克·马斯尼克,website,,ok
+865,Q196259,digital_neologism,general,NetEase,网易,Chinese Internet technology company,中國門戶網站和網絡遊戲公司,ok
+866,Q194350,digital_neologism,general,15min,15分鐘,periodical literature,,ok
+867,Q1193278,digital_neologism,general,Windows System Assessment Tool,Windows体验指数,Type of computer assesment tool for Windows,,ok
+868,Q1147298,digital_neologism,general,International HapMap Project,国际人类基因组单体型图计划,website,,ok
+869,Q1193575,digital_neologism,general,Windows Mobility Center,Windows行動中心,component of Microsoft Windows,,ok
+870,Q140258,digital_neologism,general,Zagat,查氏餐馆调查,restaurant guide,,ok
+871,Q1110428,digital_neologism,general,OpenRice,開飯喇,food and restaurant guide website,,ok
+872,Q1101409,digital_neologism,general,Climate Action Tracker,氣候行動追蹤,research group monitoring greenhouse gas emissions,,ok
+873,Q189021,digital_neologism,general,TED,技術、娛樂、設計大會,global set of conferences,全球會議,ok
+874,Q140676,digital_neologism,general,rediff.com,雷迪夫網,Indian news and entertainment website,印度新聞與娛樂入口網站,ok
+875,Q1133223,digital_neologism,general,World Atlas of Language Structures,世界語言結構地圖,database of language structures,,ok
+876,Q3434003,digital_neologism,general,Ain't It Cool News,不是很酷嗎新聞網,website about film and television reviews and comic books,,ok
+877,Q25339304,digital_neologism,general,Timed Text Markup Language,定時文字標記語言,file format,,ok
+878,Q25339818,digital_neologism,general,Sequence Alignment/Map,SAM格式,file format,,ok
+879,Q3561957,digital_neologism,general,Česko-Slovenská filmová databáze,捷克斯洛伐克電影數據庫,Czech and Slovak web project providing a movie database,捷克和斯洛伐克網絡項目提供電影數據庫,ok
+880,Q3394318,digital_neologism,general,PolitiFact,政治事實,American nonprofit fact-checking website,,ok
+881,Q240638,digital_neologism,general,CodePlex,CodePlex开源站点,web-based collaborative software platform,,ok
+882,Q1150423,digital_neologism,general,Salon.com,沙龍雜誌,American progressive news and opinion website,,ok
+883,Q2371344,digital_neologism,general,TeX font metric,TeX字体度量,font file format used by the TeX typesetting system,,ok
+884,Q1906210,digital_neologism,general,Marxists Internet Archive,馬克思主義文庫,Internet Archive,数字图书馆,ok
+885,Q213660,digital_neologism,general,LinkedIn,領英,American social networking website for people in professional occupations,專業人士職業社交網站,ok
+886,Q2301582,digital_neologism,general,Yahoo! Maps,雅虎地圖,free online mapping portal provided by Yahoo!,,ok
+887,Q1669874,digital_neologism,general,Online-Filmdatenbank,在线电影数据仓库,database of film (movie) information,德国电影信息数据库,ok
+888,Q2347127,digital_neologism,general,Compressed image format,.CSO,file format,,ok
+889,Q2293677,digital_neologism,general,MillatFacebook,MyMFB,social networking website,,ok
+890,Q1667952,digital_neologism,general,Internet Chess Club,互联网国际象棋俱乐部,commercial internet chess server for play and discussion of chess,,ok
+891,Q1666554,digital_neologism,general,International Film Festival Rotterdam,鹿特丹国际电影节,annual film festival held in the Netherlands,荷兰电影节,ok
+892,Q244503,digital_neologism,general,eRepublik,电子共和国,2008 video game,,ok
+893,Q1253866,digital_neologism,general,Klik,The Games Factory,video game,,ok
+894,Q1672387,digital_neologism,general,Iranian Students' News Agency,伊朗学生通讯社,Iranian News Agency,伊朗通讯社,ok
+895,Q3310127,digital_neologism,general,CraveOnline,震撼人心,lifestyle website,,ok
+896,Q2451637,digital_neologism,general,torrent file,种子文件,file format,,ok
+897,Q2427270,digital_neologism,general,FileHippo,Filehippo.com,software downloading website,,ok
+898,Q2407962,digital_neologism,general,Lifehacker,生活黑客,software and life hacks website and blog,,ok
+899,Q3312485,digital_neologism,general,Yahoo! Groups,雅虎! 群组,collection of online discussion boards,,ok
+900,Q3570011,digital_neologism,general,World Spider Catalog,世界蜘蛛名錄,taxonomic database,,ok

@@ -1,0 +1,50 @@
+{"concept_id": "Q307740", "language": "zh", "spi": 0, "reason": "iDeaS 是一个音译词，其汉字不揭示其概念内容，属于任意命名或专名化标签。", "confidence": 0.95}
+{"concept_id": "Q1269709", "language": "zh", "spi": 0, "reason": "PHAR 是一个缩写，没有从字面提供其概念内容，需要背景知识才能理解其含义。", "confidence": 0.95}
+{"concept_id": "Q826165", "language": "zh", "spi": 1, "reason": "网络和本体语言是两个可识别的成分，但网络在非专业语境下有多重含义，本体语言则较为专业，整体上需要一定的背景知识来理解其含义。", "confidence": 0.75}
+{"concept_id": "Q1340077", "language": "zh", "spi": 0, "reason": "整体为任意命名，字面汉字不揭示“编码档案描述”的内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q824708", "language": "zh", "spi": 1, "reason": "引文格式语言由两个可识别的语素组成，但具体指代的内容需要背景知识，不是完全自明的。", "confidence": 0.75}
+{"concept_id": "Q641388", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示‘标记语言’的内部结构。", "confidence": 0.85}
+{"concept_id": "Q684554", "language": "zh", "spi": 1, "reason": "Autorun 脚本由两个部分组成，'Autorun' 和 '脚本'，其中 '脚本' 是一个常见的中文术语，但 'Autorun' 是一个专有名词，没有直接从字面推断其含义的线索，需要一定的背景知识。", "confidence": 0.75}
+{"concept_id": "Q1312725", "language": "zh", "spi": 1, "reason": "本地和共享对象都是常见词汇，但组合在一起作为新词时，其语义关系需要一定的背景知识来理解。", "confidence": 0.75}
+{"concept_id": "Q1260547", "language": "zh", "spi": 1, "reason": "LRC是首字母缩写，没有直接从字面推断其含义，但结合描述可以理解其功能。", "confidence": 0.75}
+{"concept_id": "Q116038", "language": "zh", "spi": 1, "reason": "安全增强式Linux由三个部分组成，每个部分都能在一定程度上提供语义线索，但整体上仍需要一定的背景知识来理解其含义。", "confidence": 0.75}
+{"concept_id": "Q1315657", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示‘标记语言’的内部结构。", "confidence": 0.85}
+{"concept_id": "Q634978", "language": "zh", "spi": 0, "reason": "整体为缩写，无法从字面合理推出概念内容。", "confidence": 0.85}
+{"concept_id": "Q831087", "language": "zh", "spi": 0, "reason": "整体为复合结构，但地理和文件均为通用词汇，不直接揭示其作为数据文件的具体含义。", "confidence": 0.75}
+{"concept_id": "Q683670", "language": "zh", "spi": 0, "reason": "WebP 是一个缩写，没有从字面直接揭示其概念内容，需要背景知识才能理解其含义。", "confidence": 0.95}
+{"concept_id": "Q357569", "language": "zh", "spi": 0, "reason": "哈希码为音译外来词，字面汉字不揭示其内部结构或概念内容。", "confidence": 0.95}
+{"concept_id": "Q294730", "language": "zh", "spi": 0, "reason": "整体为品牌和型号的组合，属于任意命名，无法从字面合理推出概念内容。", "confidence": 0.95}
+{"concept_id": "Q672985", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示“音频文件格式”的内部结构。", "confidence": 0.85}
+{"concept_id": "Q1485017", "language": "zh", "spi": 0, "reason": "GDSII 是一个缩写，没有从字面揭示其概念内容，需要专业背景知识才能理解。", "confidence": 0.95}
+{"concept_id": "Q1428303", "language": "zh", "spi": 0, "reason": "FITS 是一个缩写，没有从字面直接揭示其概念内容，需要专业知识才能理解其含义。", "confidence": 0.85}
+{"concept_id": "Q1545782", "language": "zh", "spi": 1, "reason": "智能游戏格式由两个部分组成，'智能'和'游戏格式'，分别表示智能和格式，但'智能'在这里并不是一个常见的语素，需要一定的背景知识才能理解其含义，因此具有一定的透明度但不是完全自明的。", "confidence": 0.75}
+{"concept_id": "Q1566078", "language": "zh", "spi": 1, "reason": "HTML应用程序由两个部分组成，HTML和应用程序，但HTML本身不直接指向应用程序的概念，需要一定的背景知识来理解其含义。", "confidence": 0.75}
+{"concept_id": "Q2053", "language": "zh", "spi": 0, "reason": "整体为专有名词，字面汉字不揭示其内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q1530640", "language": "zh", "spi": 0, "reason": "MPEG-4 ALS 是一个缩写，没有从字面揭示其概念内容，需要专业知识才能理解。", "confidence": 0.95}
+{"concept_id": "Q1546911", "language": "zh", "spi": 0, "reason": "XPInstall 是一个缩写，没有明显的语素或复合结构可以揭示其概念内容，对普通母语者而言不透明。", "confidence": 0.95}
+{"concept_id": "Q2115", "language": "zh", "spi": 1, "reason": "The label '可擴展標記語言' is a compound of recognizable morphemes, but some of the morphemes like '擴展' and '標記' might not be immediately clear to all native speakers without context.", "confidence": 0.75}
+{"concept_id": "Q722609", "language": "zh", "spi": 1, "reason": "复合结构中的'機讀編目格式'为专业术语，部分可识别，但整体需要背景知识理解，'標準'为通用词汇，整体不透明。", "confidence": 0.75}
+{"concept_id": "Q921122", "language": "zh", "spi": 0, "reason": "JAR 是一种文件格式，其名称为缩写，不直接揭示其概念内容。", "confidence": 0.85}
+{"concept_id": "Q1690938", "language": "zh", "spi": 0, "reason": "活件定义格式为专业术语，字面意义无法推断其概念内容，属于任意命名或专名化标签。", "confidence": 0.85}
+{"concept_id": "Q719519", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示其内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q1570391", "language": "zh", "spi": 0, "reason": "Uuencode 是一个缩写，没有从字面直接揭示其概念内容，需要专业背景知识才能理解。", "confidence": 0.85}
+{"concept_id": "Q762694", "language": "zh", "spi": 0, "reason": "整体为复合结构，但每个部分（PostScript, 打印机, 描述文件）都是专业术语或缩写，不透明。", "confidence": 0.85}
+{"concept_id": "Q1662484", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示“信息簡報”的内部结构。", "confidence": 0.85}
+{"concept_id": "Q391444", "language": "zh", "spi": 0, "reason": "整体为专名化标签，Microsoft Office 2004 for Mac 是特定软件产品的名称，字面不揭示其内部结构或概念内容。", "confidence": 0.95}
+{"concept_id": "Q919226", "language": "zh", "spi": 0, "reason": "MPEG-1 音频层I（MP1）为音译专名化表达，字面汉字不揭示其内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q918221", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示“开放字型格式”的内部结构。", "confidence": 0.85}
+{"concept_id": "Q388612", "language": "zh", "spi": 0, "reason": "整体为专有名词，SAP Web应用服务器为特定产品名称，字面汉字不揭示其内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q1601835", "language": "zh", "spi": 0, "reason": "整体为专有名词，且由多个汉字组成，没有明显的语素透明度，无法从字面推断其概念内容。", "confidence": 0.85}
+{"concept_id": "Q1593782", "language": "zh", "spi": 1, "reason": "FASTA 是一个缩写，虽然从缩写中可以推断出它是一种文件格式，但字面意义并不直接揭示其具体用途或内容，需要一定的背景知识才能理解。", "confidence": 0.85}
+{"concept_id": "Q900927", "language": "zh", "spi": 0, "reason": "DOT语言为特定领域的新造词，字面无法推断其具体含义，属于任意命名。", "confidence": 0.85}
+{"concept_id": "Q901031", "language": "zh", "spi": 0, "reason": "DVI 是一个缩写，没有从字面直接揭示其作为文件格式的概念内容。", "confidence": 0.95}
+{"concept_id": "Q1587964", "language": "zh", "spi": 0, "reason": "整体为专有名词，由两个部分组合而成，但字面不揭示其具体内容或格式特点。", "confidence": 0.85}
+{"concept_id": "Q1601331", "language": "zh", "spi": 0, "reason": "整体为专业术语，字面汉字不揭示其内部结构或概念内容。", "confidence": 0.85}
+{"concept_id": "Q784695", "language": "zh", "spi": 0, "reason": "ZIM 是一个缩写，没有从字面直接揭示其作为文件格式的概念内容。", "confidence": 0.85}
+{"concept_id": "Q79587", "language": "zh", "spi": 0, "reason": "KML 是一个缩写，没有从字面意义上揭示其概念内容，需要背景知识才能理解其含义。", "confidence": 0.85}
+{"concept_id": "Q904873", "language": "zh", "spi": 0, "reason": "整体为音译专名化表达，字面汉字不揭示内部结构。", "confidence": 0.85}
+{"concept_id": "Q751800", "language": "zh", "spi": 0, "reason": "TrueType 是一个专有名词，没有从字面揭示其概念内容。", "confidence": 0.95}
+{"concept_id": "Q1840684", "language": "zh", "spi": 1, "reason": "隐私增强型为复合结构，但增强型不是一个常见的词根或词缀，需要一定的背景知识来理解其含义。", "confidence": 0.75}
+{"concept_id": "Q32061", "language": "zh", "spi": 1, "reason": "虽然“可扩展样式语言”是复合词，但“可扩展”和“样式语言”的语义组合并不直观，需要一定的背景知识才能理解其含义。", "confidence": 0.75}
+{"concept_id": "Q42332", "language": "zh", "spi": 1, "reason": "可移植文档格式为复合词，但其中部分语素如‘可移植’在字面上不直接揭示文档格式的概念，需要一定的背景知识理解。", "confidence": 0.85}
+{"concept_id": "Q46441", "language": "zh", "spi": 1, "reason": "层叠样式表由三个语素组成，但样式和表意不完全透明，需要一定的背景知识理解其含义。", "confidence": 0.85}

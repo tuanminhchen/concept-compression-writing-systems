@@ -1,0 +1,50 @@
+{"concept_id": "Q307740", "language": "en", "label": "iDeaS Emulator", "desc": "software", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q1269709", "language": "en", "label": "PHP Archive", "desc": "file format", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q826165", "language": "en", "label": "Web Ontology Language", "desc": "family of knowledge representation languages", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q1340077", "language": "en", "label": "Encoded Archival Description", "desc": "XML standard for encoding archival finding aids", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q824708", "language": "en", "label": "Citation Style Language", "desc": "open XML-based language", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q641388", "language": "en", "label": "Creole", "desc": "lightweight markup language for wikis", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q684554", "language": "en", "label": "Autorun.inf", "desc": "configuration file for AutoRun", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q1312725", "language": "en", "label": "local shared object", "desc": "piece of data that websites using Adobe Flash may store on a user’s computer", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q1260547", "language": "en", "label": "LyRiCs", "desc": "computer file format that synchronizes song lyrics with an audio file", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q116038", "language": "en", "label": "Security-Enhanced Linux", "desc": "Linux kernel security module", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q1315657", "language": "en", "label": "Textile", "desc": "lightweight markup language", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q634978", "language": "en", "label": "Enterprise Application aRchive", "desc": "file format", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q831087", "language": "en", "label": "Geographic Data Files", "desc": "file format", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q683670", "language": "en", "label": "WebP Lossless", "desc": "lossless version of the WebP image file format", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q357569", "language": "en", "label": "Hashcash", "desc": "system for dealing with email spam", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q294730", "language": "en", "label": "AMD 700 chipset series", "desc": "set of chipsets designed by ATI", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q672985", "language": "en", "label": "Sun Microsystems audio file", "desc": "audio file format", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q1485017", "language": "en", "label": "GDSII stream format", "desc": "database file format for data exchange of integrated circuit layout artwork", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q1428303", "language": "en", "label": "Flexible Image Transport System", "desc": "file format", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q1545782", "language": "en", "label": "Smart Game Format", "desc": "file format for storing go (weiqi, baduk) games and other related games", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q1566078", "language": "en", "label": "HTML Application", "desc": "file format", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q2053", "language": "en", "label": "HTML5", "desc": "fifth and current version of the hypertext markup language", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q1530640", "language": "en", "label": "Audio Lossless Coding", "desc": "lossless audio coding format", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q1546911", "language": "en", "label": "Cross-Platform Installer Module", "desc": "file format standing for Cross-Platform Install", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q2115", "language": "en", "label": "XML", "desc": "markup language by the W3C for encoding of data", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q722609", "language": "en", "label": "MARC standards", "desc": "digital formats for library cataloguing", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q921122", "language": "en", "label": "Java archive", "desc": "archive file format based on the zip format", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q1690938", "language": "en", "label": "Job Definition Format", "desc": "technical standard", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q719519", "language": "en", "label": "Forsyth–Edwards Notation", "desc": "text file format that represents a board position in a game of chess", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q1570391", "language": "en", "label": "Uuencoding", "desc": "format that encodes binary data as a sequence of printable ASCII characters", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q762694", "language": "en", "label": "PostScript Printer Description", "desc": "file format", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q1662484", "language": "en", "label": "Information Presentation Facility", "desc": "file format", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q391444", "language": "en", "label": "Office 2004 for Mac", "desc": "", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q919226", "language": "en", "label": "MPEG-1 Audio Layer I", "desc": "audio formats", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q918221", "language": "en", "label": "Web Open Font Format", "desc": "file format for fonts in web pages", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q388612", "language": "en", "label": "SAP NetWeaver Application Server", "desc": "component of SAP NetWeaver", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q1601835", "language": "en", "label": "Standard Test Data Format", "desc": "file format", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q1593782", "language": "en", "label": "FASTA format", "desc": "file format used to store nucleotide or amino acid sequences", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q900927", "language": "en", "label": "DOT language", "desc": "file format for Graphviz graphs", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q901031", "language": "en", "label": "device independent file format", "desc": "output file format of the TeX typesetting program", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q1587964", "language": "en", "label": "Harwell-Boeing file format", "desc": "file format", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q1601331", "language": "en", "label": "Transport Neutral Encapsulation Format", "desc": "proprietary email attachment format", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q784695", "language": "en", "label": "ZIM", "desc": "open file format that stores Web content for offline usage", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q79587", "language": "en", "label": "Keyhole Markup Language", "desc": "notation for expressing geographic annotation and visualization within Internet-based maps", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q904873", "language": "en", "label": "Cryptographic Message Syntax", "desc": "cryptographic standard", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q751800", "language": "en", "label": "TrueType Font", "desc": "file format", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q1840684", "language": "en", "label": "Privacy-enhanced Electronic Mail", "desc": "family of file formats associated with RFC 1421", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q32061", "language": "en", "label": "XSL", "desc": "XML stylesheet language family", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q42332", "language": "en", "label": "PDF", "desc": "family of file formats used to present documents", "domain": "digital_neologism", "subdomain": "general"}
+{"concept_id": "Q46441", "language": "en", "label": "Cascading Style Sheets", "desc": "declarative language for styling web pages", "domain": "digital_neologism", "subdomain": "general"}
